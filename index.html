@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyễn Thái Bình | Kinh tế chính trị, quản trị và chính sách</title>
+<meta name="description" content="Trang cá nhân của Nguyễn Thái Bình, giảng viên Kinh tế chính trị tại Trường Đại học Kinh tế - Tài chính TP.HCM. Nghiên cứu, giảng dạy, podcast dẫn nhập và sách.">
+<meta property="og:title" content="Nguyễn Thái Bình">
+<meta property="og:description" content="Kinh tế chính trị, quản trị và chính sách công. Nghiên cứu, giảng dạy, podcast dẫn nhập và sách.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316213A'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23F3F4F1' text-anchor='middle'%3ET%E2%80%B2%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F3F4F1;
+    --ink: #16213A;
+    --ink-soft: #4A5368;
+    --rule: #CDD1CB;
+    --bordeaux: #7A1F2B;
+    --navy: #1F3A68;
+    --teal: #1E7C74;
+    --ochre: #9A6A12;
+    --olive: #4F6B3A;
+    --serif: "Literata", Georgia, "Times New Roman", serif;
+    --sans: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--bordeaux); }
+  :focus-visible { outline: 2px solid var(--bordeaux); outline-offset: 3px; }
+
+  .page {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  /* Navigation */
+  .nav {
+    position: sticky; top: 0; z-index: 5;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    margin: 0 -24px;
+    padding: 0 24px;
+  }
+  .nav ul {
+    list-style: none; margin: 0; padding: 0;
+    display: flex; gap: 22px; overflow-x: auto;
+    font-family: var(--sans); font-size: .875rem; font-weight: 500;
+    scrollbar-width: none;
+  }
+  .nav ul::-webkit-scrollbar { display: none; }
+  .nav a { display: block; padding: 14px 0; text-decoration: none; color: var(--ink-soft); white-space: nowrap; }
+  .nav a:hover { color: var(--ink); }
+
+  /* Hero */
+  .hero { padding: 64px 0 56px; border-bottom: 1px solid var(--rule); }
+  .hero h1 {
+    font-family: var(--sans); font-weight: 600;
+    font-size: clamp(1.75rem, 4.2vw, 2.5rem); line-height: 1.15;
+    margin: 0 0 8px; letter-spacing: -0.01em;
+  }
+  .hero .role { font-family: var(--sans); color: var(--ink-soft); margin: 0; font-size: 1rem; line-height: 1.5; max-width: 36em; }
+
+  .circuit { margin: 56px 0 0; }
+  .formula {
+    font-family: var(--serif); font-style: italic; font-weight: 400;
+    font-size: clamp(2.6rem, 11vw, 6rem);
+    line-height: 1; letter-spacing: -0.02em;
+    white-space: nowrap; margin: 0;
+    display: flex; align-items: baseline; flex-wrap: nowrap;
+  }
+  .formula .t { color: var(--ink); }
+  .formula .op { color: var(--ink-soft); font-style: normal; padding: 0 .12em; }
+  .formula .gap { color: var(--rule); font-style: normal; padding: 0 .08em; letter-spacing: .04em; }
+  .formula .sx { font-style: normal; font-family: var(--sans); font-weight: 500; font-size: .62em; }
+  .formula span { opacity: 1; }
+  @media (prefers-reduced-motion: no-preference) {
+    .formula span { opacity: 0; animation: in .5s ease-out forwards; }
+    .formula span:nth-child(1) { animation-delay: .05s; }
+    .formula span:nth-child(2) { animation-delay: .15s; }
+    .formula span:nth-child(3) { animation-delay: .25s; }
+    .formula span:nth-child(4) { animation-delay: .45s; }
+    .formula span:nth-child(5) { animation-delay: .65s; }
+    .formula span:nth-child(6) { animation-delay: .85s; }
+    .formula span:nth-child(7) { animation-delay: 1.05s; }
+    .formula span:nth-child(8) { animation-delay: 1.15s; }
+    .formula span:nth-child(9) { animation-delay: 1.25s; }
+  }
+  @keyframes in { to { opacity: 1; } }
+  .circuit figcaption {
+    margin-top: 20px; max-width: 34em; color: var(--ink-soft); font-size: 1rem;
+  }
+
+  /* Sections */
+  main section { padding: 56px 0; border-bottom: 1px solid var(--rule); }
+  main section:last-of-type { border-bottom: 0; }
+  h2 {
+    font-family: var(--sans); font-weight: 600; font-size: 1.375rem;
+    margin: 0 0 20px; letter-spacing: -0.005em;
+  }
+  h3 { font-family: var(--sans); font-weight: 600; font-size: 1.0625rem; margin: 0 0 6px; line-height: 1.4; }
+  p { margin: 0 0 1em; max-width: 36em; }
+  .muted { color: var(--ink-soft); }
+
+  .list { list-style: none; margin: 0; padding: 0; max-width: 40em; }
+  .list > li { padding: 20px 0; border-top: 1px solid var(--rule); }
+  .list > li:first-child { border-top: 0; padding-top: 4px; }
+  .list p { margin: 0; }
+  .status { font-family: var(--sans); font-size: .8125rem; color: var(--ink-soft); margin: 0 0 4px; }
+
+  /* Podcasts: the colored bar is the series' cover color */
+  .shows { list-style: none; margin: 0; padding: 0; max-width: 40em; display: grid; gap: 14px; }
+  .shows li { border-left: 5px solid var(--c); padding: 6px 0 6px 18px; }
+  .shows p { margin: 0 0 6px; font-size: 1rem; }
+  .shows .listen { font-family: var(--sans); font-size: .875rem; font-weight: 500; }
+  .shows .soon { font-family: var(--sans); font-size: .8125rem; color: var(--ink-soft); }
+  .note { font-size: .9375rem; color: var(--ink-soft); margin-top: 24px; }
+
+  footer { padding: 40px 0 56px; font-family: var(--sans); font-size: .8125rem; color: var(--ink-soft); }
+
+  @media (min-width: 900px) {
+    .page { grid-template-columns: 180px 1fr; column-gap: 64px; }
+    .nav {
+      grid-column: 1; grid-row: 1 / span 3;
+      position: sticky; top: 0; align-self: start;
+      border-bottom: 0; margin: 0; padding: 64px 0 0;
+      height: 100vh;
+    }
+    .nav ul { flex-direction: column; gap: 0; overflow: visible; }
+    .nav a { padding: 6px 0; }
+    .hero, main, footer { grid-column: 2; }
+    .hero { padding-top: 64px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <nav class="nav" aria-label="Mục lục">
+    <ul>
+      <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="#nghien-cuu">Nghiên cứu</a></li>
+      <li><a href="#giang-day">Giảng dạy</a></li>
+      <li><a href="#podcast">Podcast</a></li>
+      <li><a href="#sach">Sách</a></li>
+      <li><a href="#lien-he">Liên hệ</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <h1>Nguyễn Thái Bình</h1>
+    <p class="role">Giảng viên Kinh tế chính trị, Trường Đại học Kinh tế - Tài chính TP.HCM (UEF)</p>
+
+    <figure class="circuit">
+      <p class="formula" aria-label="T, H, sản xuất, H phẩy, T phẩy"><span class="t">T</span><span class="op">–</span><span class="t">H</span><span class="gap">…</span><span class="sx">SX</span><span class="gap">…</span><span class="t">H′</span><span class="op">–</span><span class="t">T′</span></p>
+      <figcaption>Công thức vận động của tư bản. Tôi đọc các môn quản trị kinh doanh hiện đại như những lát cắt chuyên biệt của chính vòng vận động này.</figcaption>
+    </figure>
+  </header>
+
+  <main>
+    <section id="gioi-thieu">
+      <h2>Giới thiệu</h2>
+      <p>Tôi giảng dạy Kinh tế chính trị Mác Lênin và Giáo dục chính trị tại Trung tâm Lý luận chính trị và Giáo dục thể chất, Trường Đại học Kinh tế - Tài chính TP.HCM.</p>
+      <p>Mối quan tâm của tôi nằm ở chỗ giao nhau giữa kinh tế chính trị, quản trị và chính sách công. Tôi muốn hiểu những khái niệm nền tảng của kinh tế chính trị còn giải thích được gì cho đời sống doanh nghiệp và thị trường lao động hôm nay.</p>
+    </section>
+
+    <section id="nghien-cuu">
+      <h2>Nghiên cứu</h2>
+      <ul class="list">
+        <li>
+          <h3>Kinh tế chính trị và chương trình đào tạo quản trị kinh doanh</h3>
+          <p>Đối chiếu các khái niệm cốt lõi của kinh tế chính trị Mác Lênin với cấu trúc chương trình quản trị kinh doanh hiện đại, xem các ngành quản trị như những biểu hiện chuyên biệt của vòng tuần hoàn tư bản.</p>
+        </li>
+        <li>
+          <h3>Điều phối cung cầu nhân lực công nghệ thông tin</h3>
+          <p>Cơ chế quản lý kinh tế nhằm điều phối cung cầu nhân lực công nghệ thông tin trình độ đại học tại TP.HCM trong bối cảnh chuyển đổi số.</p>
+        </li>
+      </ul>
+      <p class="note">Danh mục bài báo và công trình đã công bố đang được cập nhật.</p>
+    </section>
+
+    <section id="giang-day">
+      <h2>Giảng dạy</h2>
+      <ul class="list">
+        <li>
+          <h3>Kinh tế chính trị Mác Lênin</h3>
+          <p class="muted">Học phần lý luận chính trị bậc đại học</p>
+        </li>
+        <li>
+          <h3>Giáo dục chính trị</h3>
+          <p class="muted">Học phần bậc cao đẳng</p>
+        </li>
+      </ul>
+      <p class="note">Bên cạnh giờ lên lớp, tôi biên soạn các chuỗi podcast dẫn nhập để sinh viên nghe trước khi vào bài. Mỗi tập bám một mục trong giáo trình và kết thúc bằng lời nhắc đọc thẳng tác phẩm gốc.</p>
+    </section>
+
+    <section id="podcast">
+      <h2>Podcast dẫn nhập</h2>
+      <p class="muted">Các chuỗi bài nghe ngắn giúp người học làm quen với môn học trước khi đọc giáo trình và tác phẩm gốc. Phần âm thanh được thu bằng công cụ AI, nội dung do tôi biên soạn.</p>
+      <ul class="shows">
+        <li style="--c: var(--bordeaux)">
+          <h3>Kinh tế chính trị Mác Lênin (dẫn nhập)</h3>
+          <p>Mỗi tập đi qua một mục của giáo trình, từ hàng hóa và thị trường đến giá trị thặng dư và tích lũy tư bản.</p>
+          <a class="listen" href="https://open.spotify.com/show/0VXhMCeel01kU3oVejEaH5">Nghe trên Spotify</a>
+        </li>
+        <li style="--c: var(--navy)">
+          <h3>Nhập môn kinh tế học qua lịch sử tư tưởng</h3>
+          <p>Hai mươi tập đi theo các thời kỳ. Mỗi thời đại đặt ra vấn đề gì, các nhà tư tưởng trả lời ra sao và đề xuất công cụ gì cho nhà nước.</p>
+          <span class="soon">Đường dẫn sắp cập nhật</span>
+        </li>
+        <li style="--c: var(--ochre)">
+          <h3>Quản trị kinh doanh (nhập môn)</h3>
+          <p>Phần tổng quát của quản trị kinh doanh, mỗi tập một chương theo giáo trình Management của Robbins và Coulter.</p>
+          <a class="listen" href="https://open.spotify.com/show/0OtLgFOgWoxGaOx7wr6MOa">Nghe trên Spotify</a>
+        </li>
+        <li style="--c: var(--teal)">
+          <h3>Giáo dục chính trị</h3>
+          <p>Chuỗi dẫn nhập cho học phần Giáo dục chính trị bậc cao đẳng.</p>
+          <span class="soon">Đường dẫn sắp cập nhật</span>
+        </li>
+        <li style="--c: var(--olive)">
+          <h3>Kinh tế học ứng dụng (dẫn nhập)</h3>
+          <p>Những khối bài ngắn về kinh tế học hành vi, kinh tế học phát triển và các chủ đề ứng dụng khác.</p>
+          <span class="soon">Đường dẫn sắp cập nhật</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="sach">
+      <h2>Sách đang biên soạn</h2>
+      <p class="muted">Bộ sách Lịch sử tư tưởng và hệ thống quản trị vi mô, dành cho sinh viên và người học kinh tế.</p>
+      <ul class="list">
+        <li>
+          <p class="status">Tác phẩm 1</p>
+          <h3>Lịch sử tư tưởng quản trị</h3>
+          <p>Theo dấu tư tưởng quản trị phương Đông và phương Tây từ thời cổ đại đến thời trí tuệ nhân tạo, với Trung Quốc, Ấn Độ và Nhật Bản ở phía phương Đông.</p>
+        </li>
+        <li>
+          <p class="status">Tác phẩm 2</p>
+          <h3>Bản đồ các môn quản trị kinh doanh</h3>
+          <p>Nối các môn quản trị qua vòng đời của một doanh nghiệp giả định sản xuất xe điện, từ lúc người sáng lập tự lo mọi việc đến khi công ty có đủ các phòng ban.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="lien-he">
+      <h2>Liên hệ</h2>
+      <p>Thư điện tử <a href="mailto:thaibinhthinhvuong@gmail.com">thaibinhthinhvuong@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Nguyễn Thái Bình</footer>
+</div>
+</body>
+</html>
