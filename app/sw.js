@@ -1,7 +1,7 @@
-const C = 'on-tap-v1';
+const C = 'hoc-tap-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
   'img/hai-mat-lao-dong.svg', 'img/nang-suat.svg', 'img/h-t-h.svg', 'img/trao-doi.svg',
-  'img/do-thi-a.svg', 'img/do-thi-b.svg', 'img/do-thi-c.svg', 'img/do-thi-d.svg'];
+  'img/tam-dac-trung.svg', 'img/vi-tri-nhiem-vu.svg', 'img/moc-doi-ngoai.svg', 'img/do-thi-a.svg', 'img/do-thi-b.svg', 'img/do-thi-c.svg', 'img/do-thi-d.svg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

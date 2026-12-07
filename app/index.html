@@ -3,185 +3,353 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ôn tập kinh tế</title>
-<meta name="description" content="Ôn tập các môn khối ngành kinh tế bằng câu hỏi có giải thích, kể cả câu hỏi bằng hình.">
+<title>Học kinh tế, chính trị</title>
+<meta name="description" content="Học theo bài, nghe podcast dẫn nhập, ôn tập có giải thích và thẻ ghi nhớ cho các môn khối ngành kinh tế.">
 <meta name="theme-color" content="#16213A">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Ôn tập">
+<meta name="apple-mobile-web-app-title" content="Học tập">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap&subset=vietnamese" rel="stylesheet">
 <style>
   :root {
-    --paper: #F3F4F1; --card: #FFFFFF; --ink: #16213A; --ink-soft: #4A5368; --rule: #CDD1CB;
-    --accent: #7A1F2B; --right: #1E7C74; --right-bg: #E3F1EE; --wrong: #B23A3A; --wrong-bg: #F8E6E4;
-    --serif: "Literata", Georgia, serif; --sans: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --paper:#F3F4F1; --card:#FFFFFF; --ink:#16213A; --ink-soft:#4A5368; --rule:#CDD1CB;
+    --accent:#7A1F2B; --right:#1E7C74; --right-bg:#E3F1EE; --wrong:#B23A3A; --wrong-bg:#F8E6E4;
+    --serif:"Literata", Georgia, serif; --sans:"Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --tabh: calc(62px + env(safe-area-inset-bottom));
   }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
-  button, input { font: inherit; color: inherit; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .wrap { max-width: 640px; margin: 0 auto; padding: 0 18px calc(28px + env(safe-area-inset-bottom)); }
-  header.top { position: sticky; top: 0; z-index: 3; background: var(--ink); color: var(--paper); padding: calc(12px + env(safe-area-inset-top)) 18px 12px; }
-  header.top .in { max-width: 640px; margin: 0 auto; display: flex; align-items: center; gap: 12px; min-height: 32px; }
-  header.top a, header.top button { color: var(--paper); text-decoration: none; background: none; border: 0; padding: 4px 0; cursor: pointer; font-size: .95rem; }
-  header.top .title { font-weight: 600; font-size: 1.05rem; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .bar { height: 4px; background: rgba(243,244,241,.2); margin-top: 10px; }
-  .bar > i { display: block; height: 100%; background: var(--paper); width: 0; transition: width .25s; }
-  @media (prefers-reduced-motion: reduce) { .bar > i { transition: none; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); -webkit-font-smoothing:antialiased; }
+  button, input { font:inherit; color:inherit; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .wrap { max-width:640px; margin:0 auto; padding:0 18px calc(var(--tabh) + 28px); }
 
-  h1 { font-size: 1.6rem; line-height: 1.2; margin: 28px 0 6px; }
-  .lead { color: var(--ink-soft); margin: 0 0 24px; line-height: 1.55; font-family: var(--serif); }
-  .course { margin: 0 0 22px; }
-  .course h2 { font-size: 1rem; margin: 0 0 8px; color: var(--ink-soft); font-weight: 600; }
-  .lesson { display: block; width: 100%; text-align: left; background: var(--card); border: 0; border-left: 5px solid var(--c); padding: 14px 16px; margin: 0 0 8px; cursor: pointer; font-weight: 500; line-height: 1.4; }
-  .lesson small { display: block; color: var(--ink-soft); font-weight: 400; margin-top: 4px; }
+  header.top { position:sticky; top:0; z-index:3; background:var(--ink); color:var(--paper); padding:calc(12px + env(safe-area-inset-top)) 18px 12px; }
+  header.top .in { max-width:640px; margin:0 auto; display:flex; align-items:center; gap:12px; min-height:30px; }
+  header.top button { color:var(--paper); background:none; border:0; padding:4px 0; cursor:pointer; font-size:.95rem; white-space:nowrap; }
+  header.top .title { font-weight:600; font-size:1.05rem; flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .bar { height:4px; background:rgba(243,244,241,.2); margin-top:10px; flex:1; }
+  .bar > i { display:block; height:100%; background:var(--paper); width:0; transition:width .25s; }
 
-  .q { margin: 22px 0 0; }
-  .q .num { color: var(--ink-soft); font-size: .9rem; margin: 0 0 6px; }
-  .q .prompt { font-family: var(--serif); font-size: 1.2rem; line-height: 1.45; margin: 0 0 14px; }
-  .q .fig { background: var(--card); padding: 8px; margin: 0 0 14px; }
-  .q .fig img { display: block; width: 100%; height: auto; }
-  .choices { display: grid; gap: 8px; }
-  .choices.pics { grid-template-columns: 1fr 1fr; }
-  .choice { text-align: left; background: var(--card); border: 2px solid transparent; padding: 13px 14px; cursor: pointer; line-height: 1.4; display: flex; gap: 10px; align-items: flex-start; }
-  .choice .key { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--paper); display: grid; place-items: center; font-weight: 600; font-size: .85rem; }
-  .choices.pics .choice { flex-direction: column; align-items: stretch; padding: 8px; }
-  .choices.pics .choice img { width: 100%; height: auto; display: block; }
-  .choice:hover:not([disabled]) { border-color: var(--rule); }
-  .choice[disabled] { cursor: default; }
-  .choice.right { border-color: var(--right); background: var(--right-bg); }
-  .choice.wrong { border-color: var(--wrong); background: var(--wrong-bg); }
-  .choice.right .key { background: var(--right); color: #fff; }
-  .choice.wrong .key { background: var(--wrong); color: #fff; }
-  .explain { margin: 16px 0 0; padding: 14px 16px; background: var(--card); border-left: 5px solid var(--right); line-height: 1.55; font-family: var(--serif); }
-  .explain.no { border-left-color: var(--wrong); }
-  .explain b { font-family: var(--sans); display: block; margin-bottom: 4px; }
-  .actions { margin: 18px 0 0; display: flex; gap: 10px; flex-wrap: wrap; }
-  .btn { background: var(--ink); color: var(--paper); border: 0; padding: 13px 20px; font-weight: 600; cursor: pointer; }
-  .btn.ghost { background: transparent; color: var(--ink); border: 2px solid var(--ink); }
-  .btn[disabled] { opacity: .5; cursor: default; }
+  nav.tabs { position:fixed; left:0; right:0; bottom:0; z-index:4; background:var(--card); border-top:1px solid var(--rule); padding-bottom:env(safe-area-inset-bottom); }
+  nav.tabs .in { max-width:640px; margin:0 auto; display:grid; grid-template-columns:repeat(4,1fr); }
+  nav.tabs a { display:flex; flex-direction:column; align-items:center; gap:3px; padding:9px 0 8px; text-decoration:none; color:var(--ink-soft); font-size:.75rem; font-weight:500; }
+  nav.tabs a svg { width:22px; height:22px; }
+  nav.tabs a[aria-current=page] { color:var(--ink); }
+  nav.tabs a[aria-current=page] svg { stroke:var(--accent); }
 
-  .result { text-align: center; padding-top: 30px; }
-  .result .big { font-size: 3.4rem; font-weight: 700; margin: 6px 0; }
-  .result p { color: var(--ink-soft); font-family: var(--serif); }
-  .result input { width: 100%; max-width: 360px; padding: 12px; border: 2px solid var(--rule); background: var(--card); margin: 8px 0; }
-  .result .actions { justify-content: center; }
-  .note { font-size: .85rem; color: var(--ink-soft); margin-top: 28px; line-height: 1.5; }
-  .err { background: var(--wrong-bg); padding: 14px; margin-top: 20px; }
-  .install { display: none; margin: 0 0 18px; }
+  h1 { font-size:1.5rem; line-height:1.25; margin:24px 0 6px; }
+  .lead { color:var(--ink-soft); margin:0 0 20px; line-height:1.55; font-family:var(--serif); }
+  .chips { display:flex; gap:8px; margin:0 0 16px; overflow-x:auto; }
+  .chip { border:2px solid var(--ink); background:transparent; padding:7px 14px; cursor:pointer; white-space:nowrap; font-weight:500; }
+  .chip[aria-pressed=true] { background:var(--ink); color:var(--paper); }
+  .row { display:block; width:100%; text-align:left; background:var(--card); border:0; border-left:5px solid var(--c, var(--ink)); padding:14px 16px; margin:0 0 8px; cursor:pointer; line-height:1.4; font-weight:500; }
+  .row small { display:block; color:var(--ink-soft); font-weight:400; margin-top:5px; }
+  .meter { height:4px; background:var(--paper); margin-top:9px; }
+  .meter > i { display:block; height:100%; background:var(--c, var(--ink)); }
+
+  .sec { background:var(--card); margin:0 0 12px; padding:16px; border-left:5px solid var(--c); }
+  .sec .code { font-size:.8rem; color:var(--ink-soft); font-weight:600; }
+  .sec h2 { font-size:1.05rem; margin:4px 0 4px; line-height:1.35; }
+  .sec .pages { font-size:.85rem; color:var(--ink-soft); margin:0 0 10px; }
+  .sec ul { margin:10px 0 0; padding-left:18px; font-family:var(--serif); line-height:1.55; }
+  .sec li { margin:0 0 6px; }
+  .sec .tools { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+  .small { padding:9px 14px; font-size:.9rem; }
+  .done-btn[aria-pressed=true] { background:var(--right); border-color:var(--right); color:#fff; }
+  .player { margin-top:10px; }
+  .player iframe { width:100%; height:152px; border:0; border-radius:12px; }
+
+  .q { margin:20px 0 0; }
+  .q .num { color:var(--ink-soft); font-size:.9rem; margin:0 0 6px; }
+  .q .prompt { font-family:var(--serif); font-size:1.18rem; line-height:1.45; margin:0 0 14px; }
+  .q .fig { background:var(--card); padding:8px; margin:0 0 14px; }
+  .q .fig img { display:block; width:100%; height:auto; }
+  .choices { display:grid; gap:8px; }
+  .choices.pics { grid-template-columns:1fr 1fr; }
+  .choice { text-align:left; background:var(--card); border:2px solid transparent; padding:13px 14px; cursor:pointer; line-height:1.4; display:flex; flex-direction:column; gap:8px; }
+  .choice .lab { display:flex; gap:10px; align-items:center; }
+  .choice .key { flex:none; width:26px; height:26px; border-radius:50%; background:var(--paper); display:grid; place-items:center; font-weight:600; font-size:.85rem; }
+  .choices.pics .choice { padding:8px; }
+  .choices.pics .choice img { width:100%; height:auto; display:block; }
+  .choice:hover:not([disabled]) { border-color:var(--rule); }
+  .choice[disabled] { cursor:default; }
+  .choice.right { border-color:var(--right); background:var(--right-bg); }
+  .choice.wrong { border-color:var(--wrong); background:var(--wrong-bg); }
+  .choice.right .key { background:var(--right); color:#fff; }
+  .choice.wrong .key { background:var(--wrong); color:#fff; }
+  .explain { margin:16px 0 0; padding:14px 16px; background:var(--card); border-left:5px solid var(--right); line-height:1.55; font-family:var(--serif); }
+  .explain.no { border-left-color:var(--wrong); }
+  .explain b { font-family:var(--sans); display:block; margin-bottom:4px; }
+  .actions { margin:18px 0 0; display:flex; gap:10px; flex-wrap:wrap; }
+  .btn { background:var(--ink); color:var(--paper); border:2px solid var(--ink); padding:12px 18px; font-weight:600; cursor:pointer; }
+  .btn.ghost { background:transparent; color:var(--ink); }
+
+  .flash { perspective:1200px; margin:22px 0 0; }
+  .flash .card { position:relative; width:100%; min-height:260px; cursor:pointer; transform-style:preserve-3d; transition:transform .45s; border:0; background:none; padding:0; }
+  .flash .card.flipped { transform:rotateY(180deg); }
+  .flash .face { position:absolute; inset:0; backface-visibility:hidden; background:var(--card); border-top:5px solid var(--c); display:flex; flex-direction:column; justify-content:center; align-items:center; padding:24px; text-align:center; }
+  .flash .face.back { transform:rotateY(180deg); font-family:var(--serif); line-height:1.55; font-size:1.05rem; }
+  .flash .term { font-size:1.4rem; font-weight:700; line-height:1.3; }
+  .flash .hint { margin-top:14px; font-size:.85rem; color:var(--ink-soft); font-family:var(--sans); }
+  @media (prefers-reduced-motion: reduce) { .flash .card, .bar > i { transition:none; } }
+
+  .stat { background:var(--card); padding:16px; margin:0 0 10px; border-left:5px solid var(--c); }
+  .stat h2 { font-size:1.05rem; margin:0 0 10px; }
+  .stat dl { display:grid; grid-template-columns:1fr auto; gap:6px 12px; margin:0; }
+  .stat dt { color:var(--ink-soft); } .stat dd { margin:0; font-weight:600; text-align:right; }
+  .result { text-align:center; padding-top:26px; }
+  .result .big { font-size:3.2rem; font-weight:700; margin:6px 0; }
+  .result p { color:var(--ink-soft); font-family:var(--serif); }
+  .result .actions { justify-content:center; }
+  .note { font-size:.85rem; color:var(--ink-soft); margin-top:24px; line-height:1.5; }
+  .err { background:var(--wrong-bg); padding:14px; margin-top:20px; }
+  .install { display:none; margin:0 0 16px; }
 </style>
 </head>
 <body>
-<header class="top"><div class="in" id="hdr"></div><div class="in"><div class="bar" id="bar" hidden style="flex:1"><i></i></div></div></header>
+<header class="top"><div class="in" id="hdr"></div><div class="in"><div class="bar" id="bar" hidden><i></i></div></div></header>
 <main class="wrap" id="view" aria-live="polite"></main>
+<nav class="tabs" aria-label="Điều hướng chính"><div class="in">
+  <a href="#/" data-tab="hoc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5.5C5.5 4 8.5 4 12 6c3.5-2 6.5-2 9-.5V19c-2.5-1.5-5.5-1.5-9 .5-3.5-2-6.5-2-9-.5z"/><path d="M12 6v13.5"/></svg>Học</a>
+  <a href="#/on-tap" data-tab="ontap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Ôn tập</a>
+  <a href="#/the" data-tab="the"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="14" height="13" rx="1.5"/><path d="M7 6V4.5h14V17h-4"/></svg>Thẻ ghi nhớ</a>
+  <a href="#/tien-do" data-tab="tiendo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Tiến độ</a>
+</div></nav>
 
 <script>
 const SB_URL = 'https://wbnevsbymrvkbsyofycg.supabase.co';
 const SB_KEY = 'sb_publishable_6F4P6c5grp7DkLNGB6EmTA_bFTKJxUK'; // khóa công khai, chỉ đọc được những gì được cho phép
 const H = { apikey: SB_KEY, 'Content-Type': 'application/json' };
+async function ok(r) { if (!r.ok) throw new Error(`máy chủ trả lỗi ${r.status}`); return r.json(); }
 const api = {
-  get: (path) => fetch(`${SB_URL}/rest/v1/${path}`, { headers: H }).then(ok),
-  rpc: (fn, body) => fetch(`${SB_URL}/rest/v1/rpc/${fn}`, { method: 'POST', headers: H, body: JSON.stringify(body) }).then(ok),
+  get: p => fetch(`${SB_URL}/rest/v1/${p}`, { headers: H }).then(ok),
+  rpc: (fn, b) => fetch(`${SB_URL}/rest/v1/rpc/${fn}`, { method: 'POST', headers: H, body: JSON.stringify(b) }).then(ok),
 };
-async function ok(r) { if (!r.ok) throw new Error(`Máy chủ trả lỗi ${r.status}`); return r.json(); }
-
-const $view = document.getElementById('view'), $hdr = document.getElementById('hdr'), $bar = document.getElementById('bar');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEYS = ['A','B','C','D','E','F'];
-let deferredInstall = null;
+const $view = document.getElementById('view'), $hdr = document.getElementById('hdr'), $bar = document.getElementById('bar');
+
+// Tiến độ lưu trên máy của người học
+const store = {
+  get() { try { return JSON.parse(localStorage.getItem('tiendo') || '{}'); } catch { return {}; } },
+  set(v) { try { localStorage.setItem('tiendo', JSON.stringify(v)); } catch {} },
+  mod(f) { const v = this.get(); v.sec ??= {}; v.best ??= {}; v.known ??= {}; f(v); this.set(v); },
+};
+const P = () => { const v = store.get(); v.sec ??= {}; v.best ??= {}; v.known ??= {}; return v; };
+
+// Dữ liệu dùng chung, tải một lần
+let DATA = null;
+async function data() {
+  if (DATA) return DATA;
+  const [courses, lessons, sections, cards] = await Promise.all([
+    api.get('courses?select=*&order=sort'), api.get('lessons?select=*&order=sort'),
+    api.get('sections?select=*&order=sort'), api.get('cards?select=*&order=sort'),
+  ]);
+  DATA = { courses, lessons, sections, cards };
+  return DATA;
+}
+const courseOf = l => DATA.courses.find(c => c.id === l.course_id) || {};
+const color = l => courseOf(l).color || '#16213A';
+let currentCourse = null; try { currentCourse = localStorage.getItem('mon'); } catch {}
 
 function header(title, back) {
-  $hdr.innerHTML = (back ? `<button id="back" aria-label="Quay lại">‹ Danh sách</button>` : '') + `<div class="title">${esc(title)}</div>`;
-  if (back) document.getElementById('back').onclick = () => { location.hash = ''; };
+  $hdr.innerHTML = (back ? `<button id="back">‹ ${esc(back.label)}</button>` : '') + `<div class="title">${esc(title)}</div>`;
+  if (back) document.getElementById('back').onclick = () => { location.hash = back.to; };
 }
 function progress(i, n) { $bar.hidden = n == null; if (n) $bar.firstElementChild.style.width = `${(i / n) * 100}%`; }
-function showError(e) { $view.innerHTML = `<div class="err">Không tải được dữ liệu. ${esc(e.message)}. Kiểm tra kết nối mạng rồi thử lại.</div><div class="actions"><button class="btn" onclick="route()">Thử lại</button></div>`; }
+function tab(name) { document.querySelectorAll('nav.tabs a').forEach(a => { if (a.dataset.tab === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }); }
+function showError(e) { $view.innerHTML = `<div class="err">Không tải được dữ liệu, ${esc(e.message)}. Kiểm tra kết nối mạng rồi thử lại.</div><div class="actions"><button class="btn" onclick="DATA=null;route()">Thử lại</button></div>`; }
 
-async function home() {
-  header('Ôn tập kinh tế'); progress(0, null);
-  $view.innerHTML = `<h1>Ôn tập theo bài</h1><p class="lead">Chọn một bài để luyện. Mỗi câu có giải thích ngay sau khi trả lời, có cả câu hỏi bằng hình.</p><div id="inst" class="install"><button class="btn ghost" id="instbtn">Cài lên màn hình chính</button></div><div id="list">Đang tải…</div>`;
-  if (deferredInstall) showInstall();
-  try {
-    const [courses, lessons] = await Promise.all([api.get('courses?select=*&order=sort'), api.get('lessons?select=*&order=sort')]);
-    document.getElementById('list').innerHTML = courses.map(c => `
-      <section class="course"><h2>${esc(c.title)}</h2>
-      ${lessons.filter(l => l.course_id === c.id).map(l => `<button class="lesson" style="--c:${esc(c.color || '#16213A')}" data-id="${l.id}">${esc(l.title)}<small>Luyện tập có giải thích</small></button>`).join('')}
-      </section>`).join('') || 'Chưa có bài nào.';
-    document.querySelectorAll('.lesson').forEach(b => b.onclick = () => { location.hash = `#bai/${b.dataset.id}`; });
-  } catch (e) { showError(e); }
+function courseChips() {
+  if (!currentCourse || !DATA.courses.some(c => c.id === currentCourse)) currentCourse = DATA.courses[0]?.id;
+  return `<div class="chips" role="group" aria-label="Chọn môn">${DATA.courses.map(c => `<button class="chip" data-c="${esc(c.id)}" aria-pressed="${c.id === currentCourse}">${esc(c.title)}</button>`).join('')}</div>`;
 }
+function bindChips(rerender) { document.querySelectorAll('.chip').forEach(b => b.onclick = () => { currentCourse = b.dataset.c; try { localStorage.setItem('mon', currentCourse); } catch {} rerender(); }); }
+const lessonsOf = cid => DATA.lessons.filter(l => l.course_id === cid);
+const secsOf = lid => DATA.sections.filter(s => s.lesson_id === lid);
+const cardsOf = lid => DATA.cards.filter(c => c.lesson_id === lid);
 
-async function lesson(id) {
-  header('Đang tải…', true);
-  $view.innerHTML = '<p class="lead" style="margin-top:28px">Đang tải câu hỏi…</p>';
-  let qs, title;
-  try {
-    const [ls, q] = await Promise.all([api.get(`lessons?select=title&id=eq.${encodeURIComponent(id)}`), api.rpc('get_questions', { p_lesson: Number(id) })]);
-    qs = q; title = ls[0]?.title || 'Bài';
-  } catch (e) { return showError(e); }
-  header(title, true);
-  const answers = []; let i = 0;
-
+// HỌC: danh sách bài theo môn
+async function viewHoc() {
+  tab('hoc'); header('Học'); progress(0, null);
+  try { await data(); } catch (e) { return showError(e); }
   const render = () => {
-    progress(i, qs.length);
-    const q = qs[i], pics = q.choices.some(c => c.image_url);
-    $view.innerHTML = `<div class="q">
-      <p class="num">Câu ${i + 1} trên ${qs.length}</p>
-      <p class="prompt">${esc(q.prompt)}</p>
-      ${q.image_url ? `<div class="fig"><img src="${esc(q.image_url)}" alt="Hình minh họa cho câu hỏi"></div>` : ''}
-      <div class="choices ${pics ? 'pics' : ''}">${q.choices.map((c, k) => `
-        <button class="choice" data-k="${k}">${pics && c.image_url ? `<img src="${esc(c.image_url)}" alt="${esc(c.text)}">` : ''}<span style="display:flex;gap:10px;align-items:center"><span class="key">${KEYS[k]}</span><span>${esc(c.text)}</span></span></button>`).join('')}
-      </div><div id="fb"></div></div>`;
-    $view.querySelectorAll('.choice').forEach(b => b.onclick = () => pick(Number(b.dataset.k)));
-    window.scrollTo(0, 0);
+    const p = P();
+    $view.innerHTML = `<h1>Bản đồ môn học</h1><p class="lead">Đi lần lượt từng bài. Mỗi mục có podcast dẫn nhập và các ý chính, học xong thì đánh dấu để theo dõi tiến độ.</p>
+      <div id="inst" class="install"><button class="btn ghost" id="instbtn">Cài lên màn hình chính</button></div>
+      ${courseChips()}
+      ${lessonsOf(currentCourse).map(l => { const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
+        return `<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${ss.length ? `${ss.map(s => esc(s.code)).join(' · ')}. Đã học ${d} trên ${ss.length} mục` : 'Nội dung đang được cập nhật'}</small>${ss.length ? `<div class="meter"><i style="width:${(d / ss.length) * 100}%"></i></div>` : ''}</button>`; }).join('') || '<p class="lead">Môn này chưa có bài.</p>'}`;
+    bindChips(render);
+    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = `#/bai/${b.dataset.l}`; });
+    if (deferredInstall) showInstall();
   };
-
-  const pick = async (k) => {
-    const btns = [...$view.querySelectorAll('.choice')]; btns.forEach(b => b.disabled = true);
-    let r; try { r = await api.rpc('check_answer', { p_question: qs[i].id, p_choice: k }); } catch (e) { btns.forEach(b => b.disabled = false); document.getElementById('fb').innerHTML = `<div class="err">Không kiểm tra được đáp án. ${esc(e.message)}</div>`; return; }
-    answers.push({ q: qs[i].id, c: k });
-    btns[r.answer].classList.add('right'); if (!r.correct) btns[k].classList.add('wrong');
-    const last = i === qs.length - 1;
-    document.getElementById('fb').innerHTML = `<div class="explain ${r.correct ? '' : 'no'}"><b>${r.correct ? 'Chính xác.' : `Chưa đúng. Đáp án là ${KEYS[r.answer]}.`}</b>${esc(r.explanation)}</div>
-      <div class="actions"><button class="btn" id="next">${last ? 'Xem kết quả' : 'Câu tiếp theo'}</button></div>`;
-    const nx = document.getElementById('next'); nx.focus({ preventScroll: true });
-    nx.onclick = () => { if (last) result(); else { i++; render(); } };
-    document.getElementById('fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-  };
-
-  const result = async () => {
-    progress(1, 1);
-    let sc;
-    try { sc = await api.rpc('submit_attempt', { p_lesson: Number(id), p_name: localStorageGet('ten') || '', p_answers: answers }); }
-    catch (e) { sc = null; }
-    const score = sc ? sc.score : null, total = sc ? sc.total : qs.length;
-    $view.innerHTML = `<div class="result">
-      <p>Kết quả của bạn</p><div class="big">${score ?? '?'}/${total}</div>
-      <p>${score == null ? 'Chưa lưu được kết quả lên máy chủ.' : score === total ? 'Rất tốt. Bạn đã nắm chắc bài này.' : score >= total * .7 ? 'Khá vững. Xem lại các câu sai rồi làm lại nhé.' : 'Nên nghe lại podcast của bài rồi làm lại.'}</p>
-      <label for="ten" style="display:block;margin-top:18px">Tên hiển thị cho lần sau (không bắt buộc)</label>
-      <input id="ten" maxlength="80" placeholder="Ví dụ: Lan, lớp T2" value="${esc(localStorageGet('ten') || '')}">
-      <div class="actions"><button class="btn" id="again">Làm lại</button><button class="btn ghost" id="home">Về danh sách</button></div>
-      <p class="note">Câu hỏi đang ở giai đoạn thử nghiệm. Đây là phần ôn tập, không thay cho việc đọc giáo trình và tác phẩm gốc.</p></div>`;
-    document.getElementById('ten').onchange = e => localStorageSet('ten', e.target.value.trim());
-    document.getElementById('again').onclick = () => { answers.length = 0; i = 0; render(); };
-    document.getElementById('home').onclick = () => { location.hash = ''; };
-  };
-  if (!qs.length) { $view.innerHTML = '<p class="lead" style="margin-top:28px">Bài này chưa có câu hỏi.</p>'; return; }
   render();
 }
 
-function localStorageGet(k) { try { return localStorage.getItem(k); } catch { return null; } }
-function localStorageSet(k, v) { try { localStorage.setItem(k, v); } catch {} }
+// HỌC: trang một bài, theo từng mục
+async function viewBai(id) {
+  tab('hoc'); progress(0, null);
+  try { await data(); } catch (e) { return showError(e); }
+  const l = DATA.lessons.find(x => x.id == id); if (!l) { location.hash = '#/'; return; }
+  header(l.title, { label: 'Bản đồ', to: '#/' });
+  const p = P(), ss = secsOf(l.id), c = color(l);
+  $view.innerHTML = `<h1>${esc(l.title)}</h1><p class="lead">${esc(courseOf(l).title)}</p>
+    ${ss.map(s => `<article class="sec" style="--c:${esc(c)}">
+      <div class="code">Mục ${esc(s.code)}</div><h2>${esc(s.title)}</h2>${s.pages ? `<p class="pages">Giáo trình, ${esc(s.pages)}</p>` : ''}
+      <ul>${(s.key_points || []).map(k => `<li>${esc(k)}</li>`).join('')}</ul>
+      <div class="tools">${s.podcast_url ? `<button class="btn ghost small play" data-s="${s.id}">Nghe ${esc(s.podcast_title || 'podcast')}</button>` : ''}
+        <button class="btn ghost small done-btn" data-s="${s.id}" aria-pressed="${!!p.sec[s.id]}">${p.sec[s.id] ? 'Đã học' : 'Đánh dấu đã học'}</button></div>
+      <div class="player" id="pl-${s.id}"></div></article>`).join('') || '<p class="lead">Nội dung bài này đang được cập nhật.</p>'}
+    <div class="actions"><button class="btn" onclick="location.hash='#/on-tap/${l.id}'">Ôn tập bài này</button>${cardsOf(l.id).length ? `<button class="btn ghost" onclick="location.hash='#/the/${l.id}'">Thẻ ghi nhớ</button>` : ''}</div>
+    <p class="note">Ý chính chỉ để định hướng. Người học cần đọc trực tiếp giáo trình và tác phẩm gốc.</p>`;
+  document.querySelectorAll('.play').forEach(b => b.onclick = () => {
+    const s = ss.find(x => x.id == b.dataset.s), box = document.getElementById(`pl-${s.id}`);
+    if (box.innerHTML) { box.innerHTML = ''; return; }
+    const m = s.podcast_url.match(/episode\/([A-Za-z0-9]+)/);
+    box.innerHTML = m ? `<iframe src="https://open.spotify.com/embed/episode/${m[1]}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="${esc(s.podcast_title)}"></iframe>` : `<a href="${esc(s.podcast_url)}">Mở podcast</a>`;
+  });
+  document.querySelectorAll('.done-btn').forEach(b => b.onclick = () => {
+    const on = b.getAttribute('aria-pressed') !== 'true';
+    store.mod(v => { if (on) v.sec[b.dataset.s] = 1; else delete v.sec[b.dataset.s]; });
+    b.setAttribute('aria-pressed', on); b.textContent = on ? 'Đã học' : 'Đánh dấu đã học';
+  });
+}
 
-function route() { const m = location.hash.match(/^#bai\/(\d+)/); m ? lesson(m[1]) : home(); }
+// ÔN TẬP: chọn bài
+async function viewOnTapList() {
+  tab('ontap'); header('Ôn tập'); progress(0, null);
+  try { await data(); } catch (e) { return showError(e); }
+  const render = () => { const p = P();
+    $view.innerHTML = `<h1>Ôn tập theo bài</h1><p class="lead">Trả lời từng câu, xem giải thích ngay. Có cả câu hỏi bằng hình.</p>${courseChips()}
+      ${lessonsOf(currentCourse).map(l => { const b = p.best[l.id]; return `<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${b ? `Điểm cao nhất ${b.score}/${b.total}` : 'Chưa làm'}</small></button>`; }).join('')}`;
+    bindChips(render); document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = `#/on-tap/${b.dataset.l}`; }); };
+  render();
+}
+
+// ÔN TẬP: làm bài
+async function viewQuiz(id) {
+  tab('ontap'); header('Đang tải…', { label: 'Ôn tập', to: '#/on-tap' });
+  $view.innerHTML = '<p class="lead" style="margin-top:24px">Đang tải câu hỏi…</p>';
+  let qs; try { await data(); qs = await api.rpc('get_questions', { p_lesson: Number(id) }); } catch (e) { return showError(e); }
+  const l = DATA.lessons.find(x => x.id == id) || { title: 'Bài' };
+  header(l.title, { label: 'Ôn tập', to: '#/on-tap' });
+  if (!qs.length) { $view.innerHTML = '<p class="lead" style="margin-top:24px">Bài này chưa có câu hỏi.</p>'; return; }
+  const answers = []; let i = 0;
+  const render = () => {
+    progress(i, qs.length);
+    const q = qs[i], pics = q.choices.some(c => c.image_url);
+    $view.innerHTML = `<div class="q"><p class="num">Câu ${i + 1} trên ${qs.length}</p><p class="prompt">${esc(q.prompt)}</p>
+      ${q.image_url ? `<div class="fig"><img src="${esc(q.image_url)}" alt="Hình minh họa cho câu hỏi"></div>` : ''}
+      <div class="choices ${pics ? 'pics' : ''}">${q.choices.map((c, k) => `<button class="choice" data-k="${k}">${pics && c.image_url ? `<img src="${esc(c.image_url)}" alt="${esc(c.text)}">` : ''}<span class="lab"><span class="key">${KEYS[k]}</span><span>${esc(c.text)}</span></span></button>`).join('')}</div><div id="fb"></div></div>`;
+    $view.querySelectorAll('.choice').forEach(b => b.onclick = () => pick(Number(b.dataset.k)));
+    window.scrollTo(0, 0);
+  };
+  const pick = async k => {
+    const btns = [...$view.querySelectorAll('.choice')]; btns.forEach(b => b.disabled = true);
+    let r; try { r = await api.rpc('check_answer', { p_question: qs[i].id, p_choice: k }); }
+    catch (e) { btns.forEach(b => b.disabled = false); document.getElementById('fb').innerHTML = `<div class="err">Không kiểm tra được đáp án, ${esc(e.message)}.</div>`; return; }
+    answers.push({ q: qs[i].id, c: k });
+    btns[r.answer].classList.add('right'); if (!r.correct) btns[k].classList.add('wrong');
+    const last = i === qs.length - 1;
+    document.getElementById('fb').innerHTML = `<div class="explain ${r.correct ? '' : 'no'}"><b>${r.correct ? 'Chính xác.' : `Chưa đúng. Đáp án là ${KEYS[r.answer]}.`}</b>${esc(r.explanation)}</div><div class="actions"><button class="btn" id="next">${last ? 'Xem kết quả' : 'Câu tiếp theo'}</button></div>`;
+    const nx = document.getElementById('next'); nx.onclick = () => { if (last) result(); else { i++; render(); } };
+    document.getElementById('fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+  const result = async () => {
+    progress(1, 1);
+    let sc = null; try { sc = await api.rpc('submit_attempt', { p_lesson: Number(id), p_name: '', p_answers: answers }); } catch {}
+    if (sc) store.mod(v => { const b = v.best[id]; if (!b || sc.score > b.score) v.best[id] = sc; });
+    const score = sc?.score, total = sc?.total ?? qs.length;
+    $view.innerHTML = `<div class="result"><p>Kết quả của bạn</p><div class="big">${score ?? '?'}/${total}</div>
+      <p>${score == null ? 'Chưa lưu được kết quả lên máy chủ.' : score === total ? 'Rất tốt. Bạn đã nắm chắc bài này.' : score >= total * .7 ? 'Khá vững. Xem lại các câu sai rồi làm lại nhé.' : 'Nên nghe lại podcast của bài rồi làm lại.'}</p>
+      <div class="actions"><button class="btn" id="again">Làm lại</button><button class="btn ghost" onclick="location.hash='#/bai/${id}'">Xem lại bài</button></div>
+      <p class="note">Câu hỏi đang ở giai đoạn thử nghiệm. Đây là phần ôn tập, không thay cho việc đọc giáo trình và tác phẩm gốc.</p></div>`;
+    document.getElementById('again').onclick = () => { answers.length = 0; i = 0; render(); };
+  };
+  render();
+}
+
+// THẺ GHI NHỚ
+async function viewTheList() {
+  tab('the'); header('Thẻ ghi nhớ'); progress(0, null);
+  try { await data(); } catch (e) { return showError(e); }
+  const render = () => { const p = P();
+    $view.innerHTML = `<h1>Thẻ ghi nhớ</h1><p class="lead">Chạm vào thẻ để lật. Thẻ nào đã thuộc thì đánh dấu, thẻ chưa thuộc sẽ quay lại sau.</p>${courseChips()}
+      ${lessonsOf(currentCourse).map(l => { const cs = cardsOf(l.id), k = cs.filter(c => p.known[c.id]).length;
+        return cs.length ? `<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>Đã thuộc ${k} trên ${cs.length} thẻ</small><div class="meter"><i style="width:${(k / cs.length) * 100}%"></i></div></button>` : ''; }).join('') || '<p class="lead">Môn này chưa có thẻ.</p>'}`;
+    bindChips(render); document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = `#/the/${b.dataset.l}`; }); };
+  render();
+}
+async function viewThe(id) {
+  tab('the');
+  try { await data(); } catch (e) { return showError(e); }
+  const l = DATA.lessons.find(x => x.id == id); if (!l) { location.hash = '#/the'; return; }
+  header(l.title, { label: 'Thẻ', to: '#/the' });
+  let deck = cardsOf(l.id).filter(c => !P().known[c.id]);
+  if (!deck.length) deck = cardsOf(l.id).slice();
+  deck.sort(() => Math.random() - .5);
+  let i = 0;
+  const render = () => {
+    if (i >= deck.length) {
+      progress(1, 1);
+      const cs = cardsOf(l.id), k = cs.filter(c => P().known[c.id]).length;
+      $view.innerHTML = `<div class="result"><p>Hết lượt</p><div class="big">${k}/${cs.length}</div><p>thẻ đã thuộc</p>
+        <div class="actions"><button class="btn" id="again">Học tiếp thẻ chưa thuộc</button><button class="btn ghost" onclick="location.hash='#/on-tap/${l.id}'">Ôn tập bài này</button></div></div>`;
+      document.getElementById('again').onclick = () => viewThe(id);
+      return;
+    }
+    progress(i, deck.length);
+    const c = deck[i];
+    $view.innerHTML = `<p class="lead" style="margin:20px 0 0">Thẻ ${i + 1} trên ${deck.length}</p>
+      <div class="flash"><button class="card" id="card" aria-label="Lật thẻ">
+        <div class="face" style="--c:${esc(color(l))}"><div class="term">${esc(c.term)}</div><div class="hint">Chạm để xem nghĩa</div></div>
+        <div class="face back" style="--c:${esc(color(l))}">${esc(c.definition)}</div></button></div>
+      <div class="actions"><button class="btn ghost" id="again">Ôn lại</button><button class="btn" id="known">Đã thuộc</button></div>`;
+    const card = document.getElementById('card'); card.onclick = () => card.classList.toggle('flipped');
+    document.getElementById('known').onclick = () => { store.mod(v => v.known[c.id] = 1); i++; render(); };
+    document.getElementById('again').onclick = () => { deck.push(c); i++; render(); };
+  };
+  render();
+}
+
+// TIẾN ĐỘ
+async function viewTienDo() {
+  tab('tiendo'); header('Tiến độ'); progress(0, null);
+  try { await data(); } catch (e) { return showError(e); }
+  const p = P();
+  $view.innerHTML = `<h1>Tiến độ của bạn</h1><p class="lead">Tiến độ được lưu trên máy này. Đổi điện thoại hoặc xóa dữ liệu trình duyệt thì tiến độ sẽ bắt đầu lại.</p>
+    ${DATA.courses.map(c => { const ls = lessonsOf(c.id), ss = ls.flatMap(l => secsOf(l.id)), cs = ls.flatMap(l => cardsOf(l.id));
+      const done = ss.filter(s => p.sec[s.id]).length, kn = cs.filter(x => p.known[x.id]).length, quiz = ls.filter(l => p.best[l.id]);
+      return `<section class="stat" style="--c:${esc(c.color)}"><h2>${esc(c.title)}</h2><dl>
+        <dt>Mục đã học</dt><dd>${done}/${ss.length}</dd>
+        <dt>Bài đã ôn tập</dt><dd>${quiz.length}/${ls.length}</dd>
+        ${quiz.map(l => `<dt>${esc(l.title.split('.')[0])}, điểm cao nhất</dt><dd>${p.best[l.id].score}/${p.best[l.id].total}</dd>`).join('')}
+        <dt>Thẻ đã thuộc</dt><dd>${kn}/${cs.length}</dd></dl></section>`; }).join('')}
+    <div class="actions"><button class="btn ghost" id="reset">Xóa tiến độ trên máy này</button></div>`;
+  document.getElementById('reset').onclick = () => { if (confirm('Xóa toàn bộ tiến độ đã lưu trên máy này?')) { store.set({}); viewTienDo(); } };
+}
+
+function route() {
+  const h = location.hash || '#/';
+  let m;
+  if ((m = h.match(/^#\/bai\/(\d+)/))) return viewBai(m[1]);
+  if ((m = h.match(/^#\/on-tap\/(\d+)/)) || (m = h.match(/^#bai\/(\d+)/))) return viewQuiz(m[1]);
+  if (h.startsWith('#/on-tap')) return viewOnTapList();
+  if ((m = h.match(/^#\/the\/(\d+)/))) return viewThe(m[1]);
+  if (h.startsWith('#/the')) return viewTheList();
+  if (h.startsWith('#/tien-do')) return viewTienDo();
+  return viewHoc();
+}
 addEventListener('hashchange', route);
 route();
 
-function showInstall() { const el = document.getElementById('inst'); if (!el) return; el.style.display = 'block'; document.getElementById('instbtn').onclick = async () => { deferredInstall.prompt(); await deferredInstall.userChoice; deferredInstall = null; el.style.display = 'none'; }; }
+let deferredInstall = null;
+function showInstall() { const el = document.getElementById('inst'); if (!el || !deferredInstall) return; el.style.display = 'block'; document.getElementById('instbtn').onclick = async () => { deferredInstall.prompt(); await deferredInstall.userChoice; deferredInstall = null; el.style.display = 'none'; }; }
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredInstall = e; showInstall(); });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
