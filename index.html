@@ -97,7 +97,16 @@
 
   /* Podcasts: the colored bar is the series' cover color */
   .shows { list-style: none; margin: 0; padding: 0; max-width: 40em; display: grid; gap: 14px; }
-  .shows li { border-left: 5px solid var(--c); padding: 6px 0 6px 18px; }
+  .shows li {
+    display: grid; grid-template-columns: 96px 1fr; column-gap: 18px; align-items: start;
+    border-left: 5px solid var(--c); padding: 6px 0 6px 16px;
+  }
+  .shows .cover { width: 96px; height: 96px; display: block; object-fit: cover; background: var(--c); grid-row: span 3; }
+  .shows h3, .shows p, .shows .listen, .shows .soon { grid-column: 2; }
+  @media (max-width: 420px) {
+    .shows li { grid-template-columns: 72px 1fr; column-gap: 14px; }
+    .shows .cover { width: 72px; height: 72px; }
+  }
   .shows p { margin: 0 0 6px; font-size: 1rem; }
   .shows .listen { font-family: var(--sans); font-size: .875rem; font-weight: 500; }
   .shows .soon { font-family: var(--sans); font-size: .8125rem; color: var(--ink-soft); }
@@ -166,26 +175,31 @@
       <p class="muted">Các chuỗi bài nghe ngắn giúp người học làm quen với môn học trước khi đọc giáo trình và tác phẩm gốc. Phần âm thanh được thu bằng công cụ AI, nội dung do Nguyễn Thái Bình biên soạn.</p>
       <ul class="shows">
         <li style="--c: var(--bordeaux)">
+          <img class="cover" src="https://i.scdn.co/image/ab6765630000ba8a1068a921d267bd013cd190a4" alt="Ảnh bìa chuỗi Kinh tế chính trị Mác Lênin" width="96" height="96" loading="lazy">
           <h3>Kinh tế chính trị Mác Lênin (dẫn nhập)</h3>
           <p>Mỗi tập đi qua một mục của giáo trình, từ hàng hóa và thị trường đến giá trị thặng dư và tích lũy tư bản.</p>
           <a class="listen" href="https://open.spotify.com/show/0VXhMCeel01kU3oVejEaH5">Nghe trên Spotify</a>
         </li>
         <li style="--c: var(--navy)">
+          <span class="cover" aria-hidden="true"></span>
           <h3>Nhập môn kinh tế học qua lịch sử tư tưởng</h3>
           <p>Hai mươi tập đi theo các thời kỳ. Mỗi thời đại đặt ra vấn đề gì, các nhà tư tưởng trả lời ra sao và đề xuất công cụ gì cho nhà nước.</p>
           <span class="soon">Đường dẫn sắp cập nhật</span>
         </li>
         <li style="--c: var(--ochre)">
+          <img class="cover" src="https://i.scdn.co/image/ab6765630000ba8af32cfb9d42ab159b2a90105d" alt="Ảnh bìa chuỗi Quản trị kinh doanh" width="96" height="96" loading="lazy">
           <h3>Quản trị kinh doanh (nhập môn)</h3>
           <p>Phần tổng quát của quản trị kinh doanh, mỗi tập một chương theo giáo trình Management của Robbins và Coulter.</p>
           <a class="listen" href="https://open.spotify.com/show/0OtLgFOgWoxGaOx7wr6MOa">Nghe trên Spotify</a>
         </li>
         <li style="--c: var(--teal)">
+          <span class="cover" aria-hidden="true"></span>
           <h3>Giáo dục chính trị</h3>
           <p>Chuỗi dẫn nhập cho học phần Giáo dục chính trị bậc cao đẳng.</p>
           <span class="soon">Đường dẫn sắp cập nhật</span>
         </li>
         <li style="--c: var(--olive)">
+          <span class="cover" aria-hidden="true"></span>
           <h3>Kinh tế học ứng dụng (dẫn nhập)</h3>
           <p>Những khối bài ngắn về kinh tế học hành vi, kinh tế học phát triển và các chủ đề ứng dụng khác.</p>
           <span class="soon">Đường dẫn sắp cập nhật</span>
