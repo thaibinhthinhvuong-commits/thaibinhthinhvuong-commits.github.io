@@ -8,7 +8,7 @@
 <meta property="og:title" content="Nguyễn Thái Bình">
 <meta property="og:description" content="Kinh tế chính trị, quản trị và chính sách công. Giảng dạy, podcast dẫn nhập và sách.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316213A'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23F3F4F1' text-anchor='middle'%3ET%E2%80%B2%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316213A'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23F3F4F1' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap&subset=vietnamese" rel="stylesheet">
@@ -72,40 +72,11 @@
   .hero { padding: 64px 0 56px; border-bottom: 1px solid var(--rule); }
   .hero h1 {
     font-family: var(--sans); font-weight: 600;
-    font-size: clamp(1.75rem, 4.2vw, 2.5rem); line-height: 1.15;
+    font-size: clamp(2.25rem, 6vw, 3.5rem); line-height: 1.1;
     margin: 0 0 8px; letter-spacing: -0.01em;
   }
   .hero .role { font-family: var(--sans); color: var(--ink-soft); margin: 0; font-size: 1rem; line-height: 1.5; max-width: 36em; }
 
-  .circuit { margin: 56px 0 0; }
-  .formula {
-    font-family: var(--serif); font-style: italic; font-weight: 400;
-    font-size: clamp(2.6rem, 11vw, 6rem);
-    line-height: 1; letter-spacing: -0.02em;
-    white-space: nowrap; margin: 0;
-    display: flex; align-items: baseline; flex-wrap: nowrap;
-  }
-  .formula .t { color: var(--ink); }
-  .formula .op { color: var(--ink-soft); font-style: normal; padding: 0 .12em; }
-  .formula .gap { color: var(--rule); font-style: normal; padding: 0 .08em; letter-spacing: .04em; }
-  .formula .sx { font-style: normal; font-family: var(--sans); font-weight: 500; font-size: .62em; }
-  .formula span { opacity: 1; }
-  @media (prefers-reduced-motion: no-preference) {
-    .formula span { opacity: 0; animation: in .5s ease-out forwards; }
-    .formula span:nth-child(1) { animation-delay: .05s; }
-    .formula span:nth-child(2) { animation-delay: .15s; }
-    .formula span:nth-child(3) { animation-delay: .25s; }
-    .formula span:nth-child(4) { animation-delay: .45s; }
-    .formula span:nth-child(5) { animation-delay: .65s; }
-    .formula span:nth-child(6) { animation-delay: .85s; }
-    .formula span:nth-child(7) { animation-delay: 1.05s; }
-    .formula span:nth-child(8) { animation-delay: 1.15s; }
-    .formula span:nth-child(9) { animation-delay: 1.25s; }
-  }
-  @keyframes in { to { opacity: 1; } }
-  .circuit figcaption {
-    margin-top: 20px; max-width: 34em; color: var(--ink-soft); font-size: 1rem;
-  }
 
   /* Sections */
   main section { padding: 56px 0; border-bottom: 1px solid var(--rule); }
@@ -165,11 +136,6 @@
   <header class="hero">
     <h1>Nguyễn Thái Bình</h1>
     <p class="role">Giảng viên Kinh tế chính trị</p>
-
-    <figure class="circuit">
-      <p class="formula" aria-label="T, H, sản xuất, H phẩy, T phẩy"><span class="t">T</span><span class="op">–</span><span class="t">H</span><span class="gap">…</span><span class="sx">SX</span><span class="gap">…</span><span class="t">H′</span><span class="op">–</span><span class="t">T′</span></p>
-      <figcaption>Công thức vận động của tư bản, một trong những khái niệm nền tảng của môn Kinh tế chính trị.</figcaption>
-    </figure>
   </header>
 
   <main>
