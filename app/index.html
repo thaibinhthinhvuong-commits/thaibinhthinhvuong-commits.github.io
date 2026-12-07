@@ -31,6 +31,8 @@
   header.top .in { max-width:640px; margin:0 auto; display:flex; align-items:center; gap:12px; min-height:30px; }
   header.top button { color:var(--paper); background:none; border:0; padding:4px 0; cursor:pointer; font-size:.95rem; white-space:nowrap; }
   header.top .title { font-weight:600; font-size:1.05rem; flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  header.top .in + .in { min-height:0; }
+  .chips { scrollbar-width:none; } .chips::-webkit-scrollbar { display:none; }
   .bar { height:4px; background:rgba(243,244,241,.2); margin-top:10px; flex:1; }
   .bar > i { display:block; height:100%; background:var(--paper); width:0; transition:width .25s; }
 
