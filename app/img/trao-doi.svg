@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 220' font-family='Be Vietnam Pro, Segoe UI, Arial, sans-serif'>
+<rect width='640' height='220' fill='#F3F4F1'/>
+<rect x='60' y='50' width='200' height='110' rx='8' fill='#fff' stroke='#1F3A68' stroke-width='3'/>
+<text x='160' y='100' text-anchor='middle' fill='#1F3A68' font-size='30' font-weight='700'>1 con gà</text>
+<text x='160' y='134' text-anchor='middle' fill='#4A5368' font-size='15'>người chăn nuôi</text>
+<text x='320' y='118' text-anchor='middle' fill='#7A1F2B' font-size='44' font-weight='700'>=</text>
+<rect x='380' y='50' width='200' height='110' rx='8' fill='#fff' stroke='#9A6A12' stroke-width='3'/>
+<text x='480' y='100' text-anchor='middle' fill='#9A6A12' font-size='30' font-weight='700'>10 kg thóc</text>
+<text x='480' y='134' text-anchor='middle' fill='#4A5368' font-size='15'>người trồng lúa</text>
+<text x='320' y='200' text-anchor='middle' fill='#4A5368' font-size='15'>Trao đổi trực tiếp, thỉnh thoảng mới diễn ra</text>
+</svg>

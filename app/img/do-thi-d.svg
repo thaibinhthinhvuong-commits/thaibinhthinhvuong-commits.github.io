@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 240' font-family='Be Vietnam Pro, Segoe UI, Arial, sans-serif'>
+<rect width='300' height='240' fill='#fff'/>
+<line x1='40' y1='20' x2='40' y2='200' stroke='#16213A' stroke-width='2'/><line x1='40' y1='200' x2='285' y2='200' stroke='#16213A' stroke-width='2'/>
+<text x='14' y='30' fill='#16213A' font-size='14' font-weight='600'>P</text><text x='270' y='222' fill='#16213A' font-size='14' font-weight='600'>Q</text>
+<line x1='60' y1='40' x2='260' y2='180' stroke='#1F3A68' stroke-width='3'/><text x='262' y='176' fill='#1F3A68' font-size='14' font-weight='700'>D</text>
+<line x1='60' y1='180' x2='260' y2='40' stroke='#7A1F2B' stroke-width='3'/><text x='262' y='44' fill='#7A1F2B' font-size='14' font-weight='700'>S</text>
+<line x1='40' y1='50' x2='280' y2='50' stroke='#9A6A12' stroke-width='2' stroke-dasharray='6 5'/><text x='8' y='55' fill='#9A6A12' font-size='13' font-weight='700'>P₁</text>
+</svg>

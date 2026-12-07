@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ôn tập kinh tế</title>
+<meta name="description" content="Ôn tập các môn khối ngành kinh tế bằng câu hỏi có giải thích, kể cả câu hỏi bằng hình.">
+<meta name="theme-color" content="#16213A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ôn tập">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F3F4F1; --card: #FFFFFF; --ink: #16213A; --ink-soft: #4A5368; --rule: #CDD1CB;
+    --accent: #7A1F2B; --right: #1E7C74; --right-bg: #E3F1EE; --wrong: #B23A3A; --wrong-bg: #F8E6E4;
+    --serif: "Literata", Georgia, serif; --sans: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+  button, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 18px calc(28px + env(safe-area-inset-bottom)); }
+  header.top { position: sticky; top: 0; z-index: 3; background: var(--ink); color: var(--paper); padding: calc(12px + env(safe-area-inset-top)) 18px 12px; }
+  header.top .in { max-width: 640px; margin: 0 auto; display: flex; align-items: center; gap: 12px; min-height: 32px; }
+  header.top a, header.top button { color: var(--paper); text-decoration: none; background: none; border: 0; padding: 4px 0; cursor: pointer; font-size: .95rem; }
+  header.top .title { font-weight: 600; font-size: 1.05rem; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar { height: 4px; background: rgba(243,244,241,.2); margin-top: 10px; }
+  .bar > i { display: block; height: 100%; background: var(--paper); width: 0; transition: width .25s; }
+  @media (prefers-reduced-motion: reduce) { .bar > i { transition: none; } }
+
+  h1 { font-size: 1.6rem; line-height: 1.2; margin: 28px 0 6px; }
+  .lead { color: var(--ink-soft); margin: 0 0 24px; line-height: 1.55; font-family: var(--serif); }
+  .course { margin: 0 0 22px; }
+  .course h2 { font-size: 1rem; margin: 0 0 8px; color: var(--ink-soft); font-weight: 600; }
+  .lesson { display: block; width: 100%; text-align: left; background: var(--card); border: 0; border-left: 5px solid var(--c); padding: 14px 16px; margin: 0 0 8px; cursor: pointer; font-weight: 500; line-height: 1.4; }
+  .lesson small { display: block; color: var(--ink-soft); font-weight: 400; margin-top: 4px; }
+
+  .q { margin: 22px 0 0; }
+  .q .num { color: var(--ink-soft); font-size: .9rem; margin: 0 0 6px; }
+  .q .prompt { font-family: var(--serif); font-size: 1.2rem; line-height: 1.45; margin: 0 0 14px; }
+  .q .fig { background: var(--card); padding: 8px; margin: 0 0 14px; }
+  .q .fig img { display: block; width: 100%; height: auto; }
+  .choices { display: grid; gap: 8px; }
+  .choices.pics { grid-template-columns: 1fr 1fr; }
+  .choice { text-align: left; background: var(--card); border: 2px solid transparent; padding: 13px 14px; cursor: pointer; line-height: 1.4; display: flex; gap: 10px; align-items: flex-start; }
+  .choice .key { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--paper); display: grid; place-items: center; font-weight: 600; font-size: .85rem; }
+  .choices.pics .choice { flex-direction: column; align-items: stretch; padding: 8px; }
+  .choices.pics .choice img { width: 100%; height: auto; display: block; }
+  .choice:hover:not([disabled]) { border-color: var(--rule); }
+  .choice[disabled] { cursor: default; }
+  .choice.right { border-color: var(--right); background: var(--right-bg); }
+  .choice.wrong { border-color: var(--wrong); background: var(--wrong-bg); }
+  .choice.right .key { background: var(--right); color: #fff; }
+  .choice.wrong .key { background: var(--wrong); color: #fff; }
+  .explain { margin: 16px 0 0; padding: 14px 16px; background: var(--card); border-left: 5px solid var(--right); line-height: 1.55; font-family: var(--serif); }
+  .explain.no { border-left-color: var(--wrong); }
+  .explain b { font-family: var(--sans); display: block; margin-bottom: 4px; }
+  .actions { margin: 18px 0 0; display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn { background: var(--ink); color: var(--paper); border: 0; padding: 13px 20px; font-weight: 600; cursor: pointer; }
+  .btn.ghost { background: transparent; color: var(--ink); border: 2px solid var(--ink); }
+  .btn[disabled] { opacity: .5; cursor: default; }
+
+  .result { text-align: center; padding-top: 30px; }
+  .result .big { font-size: 3.4rem; font-weight: 700; margin: 6px 0; }
+  .result p { color: var(--ink-soft); font-family: var(--serif); }
+  .result input { width: 100%; max-width: 360px; padding: 12px; border: 2px solid var(--rule); background: var(--card); margin: 8px 0; }
+  .result .actions { justify-content: center; }
+  .note { font-size: .85rem; color: var(--ink-soft); margin-top: 28px; line-height: 1.5; }
+  .err { background: var(--wrong-bg); padding: 14px; margin-top: 20px; }
+  .install { display: none; margin: 0 0 18px; }
+</style>
+</head>
+<body>
+<header class="top"><div class="in" id="hdr"></div><div class="in"><div class="bar" id="bar" hidden style="flex:1"><i></i></div></div></header>
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<script>
+const SB_URL = 'https://wbnevsbymrvkbsyofycg.supabase.co';
+const SB_KEY = 'sb_publishable_6F4P6c5grp7DkLNGB6EmTA_bFTKJxUK'; // khóa công khai, chỉ đọc được những gì được cho phép
+const H = { apikey: SB_KEY, 'Content-Type': 'application/json' };
+const api = {
+  get: (path) => fetch(`${SB_URL}/rest/v1/${path}`, { headers: H }).then(ok),
+  rpc: (fn, body) => fetch(`${SB_URL}/rest/v1/rpc/${fn}`, { method: 'POST', headers: H, body: JSON.stringify(body) }).then(ok),
+};
+async function ok(r) { if (!r.ok) throw new Error(`Máy chủ trả lỗi ${r.status}`); return r.json(); }
+
+const $view = document.getElementById('view'), $hdr = document.getElementById('hdr'), $bar = document.getElementById('bar');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEYS = ['A','B','C','D','E','F'];
+let deferredInstall = null;
+
+function header(title, back) {
+  $hdr.innerHTML = (back ? `<button id="back" aria-label="Quay lại">‹ Danh sách</button>` : '') + `<div class="title">${esc(title)}</div>`;
+  if (back) document.getElementById('back').onclick = () => { location.hash = ''; };
+}
+function progress(i, n) { $bar.hidden = n == null; if (n) $bar.firstElementChild.style.width = `${(i / n) * 100}%`; }
+function showError(e) { $view.innerHTML = `<div class="err">Không tải được dữ liệu. ${esc(e.message)}. Kiểm tra kết nối mạng rồi thử lại.</div><div class="actions"><button class="btn" onclick="route()">Thử lại</button></div>`; }
+
+async function home() {
+  header('Ôn tập kinh tế'); progress(0, null);
+  $view.innerHTML = `<h1>Ôn tập theo bài</h1><p class="lead">Chọn một bài để luyện. Mỗi câu có giải thích ngay sau khi trả lời, có cả câu hỏi bằng hình.</p><div id="inst" class="install"><button class="btn ghost" id="instbtn">Cài lên màn hình chính</button></div><div id="list">Đang tải…</div>`;
+  if (deferredInstall) showInstall();
+  try {
+    const [courses, lessons] = await Promise.all([api.get('courses?select=*&order=sort'), api.get('lessons?select=*&order=sort')]);
+    document.getElementById('list').innerHTML = courses.map(c => `
+      <section class="course"><h2>${esc(c.title)}</h2>
+      ${lessons.filter(l => l.course_id === c.id).map(l => `<button class="lesson" style="--c:${esc(c.color || '#16213A')}" data-id="${l.id}">${esc(l.title)}<small>Luyện tập có giải thích</small></button>`).join('')}
+      </section>`).join('') || 'Chưa có bài nào.';
+    document.querySelectorAll('.lesson').forEach(b => b.onclick = () => { location.hash = `#bai/${b.dataset.id}`; });
+  } catch (e) { showError(e); }
+}
+
+async function lesson(id) {
+  header('Đang tải…', true);
+  $view.innerHTML = '<p class="lead" style="margin-top:28px">Đang tải câu hỏi…</p>';
+  let qs, title;
+  try {
+    const [ls, q] = await Promise.all([api.get(`lessons?select=title&id=eq.${encodeURIComponent(id)}`), api.rpc('get_questions', { p_lesson: Number(id) })]);
+    qs = q; title = ls[0]?.title || 'Bài';
+  } catch (e) { return showError(e); }
+  header(title, true);
+  const answers = []; let i = 0;
+
+  const render = () => {
+    progress(i, qs.length);
+    const q = qs[i], pics = q.choices.some(c => c.image_url);
+    $view.innerHTML = `<div class="q">
+      <p class="num">Câu ${i + 1} trên ${qs.length}</p>
+      <p class="prompt">${esc(q.prompt)}</p>
+      ${q.image_url ? `<div class="fig"><img src="${esc(q.image_url)}" alt="Hình minh họa cho câu hỏi"></div>` : ''}
+      <div class="choices ${pics ? 'pics' : ''}">${q.choices.map((c, k) => `
+        <button class="choice" data-k="${k}">${pics && c.image_url ? `<img src="${esc(c.image_url)}" alt="${esc(c.text)}">` : ''}<span style="display:flex;gap:10px;align-items:center"><span class="key">${KEYS[k]}</span><span>${esc(c.text)}</span></span></button>`).join('')}
+      </div><div id="fb"></div></div>`;
+    $view.querySelectorAll('.choice').forEach(b => b.onclick = () => pick(Number(b.dataset.k)));
+    window.scrollTo(0, 0);
+  };
+
+  const pick = async (k) => {
+    const btns = [...$view.querySelectorAll('.choice')]; btns.forEach(b => b.disabled = true);
+    let r; try { r = await api.rpc('check_answer', { p_question: qs[i].id, p_choice: k }); } catch (e) { btns.forEach(b => b.disabled = false); document.getElementById('fb').innerHTML = `<div class="err">Không kiểm tra được đáp án. ${esc(e.message)}</div>`; return; }
+    answers.push({ q: qs[i].id, c: k });
+    btns[r.answer].classList.add('right'); if (!r.correct) btns[k].classList.add('wrong');
+    const last = i === qs.length - 1;
+    document.getElementById('fb').innerHTML = `<div class="explain ${r.correct ? '' : 'no'}"><b>${r.correct ? 'Chính xác.' : `Chưa đúng. Đáp án là ${KEYS[r.answer]}.`}</b>${esc(r.explanation)}</div>
+      <div class="actions"><button class="btn" id="next">${last ? 'Xem kết quả' : 'Câu tiếp theo'}</button></div>`;
+    const nx = document.getElementById('next'); nx.focus({ preventScroll: true });
+    nx.onclick = () => { if (last) result(); else { i++; render(); } };
+    document.getElementById('fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+
+  const result = async () => {
+    progress(1, 1);
+    let sc;
+    try { sc = await api.rpc('submit_attempt', { p_lesson: Number(id), p_name: localStorageGet('ten') || '', p_answers: answers }); }
+    catch (e) { sc = null; }
+    const score = sc ? sc.score : null, total = sc ? sc.total : qs.length;
+    $view.innerHTML = `<div class="result">
+      <p>Kết quả của bạn</p><div class="big">${score ?? '?'}/${total}</div>
+      <p>${score == null ? 'Chưa lưu được kết quả lên máy chủ.' : score === total ? 'Rất tốt. Bạn đã nắm chắc bài này.' : score >= total * .7 ? 'Khá vững. Xem lại các câu sai rồi làm lại nhé.' : 'Nên nghe lại podcast của bài rồi làm lại.'}</p>
+      <label for="ten" style="display:block;margin-top:18px">Tên hiển thị cho lần sau (không bắt buộc)</label>
+      <input id="ten" maxlength="80" placeholder="Ví dụ: Lan, lớp T2" value="${esc(localStorageGet('ten') || '')}">
+      <div class="actions"><button class="btn" id="again">Làm lại</button><button class="btn ghost" id="home">Về danh sách</button></div>
+      <p class="note">Câu hỏi đang ở giai đoạn thử nghiệm. Đây là phần ôn tập, không thay cho việc đọc giáo trình và tác phẩm gốc.</p></div>`;
+    document.getElementById('ten').onchange = e => localStorageSet('ten', e.target.value.trim());
+    document.getElementById('again').onclick = () => { answers.length = 0; i = 0; render(); };
+    document.getElementById('home').onclick = () => { location.hash = ''; };
+  };
+  if (!qs.length) { $view.innerHTML = '<p class="lead" style="margin-top:28px">Bài này chưa có câu hỏi.</p>'; return; }
+  render();
+}
+
+function localStorageGet(k) { try { return localStorage.getItem(k); } catch { return null; } }
+function localStorageSet(k, v) { try { localStorage.setItem(k, v); } catch {} }
+
+function route() { const m = location.hash.match(/^#bai\/(\d+)/); m ? lesson(m[1]) : home(); }
+addEventListener('hashchange', route);
+route();
+
+function showInstall() { const el = document.getElementById('inst'); if (!el) return; el.style.display = 'block'; document.getElementById('instbtn').onclick = async () => { deferredInstall.prompt(); await deferredInstall.userChoice; deferredInstall = null; el.style.display = 'none'; }; }
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredInstall = e; showInstall(); });
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
