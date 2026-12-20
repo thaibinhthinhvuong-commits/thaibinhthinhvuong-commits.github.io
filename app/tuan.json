@@ -28,7 +28,8 @@
     "link": null
    },
    "thuyet_trinh": null,
-   "bai_tap_nhom": "Chia nhóm, cử nhóm trưởng, nhận đề tài và tuần thuyết trình. Nhóm vẽ sơ đồ các mối liên hệ ảnh hưởng đến kết quả học nghề của một sinh viên."
+   "bai_tap_nhom": "Chia nhóm, cử nhóm trưởng, nhận đề tài và tuần thuyết trình. Nhóm vẽ sơ đồ các mối liên hệ ảnh hưởng đến kết quả học nghề của một sinh viên.",
+   "nhom": null
   },
   {
    "so": 2,
@@ -55,8 +56,9 @@
     "so_cau": 100,
     "link": null
    },
-   "thuyet_trinh": "Quy luật lượng – chất trong quá trình học nghề và phát triển doanh nghiệp",
-   "bai_tap_nhom": "Phân tích một mâu thuẫn thường gặp khi làm việc nhóm: hai mặt đối lập là gì, giải quyết thế nào để nhóm tiến lên."
+   "thuyet_trinh": null,
+   "bai_tap_nhom": "Phân tích một mâu thuẫn thường gặp khi làm việc nhóm: hai mặt đối lập là gì, giải quyết thế nào để nhóm tiến lên.",
+   "nhom": null
   },
   {
    "so": 3,
@@ -84,7 +86,8 @@
     "link": null
    },
    "thuyet_trinh": "Quy luật giá trị và chuyện giá cả trên sàn thương mại điện tử",
-   "bai_tap_nhom": "So sánh hai cửa hàng bán cùng một sản phẩm: vì sao giá khác nhau? Dùng khái niệm giá trị, giá cả, cung cầu để giải thích."
+   "bai_tap_nhom": "So sánh hai cửa hàng bán cùng một sản phẩm: vì sao giá khác nhau? Dùng khái niệm giá trị, giá cả, cung cầu để giải thích.",
+   "nhom": 1
   },
   {
    "so": 4,
@@ -112,7 +115,8 @@
     "link": null
    },
    "thuyet_trinh": "Hành trình tìm đường cứu nước 1911–1920: sự kiện và ý nghĩa",
-   "bai_tap_nhom": "Lập đường thời gian 5 mốc quan trọng trong quá trình hình thành tư tưởng Hồ Chí Minh, mỗi mốc ghi một câu về ý nghĩa."
+   "bai_tap_nhom": "Lập đường thời gian 5 mốc quan trọng trong quá trình hình thành tư tưởng Hồ Chí Minh, mỗi mốc ghi một câu về ý nghĩa.",
+   "nhom": 2
   },
   {
    "so": 5,
@@ -140,7 +144,8 @@
     "link": null
    },
    "thuyet_trinh": "“Cần, kiệm, liêm, chính” trong môi trường doanh nghiệp",
-   "bai_tap_nhom": "Soạn bộ quy tắc ứng xử 5 điều cho một cửa hàng hoặc xưởng sản xuất, mỗi điều gắn với một phẩm chất đạo đức."
+   "bai_tap_nhom": "Soạn bộ quy tắc ứng xử 5 điều cho một cửa hàng hoặc xưởng sản xuất, mỗi điều gắn với một phẩm chất đạo đức.",
+   "nhom": 3
   },
   {
    "so": 6,
@@ -168,7 +173,8 @@
     "link": null
    },
    "thuyet_trinh": "Phong cách làm việc Hồ Chí Minh và tác phong công nghiệp",
-   "bai_tap_nhom": "Viết lại một thông báo dài, khó hiểu thành thông báo không quá 80 từ theo phong cách diễn đạt giản dị, dễ hiểu."
+   "bai_tap_nhom": "Viết lại một thông báo dài, khó hiểu thành thông báo không quá 80 từ theo phong cách diễn đạt giản dị, dễ hiểu.",
+   "nhom": 4
   },
   {
    "so": 7,
@@ -196,7 +202,8 @@
     "link": null
    },
    "thuyet_trinh": "Từ bao cấp đến đổi mới: thay đổi cơ chế quản lý và bài học cho doanh nghiệp",
-   "bai_tap_nhom": "Lập bảng so sánh trước và sau đổi mới ở bốn mặt: giá cả, phân phối, quyền kinh doanh, đời sống."
+   "bai_tap_nhom": "Lập bảng so sánh trước và sau đổi mới ở bốn mặt: giá cả, phân phối, quyền kinh doanh, đời sống.",
+   "nhom": 5
   },
   {
    "so": 8,
@@ -229,7 +236,8 @@
     "link": null
    },
    "thuyet_trinh": "“Dân giàu, nước mạnh, dân chủ, công bằng, văn minh” nhìn từ địa phương em",
-   "bai_tap_nhom": "Chọn một đặc trưng, tìm một dẫn chứng tích cực và một điểm còn hạn chế ở nơi em sống, đề xuất một việc sinh viên làm được."
+   "bai_tap_nhom": "Chọn một đặc trưng, tìm một dẫn chứng tích cực và một điểm còn hạn chế ở nơi em sống, đề xuất một việc sinh viên làm được.",
+   "nhom": 6
   },
   {
    "so": 9,
@@ -261,7 +269,8 @@
     "link": null
    },
    "thuyet_trinh": "Chuyển đổi số và cơ hội việc làm của sinh viên cao đẳng",
-   "bai_tap_nhom": "Phác thảo phương án phát triển một cửa hàng nhỏ theo hướng bền vững ở ba mặt: kinh tế, xã hội, môi trường."
+   "bai_tap_nhom": "Phác thảo phương án phát triển một cửa hàng nhỏ theo hướng bền vững ở ba mặt: kinh tế, xã hội, môi trường.",
+   "nhom": 7
   },
   {
    "so": 10,
@@ -293,7 +302,8 @@
     "link": null
    },
    "thuyet_trinh": "Nâng giá trị một sản phẩm địa phương: từ bán thô đến thương hiệu",
-   "bai_tap_nhom": "Đóng vai ban quản lý chợ truyền thống: lập kế hoạch cải tạo để sạch, an toàn mà tiểu thương vẫn giữ được sinh kế."
+   "bai_tap_nhom": "Đóng vai ban quản lý chợ truyền thống: lập kế hoạch cải tạo để sạch, an toàn mà tiểu thương vẫn giữ được sinh kế.",
+   "nhom": 8
   },
   {
    "so": 11,
@@ -326,7 +336,8 @@
     "link": null
    },
    "thuyet_trinh": "An toàn thông tin của sinh viên và doanh nghiệp trên không gian mạng",
-   "bai_tap_nhom": "Soạn cẩm nang một trang giúp sinh viên nhận biết tin giả và lừa đảo trực tuyến."
+   "bai_tap_nhom": "Soạn cẩm nang một trang giúp sinh viên nhận biết tin giả và lừa đảo trực tuyến.",
+   "nhom": 9
   },
   {
    "so": 12,
@@ -360,7 +371,8 @@
     "link": null
    },
    "thuyet_trinh": "Hội nhập quốc tế: cơ hội và yêu cầu với người lao động Việt Nam",
-   "bai_tap_nhom": "Tìm một tình huống cho thấy “mọi người bình đẳng trước pháp luật”, phân tích theo đặc trưng của Nhà nước pháp quyền."
+   "bai_tap_nhom": "Tìm một tình huống cho thấy “mọi người bình đẳng trước pháp luật”, phân tích theo đặc trưng của Nhà nước pháp quyền.",
+   "nhom": 10
   },
   {
    "so": 13,
@@ -392,7 +404,8 @@
     "link": null
    },
    "thuyet_trinh": "Chính phủ số: người dân và doanh nghiệp được lợi gì?",
-   "bai_tap_nhom": "Thiết kế quy trình “một lần nộp hồ sơ” cho một thủ tục quen thuộc, vẽ sơ đồ các bước và người chịu trách nhiệm."
+   "bai_tap_nhom": "Thiết kế quy trình “một lần nộp hồ sơ” cho một thủ tục quen thuộc, vẽ sơ đồ các bước và người chịu trách nhiệm.",
+   "nhom": 11
   },
   {
    "so": 14,
@@ -428,7 +441,8 @@
     "link": null
    },
    "thuyet_trinh": "Đoàn kết trong một tập thể đa dạng vùng miền, dân tộc, tôn giáo",
-   "bai_tap_nhom": "Soạn bản cam kết “người lao động tốt” của nhóm gồm 5 điều, mỗi điều có cách tự đánh giá."
+   "bai_tap_nhom": "Soạn bản cam kết “người lao động tốt” của nhóm gồm 5 điều, mỗi điều có cách tự đánh giá.",
+   "nhom": 12
   },
   {
    "so": 15,
@@ -455,8 +469,9 @@
     "so_cau": 100,
     "link": null
    },
-   "thuyet_trinh": "Các nhóm còn lại báo cáo; tổng kết phần thuyết trình",
-   "bai_tap_nhom": "Vẽ sơ đồ tư duy toàn môn, mỗi thành viên phụ trách một đến hai bài và trình bày trong một phút."
+   "thuyet_trinh": "Tổng kết môn học: những điều vận dụng được vào nghề của chúng em",
+   "bai_tap_nhom": "Vẽ sơ đồ tư duy toàn môn, mỗi thành viên phụ trách một đến hai bài và trình bày trong một phút.",
+   "nhom": 13
   }
  ]
 }

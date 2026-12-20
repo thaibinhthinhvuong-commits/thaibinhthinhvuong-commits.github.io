@@ -228,7 +228,7 @@ async function viewHoc() {
       ${chips}
       ${ws.length ? `<div class="seg" role="group" aria-label="Cách xem"><button data-k="tuan" aria-pressed="${!!theoTuan}">Theo tuần</button><button data-k="bai" aria-pressed="${!theoTuan}">Theo bài</button></div>` : ''}
       ${theoTuan ? ws.map(w => { const cur = now >= w.tu && now <= w.den, d = (p.tuan || {})[w.so];
-        return `<button class="row ${cur ? 'now' : ''}" style="--c:${d ? 'var(--right)' : '#1E7C74'}" data-w="${w.so}"><span class="wk"><span>Tuần ${w.so}${cur ? ', tuần này' : ''}</span><span>${dm(w.tu)} – ${dm(w.den)}</span></span>${esc(w.tieu_de)}<small>${esc(w.bai)}${d ? '. Đã xong' : ''}</small></button>`; }).join('') : lessonsOf(currentCourse).map(l => { const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
+        return `<button class="row ${cur ? 'now' : ''}" style="--c:${d ? 'var(--right)' : '#1E7C74'}" data-w="${w.so}"><span class="wk"><span>Tuần ${w.so}${cur ? ', tuần này' : ''}</span><span>${dm(w.tu)} – ${dm(w.den)}</span></span>${esc(w.tieu_de)}<small>${esc(w.bai)}${w.nhom ? `. Nhóm ${w.nhom} thuyết trình` : ''}${d ? '. Đã xong' : ''}</small></button>`; }).join('') : lessonsOf(currentCourse).map(l => { const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
         return `<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${ss.length ? `${ss.map(s => esc(s.code)).join(' · ')}. Đã học ${d} trên ${ss.length} mục` : 'Nội dung đang được cập nhật'}</small>${ss.length ? `<div class="meter"><i style="width:${(d / ss.length) * 100}%"></i></div>` : ''}</button>`; }).join('') || '<p class="lead">Môn này chưa có bài.</p>'}`;
     bindChips(render);
     document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
@@ -251,8 +251,9 @@ async function viewTuan(so) {
   const step = (n, t, body) => `<li class="step"><h3><span class="n">${n}</span><span>${t}</span></h3>${body}</li>`;
   const soBai = l => esc(l.title.split('.')[0]);
   const post = [];
-  if (w.thuyet_trinh) post.push(['Nhóm thuyết trình', `<p class="topic">${esc(w.thuyet_trinh)}</p><p class="meta">Chủ đề gợi ý. Cả lớp đặt câu hỏi và góp ý sau phần trình bày.</p>`]);
-  post.push([w.thuyet_trinh ? 'Bài tập nhóm' : 'Chia nhóm và bài tập nhóm', `<p>${esc(w.bai_tap_nhom)}</p>`]);
+  if (w.thuyet_trinh) post.push([`Nhóm ${w.nhom} thuyết trình`, `<p class="topic">${esc(w.thuyet_trinh)}</p><p class="meta">Chủ đề gợi ý. Cả lớp đặt câu hỏi và góp ý sau phần trình bày.</p>`]);
+  const sau = ws.find(x => x.so === w.so + 1);
+  post.push([w.so === 1 ? 'Chia nhóm và bài tập nhóm' : 'Bài tập nhóm', `<p>${esc(w.bai_tap_nhom)}</p>${sau && sau.nhom ? `<p class="meta">Tuần sau Nhóm ${sau.nhom} thuyết trình: ${esc(sau.thuyet_trinh)}.</p>` : ''}`]);
   post.push(['Điểm danh', '<p>Giảng viên điểm danh trong tiết 4–5.</p>']);
   const done = () => !!(P().tuan || {})[w.so];
   $view.innerHTML = `<h1>${esc(w.tieu_de)}</h1><p class="lead">${esc(w.bai)}. Tuần ${w.so}, dự kiến ${dm(w.tu)} – ${dm(w.den)}.</p>
@@ -263,7 +264,7 @@ async function viewTuan(so) {
       ${step(4, 'Làm bài test tích lũy điểm hệ số 1', `<p>Bài test ${esc(w.test.ma)}, ${w.test.so_cau} câu trắc nghiệm, lấy điểm hệ số 1.</p>${w.test.link ? `<div class="tools"><a class="btn small" style="text-decoration:none" href="${esc(w.test.link)}" target="_blank" rel="noopener">Mở bài test ${esc(w.test.ma)}</a></div>` : '<p class="meta">Giảng viên gửi đường dẫn của từng lớp trong giờ học.</p>'}<p class="meta">Ghi đúng 8 chữ số MSSV, cách ra, rồi họ tên có dấu.</p>`)}
     </ol></section>
     <div class="break">Ra chơi</div>
-    <section class="period" style="--c:${esc(c)}" aria-label="Tiết 4 đến 5"><h2 class="ph">Tiết 4–5</h2><p class="sub">${w.thuyet_trinh ? 'Thuyết trình, bài tập nhóm và điểm danh' : 'Chưa có thuyết trình. Các nhóm thuyết trình từ tuần 2'}</p><ol class="steps">
+    <section class="period" style="--c:${esc(c)}" aria-label="Tiết 4 đến 5"><h2 class="ph">Tiết 4–5</h2><p class="sub">${w.thuyet_trinh ? 'Thuyết trình, bài tập nhóm và điểm danh' : 'Chưa có thuyết trình. Nhóm 1 bắt đầu từ tuần 3'}</p><ol class="steps">
       ${post.map(([t, b], k) => step(k + 1, t, b)).join('')}
     </ol></section>
     <div class="actions"><button class="btn done-btn" id="xong" aria-pressed="${done()}">${done() ? 'Đã xong tuần này' : 'Đánh dấu đã xong'}</button></div>
