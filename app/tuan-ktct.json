@@ -1,0 +1,310 @@
+{
+ "course_id": "ktct",
+ "hoc_ky": null,
+ "podcast": null,
+ "tuan": [
+  {
+   "so": 1,
+   "tieu_de": "Kinh tế chính trị nghiên cứu điều gì",
+   "bai": "Bài 1",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [],
+   "muc": [],
+   "on_tap": [
+    "Trong một ngày, em mua bán và làm việc với những ai? Mỗi người trong số đó muốn được lợi gì?",
+    "Em muốn môn học này giúp mình hiểu rõ hơn chuyện gì trong đời sống kinh tế?"
+   ],
+   "bai_moi": [
+    "Kinh tế chính trị hình thành và phát triển qua những giai đoạn nào",
+    "Đối tượng nghiên cứu là quan hệ xã hội của sản xuất và trao đổi",
+    "Phương pháp trừu tượng hóa khoa học",
+    "Bốn chức năng của môn học"
+   ],
+   "van_dung": "Cùng là một ly trà sữa, có quán bán 20.000 đồng, có quán bán 55.000 đồng. Hãy liệt kê mọi yếu tố em nghĩ ra, sau đó giữ lại ba yếu tố quan trọng nhất và giải thích vì sao em gạt các yếu tố còn lại. Em vừa dùng phương pháp nào của môn học?",
+   "test": {
+    "ma": "T1",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": null,
+   "bai_tap_nhom": "Chia nhóm, cử nhóm trưởng, nhận tuần thuyết trình. Mỗi nhóm thống nhất nội quy làm việc gồm 5 điều và cách chia điểm khi có người không làm.",
+   "nhom": null
+  },
+  {
+   "so": 2,
+   "tieu_de": "Hàng hóa và tiền tệ",
+   "bai": "Bài 2 (phần 1)",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    1
+   ],
+   "muc": [
+    "2.1"
+   ],
+   "on_tap": [
+    "Đối tượng nghiên cứu của kinh tế chính trị Mác - Lênin là gì?",
+    "Trừu tượng hóa khoa học khác với bỏ qua thông tin tùy tiện ở điểm nào?",
+    "Quy luật kinh tế khác chính sách kinh tế thế nào?"
+   ],
+   "bai_moi": [
+    "Hai điều kiện ra đời của sản xuất hàng hóa",
+    "Hai thuộc tính của hàng hóa và tính hai mặt của lao động sản xuất hàng hóa",
+    "Lượng giá trị và các nhân tố ảnh hưởng",
+    "Nguồn gốc, bản chất và chức năng của tiền",
+    "Dịch vụ và một số hàng hóa đặc biệt"
+   ],
+   "van_dung": "Trong một làng nghề, chị An may một áo hết 2 giờ, chị Bé hết 3 giờ, phần đông thợ hết 2,5 giờ. Áo được bán theo mức hao phí của số đông. Ai có lợi, ai thiệt? Chị An mua máy mới và chỉ còn 1 giờ một áo. Chuyện gì xảy ra với chị An lúc đầu, và với cả làng khi ai cũng dùng máy đó?",
+   "test": {
+    "ma": "T2",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": null,
+   "bai_tap_nhom": "Chọn một món hàng cả nhóm đang dùng. Ghi ra giá trị sử dụng, những lao động đã góp vào món hàng và đoán phần nào làm nên giá bán. Nhóm 1 chuẩn bị thuyết trình cho tuần sau.",
+   "nhom": null
+  },
+  {
+   "so": 3,
+   "tieu_de": "Thị trường, quy luật và các chủ thể",
+   "bai": "Bài 2 (phần 2)",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    1
+   ],
+   "muc": [
+    "2.2",
+    "2.3",
+    "2.4"
+   ],
+   "on_tap": [
+    "Vì sao hàng hóa có hai thuộc tính?",
+    "Năng suất lao động tăng thì giá trị một đơn vị hàng hóa thay đổi thế nào?",
+    "Tiền có những chức năng nào?"
+   ],
+   "bai_moi": [
+    "Thị trường, vai trò của thị trường và cơ chế thị trường",
+    "Ưu thế và khuyết tật của nền kinh tế thị trường",
+    "Bốn quy luật gồm giá trị, cung cầu, lưu thông tiền tệ, cạnh tranh",
+    "Người sản xuất, người tiêu dùng, trung gian và nhà nước"
+   ],
+   "van_dung": "Sau một tuần mưa lớn, giá rau ở chợ tăng gấp đôi. Dùng quy luật cung cầu và quy luật giá trị, hãy giải thích vì sao giá tăng, ai được, ai mất, và giá có thể thế nào sau một tháng. Nhà nước nên làm gì và không nên làm gì trong tuần giá cao?",
+   "test": {
+    "ma": "T3",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Ba khuyết tật của thị trường nhìn từ khu em đang sống",
+   "bai_tap_nhom": "Đi chợ hoặc xem ứng dụng mua hàng, ghi giá một mặt hàng ở ba nơi bán. Giải thích vì sao giá khác nhau và nơi bán đắt vẫn có khách.",
+   "nhom": 1
+  },
+  {
+   "so": 4,
+   "tieu_de": "Giá trị thặng dư từ đâu mà có",
+   "bai": "Bài 3 (phần 1)",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [],
+   "muc": [],
+   "on_tap": [
+    "Cạnh tranh trong nội bộ ngành dẫn tới kết quả gì?",
+    "Trung gian trên thị trường tạo ra lợi ích gì cho người bán và người mua?",
+    "Nêu một ví dụ về khuyết tật của thị trường."
+   ],
+   "bai_moi": [
+    "Công thức chung của tư bản và câu hỏi về phần tiền dôi ra",
+    "Sức lao động là hàng hóa đặc biệt",
+    "Tư bản bất biến và tư bản khả biến",
+    "Bản chất của tiền công",
+    "Tuần hoàn và chu chuyển của tư bản"
+   ],
+   "van_dung": "Trong một ngày, một xưởng mộc dùng hết 3 triệu đồng gỗ, keo, điện, hao mòn máy 200.000 đồng và trả công 1 triệu đồng. Sản phẩm bán đúng giá trị được 5,2 triệu đồng. Tính c, v, m và tỷ suất giá trị thặng dư. Phần m này phải dùng để chi cho những khoản nào trước khi chủ xưởng coi là tiền của mình?",
+   "test": {
+    "ma": "T4",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Tiền công ở Việt Nam hôm nay, từ lương tối thiểu đến mức sống",
+   "bai_tap_nhom": "Chọn hai nghề. Tìm mức lương đăng tuyển của mỗi nghề và giải thích khoảng chênh bằng giá trị sức lao động và cung cầu lao động.",
+   "nhom": 2
+  },
+  {
+   "so": 5,
+   "tieu_de": "Sản xuất giá trị thặng dư, tích lũy và phân chia",
+   "bai": "Bài 3 (phần 2)",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [],
+   "muc": [],
+   "on_tap": [
+    "Vì sao sức lao động là hàng hóa đặc biệt?",
+    "Phân biệt tư bản bất biến với tư bản khả biến.",
+    "Chu chuyển nhanh hơn đem lại lợi ích gì cho người kinh doanh?"
+   ],
+   "bai_moi": [
+    "Giá trị thặng dư tuyệt đối, tương đối và siêu ngạch",
+    "Bản chất của tích lũy tư bản và các nhân tố làm tăng quy mô tích lũy",
+    "Hệ quả của tích lũy tư bản",
+    "Chi phí sản xuất, lợi nhuận, tỷ suất lợi nhuận, lợi nhuận bình quân",
+    "Lợi nhuận thương nghiệp, lợi tức và địa tô"
+   ],
+   "van_dung": "Tiệm bánh có tổng vốn 400 triệu đồng, trong đó 150 triệu là tiền vay với lãi 10% một năm. Mỗi năm tiệm lời 60 triệu đồng trước khi trả lãi. Tính tỷ suất lợi nhuận trên tổng vốn. Sau khi trả lãi, chủ tiệm được bao nhiêu phần trăm trên vốn của mình? Vì sao hai con số khác nhau, và chuyện gì xảy ra nếu năm sau tiệm chỉ lời 12 triệu?",
+   "test": {
+    "ma": "T5",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Tăng năng suất hay kéo dài giờ làm, lựa chọn nào bền hơn cho doanh nghiệp Việt Nam",
+   "bai_tap_nhom": "Đóng vai chủ và thợ của một xưởng nhỏ. Hai bên thương lượng giờ làm, tiền công, tiền thưởng, rồi viết thỏa thuận trong nửa trang.",
+   "nhom": 3
+  },
+  {
+   "so": 6,
+   "tieu_de": "Cạnh tranh và độc quyền",
+   "bai": "Bài 4",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [],
+   "muc": [],
+   "on_tap": [
+    "Giá trị thặng dư tương đối và siêu ngạch liên hệ với nhau thế nào?",
+    "Tích lũy tư bản phụ thuộc vào những nhân tố nào?",
+    "Lợi tức lấy từ đâu ra?"
+   ],
+   "bai_moi": [
+    "Vì sao cạnh tranh sinh ra độc quyền",
+    "Tác động hai mặt của độc quyền",
+    "Năm đặc điểm kinh tế của độc quyền",
+    "Độc quyền nhà nước trong chủ nghĩa tư bản",
+    "Biểu hiện mới và vai trò lịch sử của chủ nghĩa tư bản"
+   ],
+   "van_dung": "Một quán cơm bán phần ăn 40.000 đồng, chi phí 28.000 đồng. Bán qua ứng dụng giao đồ ăn thì ứng dụng thu 25% giá bán. Tính tiền lời mỗi phần khi bán tại quán và khi bán qua ứng dụng. Nếu phí tăng lên 30% thì sao? Quán có nên rời ứng dụng không, và nhờ đâu ứng dụng tăng phí được?",
+   "test": {
+    "ma": "T6",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Nền tảng số lớn có phải là độc quyền kiểu mới không",
+   "bai_tap_nhom": "Chọn một ngành em biết như xăng, mạng di động, xem phim trực tuyến. Vẽ sơ đồ các hãng lớn, đoán ai có sức đặt giá và nêu dấu hiệu giúp em nghĩ vậy.",
+   "nhom": 4
+  },
+  {
+   "so": 7,
+   "tieu_de": "Kinh tế thị trường định hướng xã hội chủ nghĩa và lợi ích kinh tế",
+   "bai": "Bài 5",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [],
+   "muc": [],
+   "on_tap": [
+    "Độc quyền có xóa bỏ cạnh tranh không? Vì sao?",
+    "Giá cả độc quyền có hai chiều nào?",
+    "Xuất khẩu tư bản khác xuất khẩu hàng hóa ở điểm nào?"
+   ],
+   "bai_moi": [
+    "Khái niệm, tính tất yếu và năm đặc trưng",
+    "Thể chế kinh tế và ba lý do phải hoàn thiện",
+    "Lợi ích kinh tế và bốn quan hệ lợi ích cơ bản",
+    "Vai trò của nhà nước trong bảo đảm hài hòa lợi ích"
+   ],
+   "van_dung": "Phường muốn đổi một con đường thành phố đi bộ vào buổi tối. Hai mươi quán ăn ủng hộ, mười hai tiệm sửa xe và tạp hóa phản đối vì khách không chạy xe vào được. Lập bảng ai được, ai mất, mất bao lâu. Đề xuất một cách làm mà bên thiệt có thể chấp nhận và nói rõ ai trả chi phí.",
+   "test": {
+    "ma": "T7",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Từ hộ kinh doanh lên doanh nghiệp, được gì và ngại điều gì",
+   "bai_tap_nhom": "Viết quy chế chia thưởng cho chính nhóm mình trong học kỳ, gồm tiêu chí, cách chấm và cách giải quyết khi có người không đồng ý.",
+   "nhom": 5
+  },
+  {
+   "so": 8,
+   "tieu_de": "Cách mạng công nghiệp và công nghiệp hóa, hiện đại hóa",
+   "bai": "Bài 6 (phần 1)",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [],
+   "muc": [],
+   "on_tap": [
+    "Năm đặc trưng của kinh tế thị trường định hướng xã hội chủ nghĩa là gì?",
+    "Vì sao luật đúng mà thực thi yếu lại gây thiệt cho người làm đúng?",
+    "Kể bốn quan hệ lợi ích kinh tế cơ bản."
+   ],
+   "bai_moi": [
+    "Bốn cuộc cách mạng công nghiệp và ba tác động",
+    "Ba mô hình công nghiệp hóa tiêu biểu",
+    "Nội dung công nghiệp hóa, hiện đại hóa ở Việt Nam",
+    "Thích ứng với cách mạng công nghiệp lần thứ tư"
+   ],
+   "van_dung": "Chọn một vị trí việc làm trong nghề em đang học. Ghi năm việc nhỏ người đó làm trong một ngày. Việc nào máy hoặc phần mềm đã làm được, việc nào còn cần con người và vì sao? Từ đó lập kế hoạch học trong sáu tháng gồm hai kỹ năng.",
+   "test": {
+    "ma": "T8",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Trí tuệ nhân tạo đang làm thay đổi nghề của chúng em thế nào",
+   "bai_tap_nhom": "Chọn một cơ sở sản xuất nhỏ ở địa phương. Đề xuất một bước cơ giới hóa hoặc số hóa, ước lượng chi phí, lợi ích và điều kiện để làm được.",
+   "nhom": 6
+  },
+  {
+   "so": 9,
+   "tieu_de": "Hội nhập kinh tế quốc tế và kinh tế độc lập, tự chủ",
+   "bai": "Bài 6 (phần 2)",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [],
+   "muc": [],
+   "on_tap": [
+    "Lợi thế của nước công nghiệp hóa đi sau là gì, và cần điều kiện nào?",
+    "Vì sao xuất khẩu nhiều chưa chắc đã thu được nhiều giá trị?",
+    "Mỗi cuộc cách mạng công nghiệp gắn với công nghệ nào?"
+   ],
+   "bai_moi": [
+    "Khái niệm, tính tất yếu và các mức độ hội nhập",
+    "Tác động tích cực và tiêu cực của hội nhập",
+    "Giải pháp nâng cao hiệu quả hội nhập của Việt Nam",
+    "Kinh tế độc lập, tự chủ và quan hệ với hội nhập"
+   ],
+   "van_dung": "Một xưởng gỗ có doanh thu 10 tỷ đồng, 70% đến từ một nước. Nước đó tăng thuế nhập khẩu, đơn hàng sang đó giảm một phần tư. Xưởng mất bao nhiêu doanh thu? Nếu trước đó thị trường này chỉ chiếm 40% thì mất bao nhiêu? Xưởng phải trả giá gì để giảm được mức phụ thuộc đó?",
+   "test": {
+    "ma": "T9",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Một mặt hàng Việt Nam ra thế giới, chặng đường và những rào cản",
+   "bai_tap_nhom": "Chọn một món hàng trong nhà, tìm nơi sản xuất và nguồn nguyên liệu. Vẽ bản đồ chuỗi cung ứng, đánh dấu khâu Việt Nam đang làm và khâu nên vươn tới.",
+   "nhom": 7
+  },
+  {
+   "so": 10,
+   "tieu_de": "Ôn tập tổng hợp toàn môn",
+   "bai": "Bài 1 đến Bài 6",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [],
+   "muc": [],
+   "on_tap": [
+    "Nối một quy luật của thị trường với một tin kinh tế em đọc trong tháng này.",
+    "Hội nhập sâu có làm giảm tính tự chủ không? Nêu điều kiện cho câu trả lời của em.",
+    "Nội dung nào trong môn giúp em nhiều nhất khi đi làm hoặc mở tiệm?"
+   ],
+   "bai_moi": [
+    "Hệ thống hóa sáu bài trên một sơ đồ, đi từ hàng hóa đến hội nhập",
+    "Những khái niệm dễ nhầm như giá trị và giá cả, giá trị thặng dư và lợi nhuận, tích tụ và tập trung",
+    "Cách làm bài tập tính c, v, m, tỷ suất giá trị thặng dư và tỷ suất lợi nhuận",
+    "Giải đáp thắc mắc cuối môn"
+   ],
+   "van_dung": "Chọn một ly cà phê ở quán gần trường. Phân tích lần lượt giá trị và giá cả, phần công của người trồng và người pha, cạnh tranh giữa các quán, vai trò của nhà nước, ảnh hưởng của giá cà phê thế giới. Dùng kiến thức của ít nhất bốn bài.",
+   "test": {
+    "ma": "T10",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Tổng kết môn học qua một sản phẩm quen thuộc",
+   "bai_tap_nhom": "Vẽ sơ đồ tư duy toàn môn, mỗi thành viên phụ trách một bài và trình bày trong một phút.",
+   "nhom": 8
+  }
+ ]
+}
