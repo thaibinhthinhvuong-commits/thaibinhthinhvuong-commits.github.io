@@ -5,8 +5,8 @@
  "tuan": [
   {
    "so": 1,
-   "tieu_de": "Nhập môn. Chủ nghĩa Mác - Lênin: vật chất, ý thức và hai nguyên lý",
-   "bai": "Bài mở đầu + Bài 1 (phần 1)",
+   "tieu_de": "Nhập môn Giáo dục chính trị",
+   "bai": "Bài mở đầu",
    "tu": "2027-02-22",
    "den": "2027-02-28",
    "lesson_ids": [],
@@ -16,164 +16,164 @@
     "Em mong muốn rèn được kỹ năng nào sau môn học này?"
    ],
    "bai_moi": [
-    "Vị trí, mục tiêu và cách học môn Giáo dục chính trị",
-    "Khái niệm và ba bộ phận cấu thành chủ nghĩa Mác - Lênin",
-    "Vật chất, ý thức và quan hệ giữa vật chất với ý thức",
-    "Hai nguyên lý: mối liên hệ phổ biến và sự phát triển"
+    "Vị trí, tính chất của môn học",
+    "Mục tiêu về kiến thức, kỹ năng và thái độ",
+    "Nội dung chính của chín bài học",
+    "Phương pháp dạy học và cách đánh giá"
    ],
-   "van_dung": "Một cửa hàng đặt chỉ tiêu tăng gấp đôi doanh số nhưng chưa khảo sát khách và chưa đủ nhân lực. Dùng quan hệ vật chất – ý thức, hãy chỉ ra sai lầm và đề xuất hai việc cần làm trước.",
+   "van_dung": "Chọn một vấn đề chính trị – xã hội em đang quan tâm. Vấn đề đó ảnh hưởng thế nào đến nghề em học, và em muốn môn học này giúp em nhìn rõ hơn điều gì?",
    "test": {
     "ma": "T1",
     "so_cau": 100,
     "link": null
    },
    "thuyet_trinh": null,
-   "bai_tap_nhom": "Chia nhóm, cử nhóm trưởng, nhận đề tài và tuần thuyết trình. Nhóm vẽ sơ đồ các mối liên hệ ảnh hưởng đến kết quả học nghề của một sinh viên.",
+   "bai_tap_nhom": "Chia nhóm, cử nhóm trưởng, nhận đề tài và tuần thuyết trình. Mỗi nhóm thống nhất nội quy làm việc gồm 5 điều.",
    "nhom": null
   },
   {
    "so": 2,
-   "tieu_de": "Ba quy luật, nhận thức và chủ nghĩa duy vật lịch sử",
-   "bai": "Bài 1 (phần 2)",
+   "tieu_de": "Sự hình thành chủ nghĩa Mác - Lênin",
+   "bai": "Bài 1 (phần 1)",
    "tu": "2027-03-01",
    "den": "2027-03-07",
    "lesson_ids": [],
    "muc": [],
    "on_tap": [
-    "Vật chất quyết định ý thức thể hiện thế nào trong việc lập kế hoạch học tập?",
-    "Vì sao cần có quan điểm toàn diện khi đánh giá một người?",
-    "Phát triển khác tăng lên đơn thuần ở điểm nào?"
+    "Môn Giáo dục chính trị có vị trí gì trong chương trình cao đẳng?",
+    "Môn học hướng tới những mục tiêu nào?",
+    "Em sẽ học môn này bằng cách nào cho hiệu quả?"
    ],
    "bai_moi": [
-    "Ba quy luật: lượng – chất, mâu thuẫn, phủ định của phủ định",
-    "Con đường nhận thức và vai trò của thực tiễn",
-    "Lực lượng sản xuất và quan hệ sản xuất",
-    "Cơ sở hạ tầng và kiến trúc thượng tầng; vai trò của quần chúng nhân dân"
+    "Khái niệm và ba bộ phận cấu thành chủ nghĩa Mác - Lênin",
+    "Điều kiện kinh tế – xã hội, tiền đề lý luận và khoa học tự nhiên",
+    "C. Mác và Ph. Ăngghen sáng lập học thuyết",
+    "V.I. Lênin bảo vệ, phát triển và vận dụng vào thực tiễn"
    ],
-   "van_dung": "Chọn một kỹ năng nghề em muốn thành thạo. Chỉ rõ đâu là tích lũy về lượng, đâu là điểm nút, và dấu hiệu cho thấy chất đã thay đổi.",
+   "van_dung": "Một doanh nghiệp mới muốn đứng vững cần có nhu cầu thị trường, kinh nghiệm để kế thừa và người sáng lập có năng lực. Đối chiếu với sự ra đời của chủ nghĩa Mác: đâu là điều kiện khách quan, đâu là nhân tố chủ quan?",
    "test": {
     "ma": "T2",
     "so_cau": 100,
     "link": null
    },
    "thuyet_trinh": null,
-   "bai_tap_nhom": "Phân tích một mâu thuẫn thường gặp khi làm việc nhóm: hai mặt đối lập là gì, giải quyết thế nào để nhóm tiến lên.",
+   "bai_tap_nhom": "Lập đường thời gian với các mốc 1848, 1867, 1895, 1917, 1924. Mỗi mốc ghi một sự kiện và một câu về ý nghĩa.",
    "nhom": null
   },
   {
    "so": 3,
-   "tieu_de": "Kinh tế chính trị, chủ nghĩa xã hội khoa học và vai trò của chủ nghĩa Mác - Lênin",
-   "bai": "Bài 1 (phần 3)",
+   "tieu_de": "Triết học Mác - Lênin",
+   "bai": "Bài 1 (phần 2)",
    "tu": "2027-03-08",
    "den": "2027-03-14",
    "lesson_ids": [],
    "muc": [],
    "on_tap": [
-    "Nêu một ví dụ thực tế về quy luật phủ định của phủ định.",
-    "Vì sao thực tiễn là tiêu chuẩn của chân lý?",
-    "Quan hệ sản xuất không phù hợp gây hậu quả gì?"
+    "Chủ nghĩa Mác kế thừa những tiền đề lý luận nào?",
+    "Vì sao chủ nghĩa Mác ra đời vào giữa thế kỷ XIX?",
+    "V.I. Lênin đã phát triển chủ nghĩa Mác ở điểm nào?"
    ],
    "bai_moi": [
-    "Hàng hóa, giá trị và quy luật giá trị",
-    "Giá trị thặng dư và hai phương pháp sản xuất giá trị thặng dư",
-    "Chủ nghĩa tư bản độc quyền",
-    "Sứ mệnh lịch sử của giai cấp công nhân; thời kỳ quá độ lên chủ nghĩa xã hội"
+    "Vật chất, ý thức và quan hệ giữa vật chất với ý thức",
+    "Hai nguyên lý và ba quy luật của phép biện chứng duy vật",
+    "Nhận thức và vai trò của thực tiễn",
+    "Chủ nghĩa duy vật lịch sử: sản xuất vật chất, cơ sở hạ tầng và kiến trúc thượng tầng"
    ],
-   "van_dung": "Một xưởng trả lương 6 triệu đồng/tháng, công nhân tạo ra giá trị mới 15 triệu đồng. Tính giá trị thặng dư và tỷ suất giá trị thặng dư, rồi nêu một cách doanh nghiệp tăng hiệu quả mà vẫn bảo đảm quyền lợi người lao động.",
+   "van_dung": "Một cửa hàng đặt chỉ tiêu tăng gấp đôi doanh số nhưng chưa khảo sát khách và chưa đủ nhân lực. Dùng quan hệ vật chất – ý thức, hãy chỉ ra sai lầm và đề xuất hai việc cần làm trước.",
    "test": {
     "ma": "T3",
     "so_cau": 100,
     "link": null
    },
-   "thuyet_trinh": "Quy luật giá trị và chuyện giá cả trên sàn thương mại điện tử",
-   "bai_tap_nhom": "So sánh hai cửa hàng bán cùng một sản phẩm: vì sao giá khác nhau? Dùng khái niệm giá trị, giá cả, cung cầu để giải thích.",
+   "thuyet_trinh": "Quy luật lượng – chất trong học nghề và phát triển doanh nghiệp",
+   "bai_tap_nhom": "Phân tích một mâu thuẫn thường gặp khi làm việc nhóm: hai mặt đối lập là gì, giải quyết thế nào để nhóm tiến lên.",
    "nhom": 1
   },
   {
    "so": 4,
-   "tieu_de": "Nguồn gốc và quá trình hình thành tư tưởng Hồ Chí Minh",
-   "bai": "Bài 2 (phần 1)",
+   "tieu_de": "Kinh tế chính trị Mác - Lênin",
+   "bai": "Bài 1 (phần 3)",
    "tu": "2027-03-15",
    "den": "2027-03-21",
    "lesson_ids": [],
    "muc": [],
    "on_tap": [
-    "Hai thuộc tính của hàng hóa là gì?",
-    "Vì sao sức lao động là hàng hóa đặc biệt?",
-    "Giai cấp công nhân ngày nay có gì khác trước?"
+    "Nêu một ví dụ thực tế về quy luật lượng – chất.",
+    "Vì sao thực tiễn là tiêu chuẩn của chân lý?",
+    "Quan hệ sản xuất không phù hợp với lực lượng sản xuất gây hậu quả gì?"
    ],
    "bai_moi": [
-    "Khái niệm tư tưởng Hồ Chí Minh",
-    "Nguồn gốc thực tiễn và nguồn gốc tư tưởng, lý luận",
-    "Nhân tố chủ quan của Hồ Chí Minh",
-    "Các giai đoạn hình thành: trước 1911, 1911–1920, 1921–1930, 1930–1941, 1941–1969"
+    "Hàng hóa, giá trị và tiền",
+    "Quy luật giá trị",
+    "Giá trị thặng dư và hai phương pháp sản xuất giá trị thặng dư",
+    "Chủ nghĩa tư bản độc quyền"
    ],
-   "van_dung": "Từ hành trình 1911–1941 của Nguyễn Ái Quốc, rút ra ba bài học về tự học và chọn hướng đi, rồi áp dụng vào kế hoạch học nghề của em.",
+   "van_dung": "Một xưởng trả lương 6 triệu đồng/tháng, công nhân tạo ra giá trị mới 15 triệu đồng. Tính giá trị thặng dư và tỷ suất giá trị thặng dư, rồi nêu một cách doanh nghiệp tăng hiệu quả mà vẫn bảo đảm quyền lợi người lao động.",
    "test": {
     "ma": "T4",
     "so_cau": 100,
     "link": null
    },
-   "thuyet_trinh": "Hành trình tìm đường cứu nước 1911–1920: sự kiện và ý nghĩa",
-   "bai_tap_nhom": "Lập đường thời gian 5 mốc quan trọng trong quá trình hình thành tư tưởng Hồ Chí Minh, mỗi mốc ghi một câu về ý nghĩa.",
+   "thuyet_trinh": "Quy luật giá trị và chuyện giá cả trên sàn thương mại điện tử",
+   "bai_tap_nhom": "So sánh hai cửa hàng bán cùng một sản phẩm: vì sao giá khác nhau? Dùng khái niệm giá trị, giá cả, cung cầu để giải thích.",
    "nhom": 2
   },
   {
    "so": 5,
-   "tieu_de": "Nội dung cơ bản của tư tưởng Hồ Chí Minh",
-   "bai": "Bài 2 (phần 2)",
+   "tieu_de": "Chủ nghĩa xã hội khoa học",
+   "bai": "Bài 1 (phần 4)",
    "tu": "2027-03-22",
    "den": "2027-03-28",
    "lesson_ids": [],
    "muc": [],
    "on_tap": [
-    "Nguồn gốc tư tưởng, lý luận nào quyết định bản chất tư tưởng Hồ Chí Minh?",
-    "Sự kiện tháng 7-1920 có ý nghĩa gì?",
-    "Con đường cứu nước của Nguyễn Ái Quốc khác các bậc tiền bối ở đâu?"
+    "Hai thuộc tính của hàng hóa là gì?",
+    "Vì sao sức lao động là hàng hóa đặc biệt?",
+    "Giá trị thặng dư tuyệt đối khác giá trị thặng dư tương đối thế nào?"
    ],
    "bai_moi": [
-    "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-    "Nhà nước của dân, do dân, vì dân",
-    "Đại đoàn kết toàn dân tộc",
-    "Kinh tế, văn hóa, đạo đức cách mạng: cần, kiệm, liêm, chính, chí công vô tư"
+    "Sứ mệnh lịch sử của giai cấp công nhân và vai trò của Đảng Cộng sản",
+    "Cách mạng xã hội chủ nghĩa",
+    "Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+    "Vai trò nền tảng tư tưởng, kim chỉ nam của chủ nghĩa Mác - Lênin"
    ],
-   "van_dung": "Thu ngân phát hiện khách trả thừa 500.000 đồng sau khi khách đã về. Xử lý thế nào? Gọi tên phẩm chất đạo đức Hồ Chí Minh được thể hiện và giải thích.",
+   "van_dung": "Có người nói: “Công nhân nay vận hành robot, lương cao, có người góp cổ phần, nên sứ mệnh lịch sử của giai cấp công nhân không còn”. Em đồng ý không? Nêu hai lập luận.",
    "test": {
     "ma": "T5",
     "so_cau": 100,
     "link": null
    },
-   "thuyet_trinh": "“Cần, kiệm, liêm, chính” trong môi trường doanh nghiệp",
-   "bai_tap_nhom": "Soạn bộ quy tắc ứng xử 5 điều cho một cửa hàng hoặc xưởng sản xuất, mỗi điều gắn với một phẩm chất đạo đức.",
+   "thuyet_trinh": "Công nhân trí thức trong nhà máy thông minh: điều gì thay đổi, điều gì còn nguyên",
+   "bai_tap_nhom": "Lập bảng so sánh giai cấp công nhân thế kỷ XIX và hiện nay ở bốn mặt: công cụ lao động, trình độ, đời sống, vai trò.",
    "nhom": 3
   },
   {
    "so": 6,
-   "tieu_de": "Vai trò của tư tưởng Hồ Chí Minh; học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh",
-   "bai": "Bài 2 (phần 3)",
+   "tieu_de": "Tư tưởng Hồ Chí Minh",
+   "bai": "Bài 2",
    "tu": "2027-03-29",
    "den": "2027-04-04",
    "lesson_ids": [],
    "muc": [],
    "on_tap": [
-    "Nhà nước của dân, do dân, vì dân khác nhau ở điểm nào?",
-    "Nền tảng của khối đại đoàn kết là gì?",
-    "“Kiệm” khác “hà tiện” thế nào?"
+    "Vì sao giai cấp công nhân có sứ mệnh lịch sử?",
+    "Thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+    "Chủ nghĩa Mác - Lênin có vai trò gì đối với cách mạng Việt Nam?"
    ],
    "bai_moi": [
-    "Nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng",
-    "Giá trị đối với cách mạng thế giới",
-    "Phong cách tư duy, làm việc, lãnh đạo, diễn đạt, ứng xử, sinh hoạt",
-    "Chuẩn mực đạo đức theo Quy định 144-QĐ/TW; trách nhiệm của sinh viên"
+    "Khái niệm, nguồn gốc và quá trình hình thành tư tưởng Hồ Chí Minh",
+    "Nội dung cơ bản: độc lập dân tộc gắn với chủ nghĩa xã hội, nhà nước của dân, đại đoàn kết, đạo đức cách mạng",
+    "Vai trò của tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam",
+    "Học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh"
    ],
-   "van_dung": "Viết một mục tiêu “làm theo Bác” trong 30 ngày, đo được kết quả, có việc làm hằng ngày và cách tự kiểm tra.",
+   "van_dung": "Thu ngân phát hiện khách trả thừa 500.000 đồng sau khi khách đã về. Xử lý thế nào? Gọi tên phẩm chất đạo đức Hồ Chí Minh được thể hiện và giải thích.",
    "test": {
     "ma": "T6",
     "so_cau": 100,
     "link": null
    },
-   "thuyet_trinh": "Phong cách làm việc Hồ Chí Minh và tác phong công nghiệp",
-   "bai_tap_nhom": "Viết lại một thông báo dài, khó hiểu thành thông báo không quá 80 từ theo phong cách diễn đạt giản dị, dễ hiểu.",
+   "thuyet_trinh": "“Cần, kiệm, liêm, chính” trong môi trường doanh nghiệp",
+   "bai_tap_nhom": "Soạn bộ quy tắc ứng xử 5 điều cho một cửa hàng hoặc xưởng sản xuất, mỗi điều gắn với một phẩm chất đạo đức.",
    "nhom": 4
   },
   {
@@ -185,9 +185,9 @@
    "lesson_ids": [],
    "muc": [],
    "on_tap": [
-    "Nêu ba nội dung cần học tập và làm theo ở Bác.",
-    "Vì sao nêu gương quan trọng hơn hô hào?",
-    "Em đã thực hiện mục tiêu 30 ngày đến đâu?"
+    "Nguồn gốc lý luận nào quyết định bản chất của tư tưởng Hồ Chí Minh?",
+    "Nhà nước của dân, do dân, vì dân nghĩa là gì?",
+    "Nêu một việc em đã làm theo phong cách Hồ Chí Minh."
    ],
    "bai_moi": [
     "Sự ra đời của Đảng Cộng sản Việt Nam",
