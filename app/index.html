@@ -177,7 +177,7 @@ const P = () => { const v = store.get(); v.sec ??= {}; v.best ??= {}; v.known ??
 let DATA = null;
 async function data() {
   if (DATA) return DATA;
-  const tuan = fetch('tuan.json').then(ok).catch(() => null);
+  const tuan = fetch('tuan.json', { cache: 'no-cache' }).then(ok).catch(() => null);
   try {
     const [courses, lessons, sections, cards, assignments] = await Promise.all([
       api.get('courses?select=*&order=sort'), api.get('lessons?select=*&order=sort'),
