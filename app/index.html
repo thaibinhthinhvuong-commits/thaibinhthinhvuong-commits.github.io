@@ -192,7 +192,8 @@ let DATA = null;
 async function data() {
   if (DATA) return DATA;
   const tuan = fetch('tuan.json', { cache: 'no-cache' }).then(ok).catch(() => null);
-  const nc = fetch('nang-cao.json', { cache: 'no-cache' }).then(ok).catch(() => null);
+  const nc = Promise.all(['nang-cao.json', 'nang-cao-ktct.json'].map(f => fetch(f, { cache: 'no-cache' }).then(ok).catch(() => null)))
+    .then(xs => xs.filter(Boolean)).then(xs => xs.length ? { nguon: Object.assign({}, ...xs.map(x => Object.fromEntries(Object.entries(x.nguon).map(([k, v]) => [`${x.chuyen_de[0].mon || 'gdct'}/${k}`, v])))), chuyen_de: xs.flatMap(x => x.chuyen_de.map(c => ({ mon: 'gdct', ...c }))) } : null);
   try {
     const [courses, lessons, sections, cards, assignments] = await Promise.all([
       api.get('courses?select=*&order=sort'), api.get('lessons?select=*&order=sort'),
@@ -209,7 +210,9 @@ async function data() {
 }
 const cds = f => DATA.nc ? DATA.nc.chuyen_de.filter(f) : [];
 const cdRows = xs => { const d = P().cd || {}; return xs.map(x => `<button class="row" style="--c:${d[x.id] ? 'var(--right)' : 'var(--accent)'}" data-go="#/cd/${x.id}">${esc(x.ten)}<small>${d[x.id] ? 'Đã học' : esc(x.hoi)}</small></button>`).join(''); };
-const TEN_BAI = { 1: 'Bài 1. Khái quát về chủ nghĩa Mác - Lênin', 2: 'Bài 2. Khái quát về tư tưởng Hồ Chí Minh', 3: 'Bài 3. Những thành tựu của cách mạng Việt Nam dưới sự lãnh đạo của Đảng', 4: 'Bài 4. Đặc trưng và phương hướng xây dựng xã hội xã hội chủ nghĩa ở Việt Nam', 5: 'Bài 5. Phát triển kinh tế, xã hội, văn hóa, con người ở Việt Nam' };
+const TEN_BAI = {
+  gdct: { 1: 'Bài 1. Khái quát về chủ nghĩa Mác - Lênin', 2: 'Bài 2. Khái quát về tư tưởng Hồ Chí Minh', 3: 'Bài 3. Những thành tựu của cách mạng Việt Nam dưới sự lãnh đạo của Đảng', 4: 'Bài 4. Đặc trưng và phương hướng xây dựng xã hội xã hội chủ nghĩa ở Việt Nam', 5: 'Bài 5. Phát triển kinh tế, xã hội, văn hóa, con người ở Việt Nam' },
+  ktct: { 1: 'Bài 1. Đối tượng, phương pháp nghiên cứu và chức năng của kinh tế chính trị Mác - Lênin', 2: 'Bài 2. Hàng hóa, thị trường và vai trò của các chủ thể tham gia thị trường', 3: 'Bài 3. Giá trị thặng dư trong nền kinh tế thị trường', 4: 'Bài 4. Cạnh tranh và độc quyền trong nền kinh tế thị trường', 5: 'Bài 5. Kinh tế thị trường định hướng xã hội chủ nghĩa và các quan hệ lợi ích kinh tế ở Việt Nam', 6: 'Bài 6. Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế quốc tế của Việt Nam' } };
 const weeksOf = cid => DATA.tuan && DATA.tuan.course_id === cid ? DATA.tuan.tuan : [];
 const dm = iso => { const [, m, d] = iso.split('-'); return `${+d}/${+m}`; };
 const today = () => new Date().toLocaleDateString('sv-SE');
@@ -232,6 +235,9 @@ function courseChips() {
 }
 function bindChips(rerender) { document.querySelectorAll('.chip').forEach(b => b.onclick = () => { currentCourse = b.dataset.c; try { localStorage.setItem('mon', currentCourse); } catch {} rerender(); }); }
 const lessonsOf = cid => DATA.lessons.filter(l => l.course_id === cid);
+const cacBai = cid => { const ls = lessonsOf(cid), mau = (DATA.courses.find(c => c.id === cid) || {}).color || '#16213A';
+  const them = Object.entries(TEN_BAI[cid] || {}).filter(([n]) => !ls.some(l => l.code == n)).map(([n, title]) => ({ so: +n, title, mau, nc: cds(x => x.mon === cid && x.bai == n) })).filter(x => x.nc.length);
+  return [...them, ...ls.map(l => ({ ...l, so: parseFloat(l.code) || l.sort || 0 }))].sort((a, b) => a.so - b.so); };
 const secsOf = lid => DATA.sections.filter(s => s.lesson_id === lid);
 const cardsOf = lid => DATA.cards.filter(c => c.lesson_id === lid);
 
@@ -246,8 +252,9 @@ async function viewHoc() {
       ${chips}
       ${ws.length ? `<div class="seg" role="group" aria-label="Cách xem"><button data-k="tuan" aria-pressed="${!!theoTuan}">Theo tuần</button><button data-k="bai" aria-pressed="${!theoTuan}">Theo bài</button></div>` : ''}
       ${theoTuan ? ws.map(w => { const cur = now >= w.tu && now <= w.den, d = (p.tuan || {})[w.so];
-        return `<button class="row ${cur ? 'now' : ''}" style="--c:${d ? 'var(--right)' : '#1E7C74'}" data-w="${w.so}"><span class="wk"><span>Tuần ${w.so}${cur ? ', tuần này' : ''}</span><span>${dm(w.tu)} – ${dm(w.den)}</span></span>${esc(w.tieu_de)}<small>${esc(w.bai)}${w.nhom ? `. Nhóm ${w.nhom} thuyết trình` : ''}${d ? '. Đã xong' : ''}</small></button>`; }).join('') : (DATA.tuan && DATA.tuan.course_id === currentCourse ? [1, 2, 3].map(n => { const xs = cds(x => x.bai === n), d = xs.filter(x => (p.cd || {})[x.id]).length;
-        return xs.length ? `<button class="row" style="--c:#1E7C74" data-b="${n}">${esc(TEN_BAI[n])}<small>${xs.length} chuyên đề. Đã học ${d} trên ${xs.length}</small><div class="meter"><i style="width:${(d / xs.length) * 100}%"></i></div></button>` : ''; }).join('') : '') + lessonsOf(currentCourse).map(l => { const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
+        return `<button class="row ${cur ? 'now' : ''}" style="--c:${d ? 'var(--right)' : '#1E7C74'}" data-w="${w.so}"><span class="wk"><span>Tuần ${w.so}${cur ? ', tuần này' : ''}</span><span>${dm(w.tu)} – ${dm(w.den)}</span></span>${esc(w.tieu_de)}<small>${esc(w.bai)}${w.nhom ? `. Nhóm ${w.nhom} thuyết trình` : ''}${d ? '. Đã xong' : ''}</small></button>`; }).join('') : cacBai(currentCourse).map(l => { if (l.nc) { const d = l.nc.filter(x => (p.cd || {})[x.id]).length;
+        return `<button class="row" style="--c:${esc(l.mau)}" data-b="${esc(currentCourse)}/${l.so}">${esc(l.title)}<small>${l.nc.length} chuyên đề. Đã học ${d} trên ${l.nc.length}</small><div class="meter"><i style="width:${(d / l.nc.length) * 100}%"></i></div></button>`; }
+        const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
         return `<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${ss.length ? `${ss.map(s => esc(s.code)).join(' · ')}. Đã học ${d} trên ${ss.length} mục` : 'Nội dung đang được cập nhật'}</small>${ss.length ? `<div class="meter"><i style="width:${(d / ss.length) * 100}%"></i></div>` : ''}</button>`; }).join('') || '<p class="lead">Môn này chưa có bài.</p>'}`;
     bindChips(render);
     document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
@@ -327,7 +334,7 @@ async function viewBai(id) {
     ${ss.length ? PERIODS.map(([per, name]) => { const xs = ss.filter(s => (s.period || '1-3') === per);
       return `<section class="period" aria-label="${name}"><h2 class="ph">${name}</h2><p class="sub">${xs.length ? `Mục ${xs.map(s => esc(s.code)).join(', ')}` : 'Chưa có mục'}</p>${xs.map(secHTML).join('')}${hwHTML(per)}</section>`; }).join('') : '<p class="lead">Nội dung bài này đang được cập nhật.</p>'}
     <div class="actions"><button class="btn" onclick="location.hash='#/on-tap/${l.id}'">Ôn tập bài này</button>${cardsOf(l.id).length ? `<button class="btn ghost" onclick="location.hash='#/the/${l.id}'">Thẻ ghi nhớ</button>` : ''}</div>
-    ${l.course_id === 'gdct' && cds(x => x.bai == l.code).length ? `<div class="cdlist"><h4>Học nâng cao</h4>${cdRows(cds(x => x.bai == l.code))}</div>` : ''}
+    ${cds(x => x.mon === l.course_id && x.bai == l.code).length ? `<div class="cdlist"><h4>Học nâng cao</h4>${cdRows(cds(x => x.mon === l.course_id && x.bai == l.code))}</div>` : ''}
     <p class="note">Ý chính chỉ để định hướng. Người học cần đọc trực tiếp giáo trình và tác phẩm gốc.</p>`;
   $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
   document.querySelectorAll('.play').forEach(b => b.onclick = () => {
@@ -344,12 +351,12 @@ async function viewBai(id) {
 }
 
 // HỌC NÂNG CAO: các chuyên đề của một bài
-async function viewNangCao(n) {
+async function viewNangCao(mon, n) {
   tab('hoc'); progress(0, null);
   try { await data(); } catch (e) { return showError(e); }
-  const xs = cds(x => x.bai == n); if (!xs.length) { location.hash = '#/'; return; }
+  const xs = cds(x => x.mon === mon && x.bai == n); if (!xs.length) { location.hash = '#/'; return; }
   header(`Bài ${n}`, { label: 'Bản đồ', to: '#/' });
-  $view.innerHTML = `<h1>${esc(TEN_BAI[n])}</h1><p class="lead">Mỗi chuyên đề có bốn phần, gồm khái niệm, cấu trúc, quy luật và tác động, bài học và giải pháp.</p>${[...new Set(xs.map(x => x.tuan))].map(t => `<div class="cdlist"><h4>Tuần ${t}</h4>${cdRows(xs.filter(x => x.tuan === t))}</div>`).join('')}`;
+  $view.innerHTML = `<h1>${esc(TEN_BAI[mon][n])}</h1><p class="lead">Mỗi chuyên đề có bốn phần, gồm khái niệm, cấu trúc, quy luật và tác động, bài học và giải pháp.</p>${[...new Set(xs.map(x => x.tuan))].map(t => `<div class="cdlist"><h4>${t ? `Tuần ${t}` : `${xs.length} chuyên đề`}</h4>${cdRows(xs.filter(x => x.tuan === t))}</div>`).join('')}`;
   window.scrollTo(0, 0);
   $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
 }
@@ -358,8 +365,9 @@ async function viewNangCao(n) {
 async function viewCD(id) {
   tab('hoc'); progress(0, null);
   try { await data(); } catch (e) { return showError(e); }
-  const all = cds(() => true), i = all.findIndex(x => x.id === id), x = all[i]; if (!x) { location.hash = '#/'; return; }
-  header(x.ten, { label: `Tuần ${x.tuan}`, to: `#/tuan/${x.tuan}` });
+  const x = cds(x => x.id === id)[0]; if (!x) { location.hash = '#/'; return; }
+  const all = cds(y => y.mon === x.mon), i = all.indexOf(x);
+  header(x.ten, x.tuan ? { label: `Tuần ${x.tuan}`, to: `#/tuan/${x.tuan}` } : { label: `Bài ${x.bai}`, to: lessonsOf(x.mon).some(l => l.code == x.bai) ? `#/bai/${lessonsOf(x.mon).find(l => l.code == x.bai).id}` : `#/nang-cao/${x.mon}/${x.bai}` });
   const ps = xs => xs.map(t => `<p>${esc(t)}</p>`).join('');
   const gr = []; x.ct.forEach(c => { if (c.length === 1) gr.push([c[0], []]); else { if (!gr.length) gr.push(['', []]); gr[gr.length - 1][1].push(c); } });
   const les = (t, xs) => `<div class="les"><h3>${t}</h3><ul>${xs.map(v => `<li>${esc(v)}</li>`).join('')}</ul></div>`;
@@ -373,10 +381,10 @@ async function viewCD(id) {
     <section class="cd" id="p4"><h2>4. ${PH[3]}</h2>${les('Cho cá nhân', x.bh.c)}${les('Cho doanh nghiệp', x.bh.d)}${les('Cho xã hội', x.bh.x)}
       <div class="case"><h3>Tình huống thực tế. ${esc(x.vd[0])}</h3><p>${esc(x.vd[1])}</p><p>${esc(x.vd[2])}</p></div></section>
     <section class="cd"><h2>Đọc sâu</h2><p>${esc(x.sau)}</p></section>
-    <section class="cd"><h2>Nguồn đọc thêm</h2><ul class="src">${x.nguon.map(k => DATA.nc.nguon[k]).map(([t, u]) => `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t)}</li>`).join('')}</ul></section>
+    <section class="cd"><h2>Nguồn đọc thêm</h2><ul class="src">${x.nguon.map((k, j) => { const [t, u] = DATA.nc.nguon[`${x.mon}/${k}`]; return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t)}${j === 0 && x.trang ? `, ${esc(x.trang)}` : ''}</li>`; }).join('')}</ul></section>
     <div class="actions"><button class="btn done-btn" id="xong" aria-pressed="${done()}">${done() ? 'Đã học' : 'Đánh dấu đã học'}</button></div>
     <div class="pager">${i > 0 ? `<button class="btn ghost small" data-go="#/cd/${all[i - 1].id}">‹ Bài trước</button>` : '<span></span>'}${i < all.length - 1 ? `<button class="btn ghost small" data-go="#/cd/${all[i + 1].id}">Bài sau ›</button>` : ''}</div>
-    <p class="note">Tình huống và số liệu trong tình huống là giả định để luyện tập.</p>`;
+    <p class="note">Tình huống và số liệu trong tình huống là giả định để luyện tập, trừ khi ghi rõ là chuyện có thật.</p>`;
   window.scrollTo(0, 0);
   $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
   $view.querySelectorAll('[data-p]').forEach(b => b.onclick = () => document.getElementById(`p${b.dataset.p}`).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
@@ -503,8 +511,8 @@ function route() {
   const h = location.hash || '#/';
   let m;
   if ((m = h.match(/^#\/tuan\/(\d+)/))) return viewTuan(m[1]);
-  if ((m = h.match(/^#\/cd\/([\d.]+)/))) return viewCD(m[1]);
-  if ((m = h.match(/^#\/nang-cao\/(\d+)/))) return viewNangCao(m[1]);
+  if ((m = h.match(/^#\/cd\/(k?[\d.]+)/))) return viewCD(m[1]);
+  if ((m = h.match(/^#\/nang-cao\/(?:(gdct|ktct)\/)?(\d+)/))) return viewNangCao(m[1] || 'gdct', m[2]);
   if ((m = h.match(/^#\/bai\/(\d+)/))) return viewBai(m[1]);
   if ((m = h.match(/^#\/on-tap\/(\d+)/)) || (m = h.match(/^#bai\/(\d+)/))) return viewQuiz(m[1]);
   if (h.startsWith('#/on-tap')) return viewOnTapList();
