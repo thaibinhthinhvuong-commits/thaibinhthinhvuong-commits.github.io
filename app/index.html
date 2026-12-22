@@ -320,7 +320,7 @@ async function viewTuan(ma) {
   currentCourse = mon; try { localStorage.setItem('mon', mon); } catch {}
   const c = (DATA.courses.find(x => x.id === mon) || {}).color || '#1E7C74';
   const ls = w.lesson_ids.map(id => DATA.lessons.find(l => l.id === id)).filter(Boolean);
-  const pods = DATA.sections.filter(s => w.lesson_ids.includes(s.lesson_id) && w.muc.includes(s.code) && coPod(s));
+  const pods = [w.podcast].filter(Boolean).concat(DATA.sections.filter(s => w.lesson_ids.includes(s.lesson_id) && w.muc.includes(s.code) && coPod(s)).sort((a, b) => a.code.localeCompare(b.code, 'vi', { numeric: true })));
   const li = xs => `<ul>${xs.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
   const chuoi = DATA.tuan[mon].chuoi_bt;
   const tomTat = w.tom_tat ? `<div class="tt"><h4>Tóm tắt buổi học</h4><p>${esc(w.tom_tat.doan)}</p><details><summary>Ý chính và thuật ngữ</summary>${li(w.tom_tat.y)}${w.tom_tat.thuat_ngu.length ? `<dl>${w.tom_tat.thuat_ngu.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>` : ''}</details><p class="meta">Nguồn. ${esc(DATA.tuan[mon].nguon_tom_tat)}, ${esc(w.tom_tat.muc)}, ${esc(w.tom_tat.trang)}.</p></div>` : '';
@@ -473,7 +473,7 @@ async function viewCD(id) {
 async function viewOnTapList() {
   tab('ontap'); header('Ôn tập'); progress(0, null);
   try { await data(); } catch (e) { return showError(e); }
-  const render = () => { const p = P(), pods = lessonsOf(currentCourse).flatMap(l => secsOf(l.id)).filter(coPod);
+  const render = () => { const p = P(), pods = weeksOf(currentCourse).map(w => w.podcast).filter(Boolean).concat(lessonsOf(currentCourse).flatMap(l => secsOf(l.id)).filter(coPod));
     $view.innerHTML = `<h1>Ôn tập theo bài</h1><p class="lead">Trả lời từng câu, xem giải thích ngay. Có cả câu hỏi bằng hình.</p>${courseChips()}${podList(pods)}
       ${lessonsOf(currentCourse).map(l => { const b = p.best[l.id]; return `<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${b ? `Điểm cao nhất ${b.score}/${b.total}` : 'Chưa làm'}</small></button>`; }).join('')}`;
     bindChips(render); bindPods(pods); document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = `#/on-tap/${b.dataset.l}`; }); };

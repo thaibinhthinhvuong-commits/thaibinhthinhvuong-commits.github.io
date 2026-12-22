@@ -146,7 +146,13 @@
     "muc": "Bài mở đầu",
     "trang": "trang 1 đến 3"
    },
-   "chuan_bi": "Chuẩn bị cho tuần 2. Chọn lĩnh vực đúng ngành em học, tìm một công ty có thật trong lĩnh vực đó và ghi lại tên, sản phẩm chính, nguồn thông tin. Tuần sau em sẽ thành lập công ty của riêng mình."
+   "chuan_bi": "Chuẩn bị cho tuần 2. Chọn lĩnh vực đúng ngành em học, tìm một công ty có thật trong lĩnh vực đó và ghi lại tên, sản phẩm chính, nguồn thông tin. Tuần sau em sẽ thành lập công ty của riêng mình.",
+   "podcast": {
+    "id": "mo-dau",
+    "podcast_title": "Tập 0.1. Học Giáo dục chính trị để làm gì",
+    "podcast_url": "https://open.spotify.com/episode/59qko9nWA7bwWhRvNhaWdW",
+    "youtube_url": "https://www.youtube.com/watch?v=KcSq1j_rMpE"
+   }
   },
   {
    "so": 2,
