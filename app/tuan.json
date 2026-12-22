@@ -157,7 +157,9 @@
    "lesson_ids": [
     27
    ],
-   "muc": [],
+   "muc": [
+    "1.1"
+   ],
    "on_tap": [
     "Môn Giáo dục chính trị có vị trí gì trong chương trình cao đẳng?",
     "Môn học hướng tới những mục tiêu nào?",
@@ -218,7 +220,9 @@
    "lesson_ids": [
     27
    ],
-   "muc": [],
+   "muc": [
+    "1.2"
+   ],
    "on_tap": [
     "Chủ nghĩa Mác kế thừa những tiền đề lý luận nào?",
     "Vì sao chủ nghĩa Mác ra đời vào giữa thế kỷ XIX?",
@@ -283,7 +287,9 @@
    "lesson_ids": [
     27
    ],
-   "muc": [],
+   "muc": [
+    "1.2"
+   ],
    "on_tap": [
     "Nêu một ví dụ thực tế về quy luật lượng – chất.",
     "Vì sao thực tiễn là tiêu chuẩn của chân lý?",
@@ -348,7 +354,10 @@
    "lesson_ids": [
     27
    ],
-   "muc": [],
+   "muc": [
+    "1.2",
+    "1.3"
+   ],
    "on_tap": [
     "Hai thuộc tính của hàng hóa là gì?",
     "Vì sao sức lao động là hàng hóa đặc biệt?",
@@ -409,7 +418,12 @@
    "lesson_ids": [
     28
    ],
-   "muc": [],
+   "muc": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4"
+   ],
    "on_tap": [
     "Vì sao giai cấp công nhân có sứ mệnh lịch sử?",
     "Thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
@@ -475,7 +489,10 @@
    "lesson_ids": [
     29
    ],
-   "muc": [],
+   "muc": [
+    "3.1",
+    "3.2"
+   ],
    "on_tap": [
     "Nguồn gốc lý luận nào quyết định bản chất của tư tưởng Hồ Chí Minh?",
     "Nhà nước của dân, do dân, vì dân nghĩa là gì?",

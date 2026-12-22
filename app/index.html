@@ -75,7 +75,12 @@
   .small { padding:9px 14px; font-size:.9rem; }
   .done-btn[aria-pressed=true] { background:var(--right); border-color:var(--right); color:#fff; }
   .player { margin-top:10px; }
+  .pods { background:var(--card); padding:12px 14px; margin:0 0 14px; }
+  .pods summary { cursor:pointer; font-weight:600; }
+  .pod { margin-top:10px; }
+  .pod .btn { width:100%; text-align:left; }
   .player iframe { width:100%; height:152px; border:0; border-radius:12px; }
+  .player iframe.yt { height:auto; aspect-ratio:16/9; }
 
   .q { margin:20px 0 0; }
   .q .num { color:var(--ink-soft); font-size:.9rem; margin:0 0 6px; }
@@ -315,7 +320,7 @@ async function viewTuan(ma) {
   currentCourse = mon; try { localStorage.setItem('mon', mon); } catch {}
   const c = (DATA.courses.find(x => x.id === mon) || {}).color || '#1E7C74';
   const ls = w.lesson_ids.map(id => DATA.lessons.find(l => l.id === id)).filter(Boolean);
-  const pods = DATA.sections.filter(s => w.lesson_ids.includes(s.lesson_id) && w.muc.includes(s.code) && s.podcast_url);
+  const pods = DATA.sections.filter(s => w.lesson_ids.includes(s.lesson_id) && w.muc.includes(s.code) && coPod(s));
   const li = xs => `<ul>${xs.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
   const chuoi = DATA.tuan[mon].chuoi_bt;
   const tomTat = w.tom_tat ? `<div class="tt"><h4>Tóm tắt buổi học</h4><p>${esc(w.tom_tat.doan)}</p><details><summary>Ý chính và thuật ngữ</summary>${li(w.tom_tat.y)}${w.tom_tat.thuat_ngu.length ? `<dl>${w.tom_tat.thuat_ngu.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>` : ''}</details><p class="meta">Nguồn. ${esc(DATA.tuan[mon].nguon_tom_tat)}, ${esc(w.tom_tat.muc)}, ${esc(w.tom_tat.trang)}.</p></div>` : '';
@@ -354,16 +359,34 @@ async function viewTuan(ma) {
   window.scrollTo(0, 0);
   $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
   $view.querySelectorAll('.play').forEach(b => b.onclick = () => {
-    const s = pods.find(x => x.id == b.dataset.s), box = document.getElementById('pl'), m = s.podcast_url.match(/episode\/([A-Za-z0-9]+)/);
+    const s = pods.find(x => x.id == b.dataset.s), box = document.getElementById('pl');
     if (box.dataset.s === b.dataset.s) { box.innerHTML = ''; box.dataset.s = ''; return; }
     box.dataset.s = b.dataset.s;
-    box.innerHTML = m ? `<iframe src="https://open.spotify.com/embed/episode/${m[1]}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="${esc(s.podcast_title)}"></iframe>` : `<a href="${esc(s.podcast_url)}">Mở podcast</a>`;
+    phat(box, s);
   });
   const x = document.getElementById('xong');
   x.onclick = () => { const on = !done(); store.mod(v => { v.tuan ??= {}; if (on) v.tuan[key] = 1; else delete v.tuan[key]; }); x.setAttribute('aria-pressed', on); x.textContent = on ? 'Đã xong tuần này' : 'Đánh dấu đã xong'; };
 }
 
 // HỌC: trang một bài, theo từng mục
+// PODCAST: một trình phát cho Spotify và YouTube, dùng ở tuần học, bài học và ôn tập
+const coPod = s => s.podcast_url || s.youtube_url;
+function phat(box, s, yt) {
+  const sp = (s.podcast_url || '').match(/episode\/([A-Za-z0-9]+)/), y = (s.youtube_url || '').match(/(?:v=|youtu\.be\/)([\w-]{11})/);
+  if (!sp) yt = true;
+  const src = yt && y ? `<iframe class="yt" src="https://www.youtube.com/embed/${y[1]}?playsinline=1&rel=0" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen title="${esc(s.podcast_title)}"></iframe>`
+    : sp ? `<iframe src="https://open.spotify.com/embed/episode/${sp[1]}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="${esc(s.podcast_title)}"></iframe>`
+    : `<a href="${esc(s.podcast_url || s.youtube_url)}">Mở podcast</a>`;
+  box.innerHTML = src + (sp && y ? `<div class="tools"><button class="btn ghost small doi">${yt ? 'Nghe trên Spotify' : 'Xem trên YouTube'}</button></div>` : '');
+  const d = box.querySelector('.doi'); if (d) d.onclick = () => phat(box, s, !yt);
+}
+const podList = xs => xs.length ? `<details class="pods"><summary>Nghe podcast ôn tập, ${xs.length} tập</summary>${xs.map(s => `<div class="pod"><button class="btn ghost small nghe" data-s="${s.id}">${esc(s.podcast_title || `Mục ${s.code}`)}</button><div class="player"></div></div>`).join('')}</details>` : '';
+const bindPods = xs => $view.querySelectorAll('.nghe').forEach(b => b.onclick = () => {
+  const box = b.nextElementSibling, mo = !box.innerHTML;
+  $view.querySelectorAll('.pods .player').forEach(x => { x.innerHTML = ''; });
+  if (mo) phat(box, xs.find(x => x.id == b.dataset.s));
+});
+
 async function viewBai(id) {
   tab('hoc'); progress(0, null);
   try { await data(); } catch (e) { return showError(e); }
@@ -373,7 +396,7 @@ async function viewBai(id) {
   const secHTML = s => `<article class="sec" style="--c:${esc(c)}">
       <div class="code">Mục ${esc(s.code)}</div><h2>${esc(s.title)}</h2>${s.pages ? `<p class="pages">Giáo trình, ${esc(s.pages)}</p>` : ''}
       <ul>${(s.key_points || []).map(k => `<li>${esc(k)}</li>`).join('')}</ul>
-      <div class="tools">${s.podcast_url ? `<button class="btn ghost small play" data-s="${s.id}">Nghe ${esc(s.podcast_title || 'podcast')}</button>` : ''}
+      <div class="tools">${coPod(s) ? `<button class="btn ghost small play" data-s="${s.id}">Nghe ${esc(s.podcast_title || 'podcast')}</button>` : ''}
         <button class="btn ghost small done-btn" data-s="${s.id}" aria-pressed="${!!p.sec[s.id]}">${p.sec[s.id] ? 'Đã học' : 'Đánh dấu đã học'}</button></div>
       <div class="player" id="pl-${s.id}"></div></article>`;
   const para = t => String(t ?? '').split(/\n+/).filter(x => x.trim()).map(x => `<p>${esc(x)}</p>`).join('');
@@ -395,8 +418,7 @@ async function viewBai(id) {
   document.querySelectorAll('.play').forEach(b => b.onclick = () => {
     const s = ss.find(x => x.id == b.dataset.s), box = document.getElementById(`pl-${s.id}`);
     if (box.innerHTML) { box.innerHTML = ''; return; }
-    const m = s.podcast_url.match(/episode\/([A-Za-z0-9]+)/);
-    box.innerHTML = m ? `<iframe src="https://open.spotify.com/embed/episode/${m[1]}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="${esc(s.podcast_title)}"></iframe>` : `<a href="${esc(s.podcast_url)}">Mở podcast</a>`;
+    phat(box, s);
   });
   document.querySelectorAll('.done-btn').forEach(b => b.onclick = () => {
     const on = b.getAttribute('aria-pressed') !== 'true';
@@ -451,10 +473,10 @@ async function viewCD(id) {
 async function viewOnTapList() {
   tab('ontap'); header('Ôn tập'); progress(0, null);
   try { await data(); } catch (e) { return showError(e); }
-  const render = () => { const p = P();
-    $view.innerHTML = `<h1>Ôn tập theo bài</h1><p class="lead">Trả lời từng câu, xem giải thích ngay. Có cả câu hỏi bằng hình.</p>${courseChips()}
+  const render = () => { const p = P(), pods = lessonsOf(currentCourse).flatMap(l => secsOf(l.id)).filter(coPod);
+    $view.innerHTML = `<h1>Ôn tập theo bài</h1><p class="lead">Trả lời từng câu, xem giải thích ngay. Có cả câu hỏi bằng hình.</p>${courseChips()}${podList(pods)}
       ${lessonsOf(currentCourse).map(l => { const b = p.best[l.id]; return `<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${b ? `Điểm cao nhất ${b.score}/${b.total}` : 'Chưa làm'}</small></button>`; }).join('')}`;
-    bindChips(render); document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = `#/on-tap/${b.dataset.l}`; }); };
+    bindChips(render); bindPods(pods); document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = `#/on-tap/${b.dataset.l}`; }); };
   render();
 }
 
@@ -466,13 +488,14 @@ async function viewQuiz(id) {
   const l = DATA.lessons.find(x => x.id == id) || { title: 'Bài' };
   header(l.title, { label: 'Ôn tập', to: '#/on-tap' });
   if (!qs.length) { $view.innerHTML = '<p class="lead" style="margin-top:24px">Bài này chưa có câu hỏi.</p>'; return; }
-  const answers = []; let i = 0;
+  const answers = [], pods = secsOf(Number(id)).filter(coPod); let i = 0;
   const render = () => {
     progress(i, qs.length);
     const q = qs[i], pics = q.choices.some(c => c.image_url);
-    $view.innerHTML = `<div class="q"><p class="num">Câu ${i + 1} trên ${qs.length}</p><p class="prompt">${esc(q.prompt)}</p>
+    $view.innerHTML = `${i ? '' : podList(pods)}<div class="q"><p class="num">Câu ${i + 1} trên ${qs.length}</p><p class="prompt">${esc(q.prompt)}</p>
       ${q.image_url ? `<div class="fig"><img src="${esc(q.image_url)}" alt="Hình minh họa cho câu hỏi"></div>` : ''}
       <div class="choices ${pics ? 'pics' : ''}">${q.choices.map((c, k) => `<button class="choice" data-k="${k}">${pics && c.image_url ? `<img src="${esc(c.image_url)}" alt="${esc(c.text)}">` : ''}<span class="lab"><span class="key">${KEYS[k]}</span><span>${esc(c.text)}</span></span></button>`).join('')}</div><div id="fb"></div></div>`;
+    bindPods(pods);
     $view.querySelectorAll('.choice').forEach(b => b.onclick = () => pick(Number(b.dataset.k)));
     window.scrollTo(0, 0);
   };
@@ -493,9 +516,10 @@ async function viewQuiz(id) {
     if (sc) store.mod(v => { const b = v.best[id]; if (!b || sc.score > b.score) v.best[id] = sc; });
     const score = sc?.score, total = sc?.total ?? qs.length;
     $view.innerHTML = `<div class="result"><p>Kết quả của bạn</p><div class="big">${score ?? '?'}/${total}</div>
-      <p>${score == null ? 'Chưa lưu được kết quả lên máy chủ.' : score === total ? 'Rất tốt. Bạn đã nắm chắc bài này.' : score >= total * .7 ? 'Khá vững. Xem lại các câu sai rồi làm lại nhé.' : 'Nên nghe lại podcast của bài rồi làm lại.'}</p>
-      <div class="actions"><button class="btn" id="again">Làm lại</button><button class="btn ghost" onclick="location.hash='#/bai/${id}'">Xem lại bài</button></div>
+      <p>${score == null ? 'Chưa lưu được kết quả lên máy chủ.' : score === total ? 'Rất tốt. Bạn đã nắm chắc bài này.' : score >= total * .7 ? 'Khá vững. Xem lại các câu sai rồi làm lại nhé.' : pods.length ? 'Nên nghe lại podcast của bài rồi làm lại.' : 'Nên đọc lại bài rồi làm lại.'}</p>
+      <div class="actions"><button class="btn" id="again">Làm lại</button><button class="btn ghost" onclick="location.hash='#/bai/${id}'">Xem lại bài</button></div>${podList(pods)}
       <p class="note">Câu hỏi đang ở giai đoạn thử nghiệm. Đây là phần ôn tập, không thay cho việc đọc giáo trình và tác phẩm gốc.</p></div>`;
+    bindPods(pods);
     document.getElementById('again').onclick = () => { answers.length = 0; i = 0; render(); };
   };
   render();
