@@ -30,8 +30,8 @@
   },
   {
    "viec": "Xin phép ra khỏi lớp",
-   "muc": "1 lần",
-   "ghi": "Mỗi bạn được xin ra ngoài 1 lần."
+   "muc": "1 bạn/lượt",
+   "ghi": "Mỗi lượt chỉ 1 bạn ra ngoài. Bạn đó trở vào thì bạn khác mới được ra."
   }
  ],
  "buoi_hoc": [
