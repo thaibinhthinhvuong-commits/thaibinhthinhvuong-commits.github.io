@@ -225,6 +225,7 @@ const TEN_BAI = {
   gdct: { 1: 'Bài 1. Khái quát về chủ nghĩa Mác - Lênin', 2: 'Bài 2. Khái quát về tư tưởng Hồ Chí Minh', 3: 'Bài 3. Những thành tựu của cách mạng Việt Nam dưới sự lãnh đạo của Đảng', 4: 'Bài 4. Đặc trưng và phương hướng xây dựng xã hội xã hội chủ nghĩa ở Việt Nam', 5: 'Bài 5. Phát triển kinh tế, xã hội, văn hóa, con người ở Việt Nam' },
   ktct: { 1: 'Bài 1. Đối tượng, phương pháp nghiên cứu và chức năng của kinh tế chính trị Mác - Lênin', 2: 'Bài 2. Hàng hóa, thị trường và vai trò của các chủ thể tham gia thị trường', 3: 'Bài 3. Giá trị thặng dư trong nền kinh tế thị trường', 4: 'Bài 4. Cạnh tranh và độc quyền trong nền kinh tế thị trường', 5: 'Bài 5. Kinh tế thị trường định hướng xã hội chủ nghĩa và các quan hệ lợi ích kinh tế ở Việt Nam', 6: 'Bài 6. Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế quốc tế của Việt Nam' } };
 const weeksOf = cid => (DATA.tuan[cid] || {}).tuan || [];
+const TIET = cid => (DATA.tuan[cid] || {}).tiet || { tong: 5, dau: '1–3', sau: '4–5', nghi: 'Ra chơi' }; // cách chia tiết của một buổi
 const MA = { ktct: 'k', qtkd: 'q' }; // chữ đầu trong mã tuần, mã chuyên đề của từng môn
 const maTuan = (cid, so) => `${MA[cid] || ''}${so}`; // khóa lưu tiến độ và đường dẫn của một tuần
 const dm = iso => { const [, m, d] = iso.split('-'); return `${+d}/${+m}`; };
@@ -260,11 +261,11 @@ async function viewHoc() {
   try { await data(); } catch (e) { return showError(e); }
   const render = () => {
     const p = P(), chips = courseChips(), ws = weeksOf(currentCourse), theoTuan = ws.length && kieuXem === 'tuan', now = today();
-    $view.innerHTML = `<h1>${theoTuan ? `${ws.length} tuần học` : 'Bản đồ môn học'}</h1><p class="lead">${theoTuan ? `${DATA.tuan[currentCourse].hoc_ky ? `${esc(DATA.tuan[currentCourse].hoc_ky)}. ` : ''}Mỗi tuần một buổi 5 tiết. Mở từng tuần để xem việc cần làm trong buổi học.` : 'Đi lần lượt từng bài. Mỗi mục có podcast dẫn nhập và các ý chính, học xong thì đánh dấu để theo dõi tiến độ.'}</p>
+    $view.innerHTML = `<h1>${theoTuan ? `${ws.length} tuần học` : 'Bản đồ môn học'}</h1><p class="lead">${theoTuan ? `${DATA.tuan[currentCourse].hoc_ky ? `${esc(DATA.tuan[currentCourse].hoc_ky)}. ` : ''}Mỗi tuần một buổi ${TIET(currentCourse).tong} tiết. Mở từng tuần để xem việc cần làm trong buổi học.` : 'Đi lần lượt từng bài. Mỗi mục có podcast dẫn nhập và các ý chính, học xong thì đánh dấu để theo dõi tiến độ.'}</p>
       <div id="inst" class="install"><button class="btn ghost" id="instbtn">Cài lên màn hình chính</button></div>
       ${chips}
-      ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi 5 tiết</small></button>` : ''}
-      ${(DATA.tuan[currentCourse] || {}).chuoi_bt ? `<button class="row" style="--c:var(--accent)" data-n="cong-ty">Công ty của em, chuỗi 13 bài tập<small>Bài tập cá nhân hệ số 2, từ tuần 2 đến tuần 14</small></button>` : ''}
+      ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi ${TIET(currentCourse).tong} tiết</small></button>` : ''}
+      ${(DATA.tuan[currentCourse] || {}).chuoi_bt ? `<button class="row" style="--c:var(--accent)" data-n="cong-ty">${(xs => `${esc(DATA.tuan[currentCourse].chuoi_bt.ten)}, chuỗi ${xs.length} bài tập<small>Bài tập cá nhân hệ số 2, từ tuần ${xs[0].so} đến tuần ${xs.at(-1).so}</small>`)(ws.filter(w => w.bt))}</button>` : ''}
       ${ws.length ? `<div class="seg" role="group" aria-label="Cách xem"><button data-k="tuan" aria-pressed="${!!theoTuan}">Theo tuần</button><button data-k="bai" aria-pressed="${!theoTuan}">Theo ${currentCourse === 'qtkd' ? 'chương' : 'bài'}</button></div>` : ''}
       ${theoTuan ? ws.map(w => { const cur = w.tu && now >= w.tu && now <= w.den, d = (p.tuan || {})[maTuan(currentCourse, w.so)];
         return `<button class="row ${cur ? 'now' : ''}" style="--c:${d ? 'var(--right)' : esc((DATA.courses.find(x => x.id === currentCourse) || {}).color || '#1E7C74')}" data-w="${maTuan(currentCourse, w.so)}"><span class="wk"><span>Tuần ${w.so}${cur ? ', tuần này' : ''}</span>${w.tu ? `<span>${dm(w.tu)} – ${dm(w.den)}</span>` : ''}</span>${esc(w.tieu_de)}<small>${esc(w.bai)}${w.nhom ? `. Nhóm ${w.nhom} thuyết trình` : ''}${d ? '. Đã xong' : ''}</small></button>`; }).join('') : cacBai(currentCourse).map(l => { if (l.nc) { const d = l.nc.filter(x => (p.cd || {})[x.id]).length;
@@ -272,7 +273,7 @@ async function viewHoc() {
         const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
         return `<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${ss.length ? `${ss.map(s => esc(s.code)).join(' · ')}. Đã học ${d} trên ${ss.length} mục` : 'Nội dung đang được cập nhật'}</small>${ss.length ? `<div class="meter"><i style="width:${(d / ss.length) * 100}%"></i></div>` : ''}</button>`; }).join('') || '<p class="lead">Môn này chưa có bài.</p>'}`;
     bindChips(render);
-    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.n ? (b.dataset.n === 'cong-ty' ? '#/cong-ty' : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
+    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.n ? (b.dataset.n === 'cong-ty' ? `#/cong-ty/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
     document.querySelectorAll('.seg button').forEach(b => b.onclick = () => { kieuXem = b.dataset.k; try { localStorage.setItem('kieuxem', kieuXem); } catch {} render(); });
     if (deferredInstall) showInstall();
   };
@@ -289,18 +290,19 @@ async function viewNoiQuy(mon) {
   const loai = m => m[0] === '−' ? 'tru' : m[0] === '+' ? 'cong' : '';
   $view.innerHTML = `<h1>Nội quy lớp học</h1><p class="lead">Áp dụng cho môn ${esc(c.title)}, trong tất cả các buổi học.</p>
     <ol class="rules">${t.noi_quy.map(x => `<li><b>${esc(x.viec)}</b><span class="pt ${loai(x.muc)}">${esc(x.muc)}</span><small>${esc(x.ghi)}</small></li>`).join('')}</ol>
-    <h1>Một buổi học 5 tiết</h1>
-    ${t.buoi_hoc.map((b, i) => `${i ? '<div class="break">Ra chơi</div>' : ''}<section class="period"><h2 class="ph">${esc(b.tiet)}</h2><ol class="rules">${b.viec.map(([v, h]) => `<li><b>${esc(v)}</b>${h ? `<span class="pt">${esc(h)}</span>` : ''}</li>`).join('')}</ol></section>`).join('')}
+    <h1>Một buổi học ${TIET(mon).tong} tiết</h1>
+    ${t.buoi_hoc.map((b, i) => `${i ? `<div class="break">${TIET(mon).nghi}</div>` : ''}<section class="period"><h2 class="ph">${esc(b.tiet)}</h2><ol class="rules">${b.viec.map(([v, h]) => `<li><b>${esc(v)}</b>${h ? `<span class="pt">${esc(h)}</span>` : ''}</li>`).join('')}</ol></section>`).join('')}
     <div class="actions"><button class="btn" id="vaohoc">Vào tuần 1</button></div>`;
   window.scrollTo(0, 0);
   document.getElementById('vaohoc').onclick = () => { location.hash = `#/tuan/${maTuan(mon, 1)}`; };
 }
 
 // HỌC: chuỗi bài tập cá nhân xuyên suốt môn, lấy từ chuoi_bt và bt của từng tuần
-async function viewChuoi() {
-  tab('hoc'); progress(0, null); header('Công ty của em', { label: 'Học', to: '#/' });
+async function viewChuoi(ma) {
+  tab('hoc'); progress(0, null); header('Bài tập cá nhân', { label: 'Học', to: '#/' });
   try { await data(); } catch (e) { return showError(e); }
-  const mon = Object.keys(DATA.tuan).find(k => DATA.tuan[k].chuoi_bt); if (!mon) { location.hash = '#/'; return; }
+  const mon = ma || 'gdct'; if (!(DATA.tuan[mon] || {}).chuoi_bt) { location.hash = '#/'; return; }
+  currentCourse = mon; try { localStorage.setItem('mon', mon); } catch {}
   const t = DATA.tuan[mon], x = t.chuoi_bt, p = P(), c = DATA.courses.find(k => k.id === mon) || {};
   $view.innerHTML = `<h1>${esc(x.ten)}</h1><p class="lead">${esc(x.mo_ta)}</p>
     ${x.form ? `<div class="actions" style="margin:0 0 18px"><a class="btn" style="text-decoration:none" href="${esc(x.form)}" target="_blank" rel="noopener">Nộp bài qua Google Form</a></div>` : ''}
@@ -311,7 +313,7 @@ async function viewChuoi() {
   $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
 }
 
-// HỌC: trang một tuần, theo trình tự buổi học 5 tiết
+// HỌC: trang một tuần, theo trình tự buổi học của môn (TIET)
 async function viewTuan(ma) {
   tab('hoc'); progress(0, null);
   try { await data(); } catch (e) { return showError(e); }
@@ -322,10 +324,10 @@ async function viewTuan(ma) {
   const ls = w.lesson_ids.map(id => DATA.lessons.find(l => l.id === id)).filter(Boolean);
   const pods = [w.podcast].filter(Boolean).concat(DATA.sections.filter(s => w.lesson_ids.includes(s.lesson_id) && w.muc.includes(s.code) && coPod(s)).sort((a, b) => a.code.localeCompare(b.code, 'vi', { numeric: true })));
   const li = xs => `<ul>${xs.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
-  const chuoi = DATA.tuan[mon].chuoi_bt;
+  const chuoi = DATA.tuan[mon].chuoi_bt, T = TIET(mon);
   const tomTat = w.tom_tat ? `<div class="tt"><h4>Tóm tắt buổi học</h4><p>${esc(w.tom_tat.doan)}</p><details><summary>Ý chính và thuật ngữ</summary>${li(w.tom_tat.y)}${w.tom_tat.thuat_ngu.length ? `<dl>${w.tom_tat.thuat_ngu.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>` : ''}</details><p class="meta">Nguồn. ${esc(DATA.tuan[mon].nguon_tom_tat)}, ${esc(w.tom_tat.muc)}, ${esc(w.tom_tat.trang)}.</p></div>` : '';
   const nopBai = () => chuoi.form ? `<a class="btn small" style="text-decoration:none" href="${esc(chuoi.form)}" target="_blank" rel="noopener">Nộp bài qua Google Form</a>` : '';
-  const baiTap = w.bt ? `<div class="bt"><p class="ten">Bài tập ${w.bt.so}. ${esc(w.bt.ten)}</p><h4>Kiến thức vận dụng</h4><p>${esc(w.bt.kien_thuc)}</p><h4>Việc cần làm</h4><ol>${w.bt.viec.map(x => `<li>${esc(x)}</li>`).join('')}</ol><h4>Sản phẩm nộp</h4><p>${esc(w.bt.san_pham)}</p><p class="meta">Làm trên giấy cá nhân, chụp ảnh rồi nộp qua Google Form.${chuoi.form ? '' : ' Giảng viên gửi đường dẫn trong giờ học.'}</p><div class="tools">${nopBai()}<button class="btn ghost small" data-go="#/cong-ty">Xem cả chuỗi 13 bài</button></div></div>` : '';
+  const baiTap = w.bt ? `<div class="bt"><p class="ten">Bài tập ${w.bt.so}. ${esc(w.bt.ten)}</p><h4>Kiến thức vận dụng</h4><p>${esc(w.bt.kien_thuc)}</p><h4>Việc cần làm</h4><ol>${w.bt.viec.map(x => `<li>${esc(x)}</li>`).join('')}</ol><h4>Sản phẩm nộp</h4><p>${esc(w.bt.san_pham)}</p><p class="meta">Làm trên giấy cá nhân, chụp ảnh rồi nộp qua Google Form.${chuoi.form ? '' : ' Giảng viên gửi đường dẫn trong giờ học.'}</p><div class="tools">${nopBai()}<button class="btn ghost small" data-go="#/cong-ty/${mon}">Xem cả chuỗi ${ws.filter(k => k.bt).length} bài</button></div></div>` : '';
   const step = (n, t, body) => `<li class="step"><h3><span class="n">${n}</span><span>${t}</span></h3>${body}</li>`;
   const soBai = l => esc(l.title.split('.')[0]);
   const cd = cds(x => x.mon === mon && x.tuan === w.so);
@@ -334,7 +336,7 @@ async function viewTuan(ma) {
   if (!moi && w.thuyet_trinh) post.push([`Nhóm ${w.nhom} thuyết trình`, `<p class="topic">${esc(w.thuyet_trinh)}</p><p class="meta">Chủ đề gợi ý. Cả lớp đặt câu hỏi và góp ý sau phần trình bày.</p>`]);
   const sau = ws.find(x => x.so === w.so + 1);
   if (!moi) post.push([w.so === 1 ? 'Chia nhóm và bài tập nhóm' : 'Bài tập nhóm', `<p>${esc(w.bai_tap_nhom)}</p>${sau && sau.nhom ? `<p class="meta">Tuần sau Nhóm ${sau.nhom} thuyết trình: ${esc(sau.thuyet_trinh)}.</p>` : ''}`]);
-  if (!moi) post.push(['Điểm danh', '<p>Giảng viên điểm danh trong tiết 4–5.</p>']);
+  if (!moi) post.push(['Điểm danh', `<p>Giảng viên điểm danh trong tiết ${T.sau}.</p>`]);
   const TEST = `<p>Bài test ${esc(w.test.ma)}, ${w.test.so_cau ? `${w.test.so_cau} câu trắc nghiệm, ` : ''}lấy điểm hệ số 1.</p>${w.test.link ? `<div class="tools"><a class="btn small" style="text-decoration:none" href="${esc(w.test.link)}" target="_blank" rel="noopener">Mở bài test ${esc(w.test.ma)}</a></div>` : '<p class="meta">Giảng viên gửi đường dẫn của từng lớp trong giờ học.</p>'}<p class="meta">Ghi đúng 8 chữ số MSSV, cách ra, rồi họ tên có dấu.</p>`;
   if (moi) {
     post.push([w.thuyet_trinh ? `Nhóm ${w.nhom} thuyết trình, điểm hệ số 2` : w.so === 1 ? 'Chia nhóm và bài tập nhóm' : 'Bài tập nhóm', `${w.thuyet_trinh ? `<p class="topic">${esc(w.thuyet_trinh)}</p><p class="meta">Chủ đề gợi ý. Cả lớp đặt câu hỏi và góp ý sau phần trình bày.</p><p style="margin-top:10px">Bài tập nhóm. ${esc(w.bai_tap_nhom)}</p>` : `<p>${esc(w.bai_tap_nhom)}</p>`}${sau && sau.nhom ? `<p class="meta">Tuần sau Nhóm ${sau.nhom} thuyết trình: ${esc(sau.thuyet_trinh)}.</p>` : ''}`]);
@@ -344,14 +346,14 @@ async function viewTuan(ma) {
   const key = maTuan(mon, w.so), done = () => !!(P().tuan || {})[key];
   $view.innerHTML = `<h1>${esc(w.tieu_de)}</h1><p class="lead">${esc(w.bai)}. Tuần ${w.so}${w.tu ? `, dự kiến ${dm(w.tu)} – ${dm(w.den)}` : ` trong ${ws.length} tuần`}.</p>
     ${moi && w.so === 1 ? `<button class="row" style="--c:var(--ink)" data-go="#/noi-quy/${mon}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học</small></button>` : ''}
-    <section class="period" style="--c:${esc(c)}" aria-label="Tiết 1 đến 3"><h2 class="ph">Tiết 1–3</h2><p class="sub">${moi ? 'Ôn bài cũ, học bài mới và bài tập cá nhân' : 'Ôn tập, học bài mới, vận dụng và kiểm tra'}</p><ol class="steps">
+    <section class="period" style="--c:${esc(c)}" aria-label="Tiết ${T.dau}"><h2 class="ph">Tiết ${T.dau}</h2><p class="sub">${moi ? 'Ôn bài cũ, học bài mới và bài tập cá nhân' : 'Ôn tập, học bài mới, vận dụng và kiểm tra'}</p><ol class="steps">
       ${step(1, w.so === 1 ? 'Làm quen và trả lời câu hỏi của giáo viên' : 'Ôn tập và trả lời câu hỏi của giáo viên', li(w.on_tap))}
       ${step(2, w.so === ws.length ? 'Hệ thống hóa kiến thức' : moi ? 'Giới thiệu nội dung bài mới' : 'Học bài mới', `${tomTat}${li(moi ? w.bai_moi.slice(0, nua) : w.bai_moi)}<div class="tools">${ls.map(l => `<button class="btn ghost small" data-go="#/bai/${l.id}">Xem ${soBai(l)}</button>`).join('')}${pods.map(s => `<button class="btn ghost small play" data-s="${s.id}">Nghe ${esc(s.podcast_title)}</button>`).join('')}${pods.length || !DATA.tuan[mon].podcast ? '' : `<a class="btn ghost small" style="text-decoration:none" href="${esc(DATA.tuan[mon].podcast)}" target="_blank" rel="noopener">Podcast môn học</a>`}</div><div class="player" id="pl"></div>${cd.length ? `<div class="cdlist"><h4>Học nâng cao, ${cd.length} chuyên đề</h4>${cdRows(cd)}</div>` : ''}`)}
       ${step(3, w.bt ? 'Làm bài tập cá nhân vận dụng, điểm hệ số 2' : moi ? 'Làm bài tập cá nhân vận dụng' : 'Làm bài tập vận dụng', `${baiTap || `<p>${esc(w.van_dung)}</p>`}${w.chuan_bi ? `<p style="margin-top:10px">${esc(w.chuan_bi)}</p>` : ''}${ls.length ? `<div class="tools">${ls.map(l => `<button class="btn ghost small" data-go="#/on-tap/${l.id}">Ôn tập ${soBai(l)}</button>`).join('')}</div>` : ''}`)}
       ${moi ? '' : step(4, 'Làm bài test tích lũy điểm hệ số 1', TEST)}
     </ol></section>
-    <div class="break">Ra chơi</div>
-    <section class="period" style="--c:${esc(c)}" aria-label="Tiết 4 đến 5"><h2 class="ph">Tiết 4–5</h2><p class="sub">${w.thuyet_trinh ? (moi ? 'Thuyết trình nhóm, học tiếp và trắc nghiệm. Có điểm danh' : 'Thuyết trình, bài tập nhóm và điểm danh') : 'Chưa có thuyết trình. Nhóm 1 bắt đầu từ tuần 3'}</p><ol class="steps">
+    <div class="break">${T.nghi}</div>
+    <section class="period" style="--c:${esc(c)}" aria-label="Tiết ${T.sau}"><h2 class="ph">Tiết ${T.sau}</h2><p class="sub">${w.thuyet_trinh ? (moi ? 'Thuyết trình nhóm, học tiếp và trắc nghiệm. Có điểm danh' : 'Thuyết trình, bài tập nhóm và điểm danh') : 'Chưa có thuyết trình. Nhóm 1 bắt đầu từ tuần 3'}</p><ol class="steps">
       ${post.map(([t, b], k) => step(k + 1, t, b)).join('')}
     </ol></section>
     <div class="actions"><button class="btn done-btn" id="xong" aria-pressed="${done()}">${done() ? 'Đã xong tuần này' : 'Đánh dấu đã xong'}</button></div>
@@ -403,11 +405,11 @@ async function viewBai(id) {
   const taskHTML = a => `<div class="task" style="--c:${esc(c)}"><b>${esc(a.title)}</b>${para(a.prompt)}${a.deliverable ? `<p class="meta">Sản phẩm nộp: ${esc(a.deliverable)}</p>` : ''}${a.due ? `<p class="meta">Hạn nộp: ${esc(a.due)}</p>` : ''}</div>`;
   const hwHTML = per => {
     const as = (DATA.assignments || []).filter(a => a.lesson_id === l.id && a.period === per);
-    if (!as.length) return `<div class="hw"><h3>Bài tập tiết ${per.replace('-', '–')}</h3><p class="empty">Giảng viên sẽ cập nhật bài tập cá nhân và bài tập nhóm.</p></div>`;
+    if (!as.length) return `<div class="hw"><h3>Bài tập tiết ${per === '1-3' ? T.dau : T.sau}</h3><p class="empty">Giảng viên sẽ cập nhật bài tập cá nhân và bài tập nhóm.</p></div>`;
     const group = (k, name) => { const xs = as.filter(a => a.kind === k); return xs.length ? `<h4>${name}</h4>${xs.map(taskHTML).join('')}` : ''; };
-    return `<div class="hw"><h3>Bài tập tiết ${per.replace('-', '–')}</h3>${group('ca_nhan', 'Bài tập cá nhân')}${group('nhom', 'Bài tập nhóm')}</div>`;
+    return `<div class="hw"><h3>Bài tập tiết ${per === '1-3' ? T.dau : T.sau}</h3>${group('ca_nhan', 'Bài tập cá nhân')}${group('nhom', 'Bài tập nhóm')}</div>`;
   };
-  const PERIODS = [['1-3', 'Tiết 1–3'], ['4-5', 'Tiết 4–5']];
+  const T = TIET(l.course_id), PERIODS = [['1-3', `Tiết ${T.dau}`], ['4-5', `Tiết ${T.sau}`]];
   $view.innerHTML = `<h1>${esc(l.title)}</h1><p class="lead">${esc(courseOf(l).title)}</p>
     ${ss.length ? PERIODS.map(([per, name]) => { const xs = ss.filter(s => (s.period || '1-3') === per);
       return `<section class="period" aria-label="${name}"><h2 class="ph">${name}</h2><p class="sub">${xs.length ? `Mục ${xs.map(s => esc(s.code)).join(', ')}` : 'Chưa có mục'}</p>${xs.map(secHTML).join('')}${hwHTML(per)}</section>`; }).join('') : '<p class="lead">Nội dung bài này đang được cập nhật.</p>'}
@@ -599,7 +601,7 @@ function route() {
   if (h.startsWith('#/the')) return viewTheList();
   if (h.startsWith('#/tien-do')) return viewTienDo();
   if ((m = h.match(/^#\/noi-quy\/([a-z]+)/))) return viewNoiQuy(m[1]);
-  if (h.startsWith('#/cong-ty')) return viewChuoi();
+  if (h.startsWith('#/cong-ty')) return viewChuoi((h.match(/^#\/cong-ty\/(\w+)/) || [])[1]);
   return viewHoc();
 }
 addEventListener('hashchange', route);

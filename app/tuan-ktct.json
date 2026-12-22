@@ -1,7 +1,111 @@
 {
  "course_id": "ktct",
  "hoc_ky": null,
- "podcast": null,
+ "podcast": "https://open.spotify.com/show/0VXhMCeel01kU3oVejEaH5",
+ "tiet": {
+  "tong": 3,
+  "dau": "1–2",
+  "sau": "3",
+  "nghi": "Nghỉ giữa giờ"
+ },
+ "noi_quy": [
+  {
+   "viec": "Nói chuyện trong lớp",
+   "muc": "−1 điểm",
+   "ghi": "Trừ điểm cả nhóm."
+  },
+  {
+   "viec": "Đi trễ",
+   "muc": "−0,5 điểm",
+   "ghi": "Tính cho mỗi lần."
+  },
+  {
+   "viec": "Vắng không phép",
+   "muc": "−1 điểm",
+   "ghi": "Tính cho mỗi lần."
+  },
+  {
+   "viec": "Vắng có xin phép (P)",
+   "muc": "−0,5 điểm",
+   "ghi": "Lần đầu không trừ. Từ lần thứ 2, trừ cho mỗi lần."
+  },
+  {
+   "viec": "Phát biểu",
+   "muc": "+0,25 điểm",
+   "ghi": "Cộng cho mỗi lần."
+  },
+  {
+   "viec": "Xin phép ra khỏi lớp",
+   "muc": "1 bạn/lượt",
+   "ghi": "Mỗi lượt chỉ 1 bạn ra ngoài. Bạn đó trở vào thì bạn khác mới được ra."
+  }
+ ],
+ "buoi_hoc": [
+  {
+   "tiet": "Tiết 1–2",
+   "viec": [
+    [
+     "Ôn bài cũ",
+     ""
+    ],
+    [
+     "Giới thiệu nội dung bài mới",
+     ""
+    ],
+    [
+     "Làm bài tập cá nhân vận dụng",
+     "Hệ số 2"
+    ]
+   ]
+  },
+  {
+   "tiet": "Tiết 3",
+   "viec": [
+    [
+     "Thuyết trình nhóm",
+     "Hệ số 2"
+    ],
+    [
+     "Giới thiệu nội dung tiếp theo",
+     ""
+    ],
+    [
+     "Làm bài trắc nghiệm",
+     "Hệ số 1"
+    ]
+   ]
+  }
+ ],
+ "chuoi_bt": {
+  "ten": "Sổ sách công ty của em",
+  "mo_ta": "Mỗi bạn lập một công ty giả lập đúng ngành mình học, rồi dùng kinh tế chính trị để tính toán và ra quyết định cho công ty qua 8 bài tập, từ tuần 2 đến tuần 9. Số liệu của bài trước được dùng tiếp ở bài sau.",
+  "quy_dinh": [
+   "Làm bài trên giấy cá nhân. Đầu trang ghi MSSV, họ tên, lớp, số bài tập và tên công ty.",
+   "Chụp rõ nét, đủ trang, rồi nộp qua Google Form của môn Kinh tế chính trị.",
+   "Giữ nguyên một công ty trong cả 8 bài. Muốn đổi công ty phải hỏi giảng viên.",
+   "Số liệu của công ty là giả định và phải ghi rõ như vậy. Thông tin về công ty có thật phải ghi nguồn.",
+   "Giữ lại toàn bộ bài giấy để làm hồ sơ tổng kết ở Bài tập 8."
+  ],
+  "cham": [
+   [
+    "Dùng đúng kiến thức của bài học",
+    "4 điểm"
+   ],
+   [
+    "Vận dụng cụ thể vào công ty của mình",
+    "4 điểm"
+   ],
+   [
+    "Nối tiếp hợp lý với các bài trước",
+    "1 điểm"
+   ],
+   [
+    "Trình bày rõ, đủ thông tin, có nguồn",
+    "1 điểm"
+   ]
+  ],
+  "form": null
+ },
  "tuan": [
   {
    "so": 1,
@@ -9,8 +113,15 @@
    "bai": "Bài 1",
    "tu": null,
    "den": null,
-   "lesson_ids": [],
-   "muc": [],
+   "lesson_ids": [
+    30
+   ],
+   "muc": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4"
+   ],
    "on_tap": [
     "Trong một ngày, em mua bán và làm việc với những ai? Mỗi người trong số đó muốn được lợi gì?",
     "Em muốn môn học này giúp mình hiểu rõ hơn chuyện gì trong đời sống kinh tế?"
@@ -63,7 +174,19 @@
    },
    "thuyet_trinh": null,
    "bai_tap_nhom": "Chọn một món hàng cả nhóm đang dùng. Ghi ra giá trị sử dụng, những lao động đã góp vào món hàng và đoán phần nào làm nên giá bán. Nhóm 1 chuẩn bị thuyết trình cho tuần sau.",
-   "nhom": null
+   "nhom": null,
+   "bt": {
+    "so": 1,
+    "ten": "Món hàng đầu tiên của công ty",
+    "kien_thuc": "Hàng hóa, hai thuộc tính của hàng hóa, lượng giá trị, năng suất lao động.",
+    "viec": [
+     "Đặt tên công ty và chọn một sản phẩm hoặc dịch vụ đúng ngành em đang học. Công ty là giả lập, tên không trùng với công ty có thật.",
+     "Chỉ ra giá trị sử dụng của món hàng đó. Kể các loại lao động cụ thể đã góp vào để có nó.",
+     "Giả định thời gian làm ra một đơn vị ở công ty em và thời gian trung bình của ngành, nói rõ vì sao em đặt như vậy. Công ty em đang có lợi hay bất lợi khi đem bán?",
+     "Đề xuất một cách tăng năng suất. Tính lại thời gian làm ra một đơn vị và cho biết giá trị mỗi đơn vị thay đổi thế nào nếu cả ngành cùng làm được như vậy."
+    ],
+    "san_pham": "Hồ sơ công ty và phiếu phân tích món hàng, 1 đến 2 trang giấy."
+   }
   },
   {
    "so": 3,
@@ -98,7 +221,19 @@
    },
    "thuyet_trinh": "Ba khuyết tật của thị trường nhìn từ khu em đang sống",
    "bai_tap_nhom": "Đi chợ hoặc xem ứng dụng mua hàng, ghi giá một mặt hàng ở ba nơi bán. Giải thích vì sao giá khác nhau và nơi bán đắt vẫn có khách.",
-   "nhom": 1
+   "nhom": 1,
+   "bt": {
+    "so": 2,
+    "ten": "Công ty bước ra thị trường",
+    "kien_thuc": "Thị trường, quy luật giá trị, quy luật cung cầu, quy luật cạnh tranh, các chủ thể tham gia thị trường.",
+    "viec": [
+     "Vẽ sơ đồ thị trường của công ty với bốn nhóm là người sản xuất, người tiêu dùng, trung gian và nhà nước. Ghi tên một ví dụ có thật cho mỗi nhóm và nguồn thông tin.",
+     "Khảo sát giá của món hàng cùng loại ở ba nơi bán. Đặt giá cho công ty và giải thích theo hao phí lao động và cung cầu.",
+     "Giả định nhu cầu giảm một phần ba trong một tháng. Giá, sản lượng và công ty em thay đổi ra sao?",
+     "Nêu một khuyết tật của thị trường có thể xảy ra trong ngành em và trách nhiệm của công ty."
+    ],
+    "san_pham": "Sơ đồ thị trường và bảng giá ba nơi bán, 1 đến 2 trang giấy."
+   }
   },
   {
    "so": 4,
@@ -106,8 +241,13 @@
    "bai": "Bài 3 (phần 1)",
    "tu": null,
    "den": null,
-   "lesson_ids": [],
-   "muc": [],
+   "lesson_ids": [
+    31
+   ],
+   "muc": [
+    "3.1",
+    "3.4"
+   ],
    "on_tap": [
     "Cạnh tranh trong nội bộ ngành dẫn tới kết quả gì?",
     "Trung gian trên thị trường tạo ra lợi ích gì cho người bán và người mua?",
@@ -128,7 +268,19 @@
    },
    "thuyet_trinh": "Tiền công ở Việt Nam hôm nay, từ lương tối thiểu đến mức sống",
    "bai_tap_nhom": "Chọn hai nghề. Tìm mức lương đăng tuyển của mỗi nghề và giải thích khoảng chênh bằng giá trị sức lao động và cung cầu lao động.",
-   "nhom": 2
+   "nhom": 2,
+   "bt": {
+    "so": 3,
+    "ten": "Sổ tính giá trị thặng dư",
+    "kien_thuc": "Tư bản bất biến, tư bản khả biến, giá trị thặng dư, tỷ suất giá trị thặng dư, tiền công.",
+    "viec": [
+     "Giả định các khoản chi trong một tháng và xếp vào hai nhóm. Nhóm tư bản bất biến c gồm nguyên liệu, điện, hao mòn máy. Nhóm tư bản khả biến v là tiền công.",
+     "Giả định giá trị mới do người lao động tạo ra trong tháng. Tính m, tỷ suất giá trị thặng dư m’ và giá trị hàng hóa theo G = c + v + m.",
+     "Chia ngày lao động thành thời gian lao động tất yếu và thời gian lao động thặng dư theo số liệu của em.",
+     "Người lao động trong công ty nhìn vào bảng tính này sẽ hỏi điều gì? Em trả lời thế nào?"
+    ],
+    "san_pham": "Bảng tính có đủ công thức, thay số, kết quả và một đoạn nhận xét 5 đến 7 câu."
+   }
   },
   {
    "so": 5,
@@ -136,8 +288,13 @@
    "bai": "Bài 3 (phần 2)",
    "tu": null,
    "den": null,
-   "lesson_ids": [],
-   "muc": [],
+   "lesson_ids": [
+    31
+   ],
+   "muc": [
+    "3.2",
+    "3.3"
+   ],
    "on_tap": [
     "Vì sao sức lao động là hàng hóa đặc biệt?",
     "Phân biệt tư bản bất biến với tư bản khả biến.",
@@ -158,7 +315,19 @@
    },
    "thuyet_trinh": "Tăng năng suất hay kéo dài giờ làm, lựa chọn nào bền hơn cho doanh nghiệp Việt Nam",
    "bai_tap_nhom": "Đóng vai chủ và thợ của một xưởng nhỏ. Hai bên thương lượng giờ làm, tiền công, tiền thưởng, rồi viết thỏa thuận trong nửa trang.",
-   "nhom": 3
+   "nhom": 3,
+   "bt": {
+    "so": 4,
+    "ten": "Mở rộng công ty và chia lợi nhuận",
+    "kien_thuc": "Các phương pháp sản xuất giá trị thặng dư, tích lũy tư bản, tỷ suất lợi nhuận, lợi tức, địa tô.",
+    "viec": [
+     "Dùng bảng tính ở Bài tập 3. So sánh hai phương án là kéo dài giờ làm và tăng năng suất. Mỗi phương án làm m’ thay đổi ra sao, được gì và mất gì?",
+     "Quyết định dành bao nhiêu phần trăm giá trị thặng dư để tích lũy. Mua thêm gì, và cấu tạo c/v thay đổi thế nào?",
+     "Giả định công ty vay một phần vốn và thuê mặt bằng. Tính tỷ suất lợi nhuận p’, rồi chỉ ra phần trả lãi vay và phần trả tiền thuê lấy từ đâu.",
+     "So sánh p’ với m’. Vì sao hai con số khác nhau?"
+    ],
+    "san_pham": "Bảng tính nối tiếp Bài tập 3 và kế hoạch tích lũy, 1 đến 2 trang giấy."
+   }
   },
   {
    "so": 6,
@@ -188,7 +357,19 @@
    },
    "thuyet_trinh": "Nền tảng số lớn có phải là độc quyền kiểu mới không",
    "bai_tap_nhom": "Chọn một ngành em biết như xăng, mạng di động, xem phim trực tuyến. Vẽ sơ đồ các hãng lớn, đoán ai có sức đặt giá và nêu dấu hiệu giúp em nghĩ vậy.",
-   "nhom": 4
+   "nhom": 4,
+   "bt": {
+    "so": 5,
+    "ten": "Vị thế của công ty trong ngành",
+    "kien_thuc": "Cạnh tranh, độc quyền, sức mạnh đặt giá, tác động hai mặt của độc quyền.",
+    "viec": [
+     "Tìm ba công ty lớn có thật trong ngành em, ghi nguồn. Ngành này gần với cạnh tranh hay gần với độc quyền? Nêu hai dấu hiệu.",
+     "Công ty em phụ thuộc vào nhà cung cấp hoặc nền tảng nào? Nếu bên đó tăng giá hoặc phí thêm 10%, lợi nhuận tháng còn bao nhiêu?",
+     "Chọn một cách để công ty nhỏ đứng vững như liên kết, tìm thị trường ngách hay khác biệt sản phẩm. Giải thích lựa chọn.",
+     "Nếu sau này công ty em trở thành công ty lớn nhất ngành, em sẽ không làm những điều gì với đối thủ nhỏ và khách hàng?"
+    ],
+    "san_pham": "Bản đồ cạnh tranh của ngành và phép tính tác động, 1 đến 2 trang giấy."
+   }
   },
   {
    "so": 7,
@@ -217,7 +398,19 @@
    },
    "thuyet_trinh": "Từ hộ kinh doanh lên doanh nghiệp, được gì và ngại điều gì",
    "bai_tap_nhom": "Viết quy chế chia thưởng cho chính nhóm mình trong học kỳ, gồm tiêu chí, cách chấm và cách giải quyết khi có người không đồng ý.",
-   "nhom": 5
+   "nhom": 5,
+   "bt": {
+    "so": 6,
+    "ten": "Bản đồ lợi ích của công ty",
+    "kien_thuc": "Kinh tế thị trường định hướng xã hội chủ nghĩa, lợi ích kinh tế, quan hệ lợi ích, vai trò của nhà nước.",
+    "viec": [
+     "Vẽ sơ đồ lợi ích giữa chủ công ty, người lao động, khách hàng, công ty đối tác và nhà nước. Ghi mỗi bên muốn gì.",
+     "Chỉ ra một điểm lợi ích thống nhất và một điểm lợi ích mâu thuẫn giữa chủ và người lao động.",
+     "Viết quy chế chia lợi nhuận gồm bốn phần là tích lũy, thưởng, phúc lợi và đóng góp cho cộng đồng. Ghi tỷ lệ và lý do.",
+     "Nêu một quy định hoặc chính sách của nhà nước tác động đến công ty, ghi nguồn. Chính sách đó điều hòa lợi ích của ai với ai?"
+    ],
+    "san_pham": "Sơ đồ lợi ích và quy chế chia lợi nhuận, 1 đến 2 trang giấy."
+   }
   },
   {
    "so": 8,
@@ -246,7 +439,19 @@
    },
    "thuyet_trinh": "Trí tuệ nhân tạo đang làm thay đổi nghề của chúng em thế nào",
    "bai_tap_nhom": "Chọn một cơ sở sản xuất nhỏ ở địa phương. Đề xuất một bước cơ giới hóa hoặc số hóa, ước lượng chi phí, lợi ích và điều kiện để làm được.",
-   "nhom": 6
+   "nhom": 6,
+   "bt": {
+    "so": 7,
+    "ten": "Hiện đại hóa một khâu của công ty",
+    "kien_thuc": "Cách mạng công nghiệp, công nghiệp hóa, hiện đại hóa, thích ứng với cách mạng công nghiệp lần thứ tư.",
+    "viec": [
+     "Vẽ quy trình làm ra sản phẩm gồm ít nhất năm khâu. Ghi khâu nào làm tay, khâu nào dùng máy, khâu nào dùng phần mềm.",
+     "Chọn một khâu để cơ giới hóa hoặc số hóa. Ước lượng chi phí, thời gian tiết kiệm và số tháng thu lại vốn (số giả định, có cách tính).",
+     "Người lao động ở khâu đó sẽ ra sao? Lập kế hoạch đào tạo hoặc chuyển việc.",
+     "Nêu một rủi ro khi đưa công nghệ vào và cách phòng ngừa."
+    ],
+    "san_pham": "Sơ đồ quy trình trước và sau khi thay đổi, kèm phép tính, 1 đến 2 trang giấy."
+   }
   },
   {
    "so": 9,
@@ -275,7 +480,19 @@
    },
    "thuyet_trinh": "Một mặt hàng Việt Nam ra thế giới, chặng đường và những rào cản",
    "bai_tap_nhom": "Chọn một món hàng trong nhà, tìm nơi sản xuất và nguồn nguyên liệu. Vẽ bản đồ chuỗi cung ứng, đánh dấu khâu Việt Nam đang làm và khâu nên vươn tới.",
-   "nhom": 7
+   "nhom": 7,
+   "bt": {
+    "so": 8,
+    "ten": "Công ty hội nhập và hồ sơ tổng kết",
+    "kien_thuc": "Hội nhập kinh tế quốc tế, tác động hai mặt của hội nhập, kinh tế độc lập, tự chủ.",
+    "viec": [
+     "Vẽ chuỗi cung ứng của sản phẩm. Khâu nào phụ thuộc nước ngoài? Nêu một nguồn thay thế.",
+     "Chọn một thị trường nước ngoài. Nêu hai cơ hội, hai rào cản và ghi nguồn thông tin.",
+     "Giả định 60% doanh thu đến từ thị trường đó và đơn hàng giảm một phần tư. Tính phần doanh thu bị mất và đề xuất cách giảm phụ thuộc.",
+     "Xếp tám bài tập thành một hồ sơ. Viết trang mở đầu nói rõ em đã thay đổi quyết định nào nhờ kiến thức môn học."
+    ],
+    "san_pham": "Bài tập 8 và hồ sơ tổng kết đủ tám bài, dùng để ôn tập ở tuần 10."
+   }
   },
   {
    "so": 10,
