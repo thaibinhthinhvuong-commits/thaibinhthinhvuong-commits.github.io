@@ -2,6 +2,74 @@
  "course_id": "gdct",
  "hoc_ky": "Học kỳ 2, 2026–2027",
  "podcast": "https://open.spotify.com/show/30Zu0rJz5hbA997YuVvd0S",
+ "noi_quy": [
+  {
+   "viec": "Nói chuyện trong lớp",
+   "muc": "−1 điểm",
+   "ghi": "Trừ điểm cả nhóm."
+  },
+  {
+   "viec": "Đi trễ",
+   "muc": "−0,5 điểm",
+   "ghi": "Tính cho mỗi lần."
+  },
+  {
+   "viec": "Vắng không phép",
+   "muc": "−1 điểm",
+   "ghi": "Tính cho mỗi lần."
+  },
+  {
+   "viec": "Vắng có xin phép (P)",
+   "muc": "−0,5 điểm",
+   "ghi": "Lần đầu không trừ. Từ lần thứ 2, trừ cho mỗi lần."
+  },
+  {
+   "viec": "Phát biểu",
+   "muc": "+0,25 điểm",
+   "ghi": "Cộng cho mỗi lần."
+  },
+  {
+   "viec": "Xin phép ra khỏi lớp",
+   "muc": "1 lần",
+   "ghi": "Mỗi bạn được xin ra ngoài 1 lần."
+  }
+ ],
+ "buoi_hoc": [
+  {
+   "tiet": "Tiết 1–3",
+   "viec": [
+    [
+     "Ôn bài cũ",
+     ""
+    ],
+    [
+     "Giới thiệu nội dung bài mới",
+     ""
+    ],
+    [
+     "Làm bài tập cá nhân vận dụng",
+     "Hệ số 2"
+    ]
+   ]
+  },
+  {
+   "tiet": "Tiết 4–5",
+   "viec": [
+    [
+     "Thuyết trình nhóm",
+     "Hệ số 2"
+    ],
+    [
+     "Giới thiệu nội dung tiếp theo",
+     ""
+    ],
+    [
+     "Làm bài trắc nghiệm",
+     "Hệ số 1"
+    ]
+   ]
+  }
+ ],
  "tuan": [
   {
    "so": 1,
