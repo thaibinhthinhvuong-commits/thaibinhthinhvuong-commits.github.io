@@ -105,7 +105,9 @@
    "bai": "Bài 1 (phần 1)",
    "tu": "2027-03-01",
    "den": "2027-03-07",
-   "lesson_ids": [],
+   "lesson_ids": [
+    27
+   ],
    "muc": [],
    "on_tap": [
     "Môn Giáo dục chính trị có vị trí gì trong chương trình cao đẳng?",
@@ -134,7 +136,9 @@
    "bai": "Bài 1 (phần 2)",
    "tu": "2027-03-08",
    "den": "2027-03-14",
-   "lesson_ids": [],
+   "lesson_ids": [
+    27
+   ],
    "muc": [],
    "on_tap": [
     "Chủ nghĩa Mác kế thừa những tiền đề lý luận nào?",
@@ -163,7 +167,9 @@
    "bai": "Bài 1 (phần 3)",
    "tu": "2027-03-15",
    "den": "2027-03-21",
-   "lesson_ids": [],
+   "lesson_ids": [
+    27
+   ],
    "muc": [],
    "on_tap": [
     "Nêu một ví dụ thực tế về quy luật lượng – chất.",
@@ -192,7 +198,9 @@
    "bai": "Bài 1 (phần 4)",
    "tu": "2027-03-22",
    "den": "2027-03-28",
-   "lesson_ids": [],
+   "lesson_ids": [
+    27
+   ],
    "muc": [],
    "on_tap": [
     "Hai thuộc tính của hàng hóa là gì?",
@@ -221,7 +229,9 @@
    "bai": "Bài 2",
    "tu": "2027-03-29",
    "den": "2027-04-04",
-   "lesson_ids": [],
+   "lesson_ids": [
+    28
+   ],
    "muc": [],
    "on_tap": [
     "Vì sao giai cấp công nhân có sứ mệnh lịch sử?",
@@ -250,7 +260,9 @@
    "bai": "Bài 3",
    "tu": "2027-04-05",
    "den": "2027-04-11",
-   "lesson_ids": [],
+   "lesson_ids": [
+    29
+   ],
    "muc": [],
    "on_tap": [
     "Nguồn gốc lý luận nào quyết định bản chất của tư tưởng Hồ Chí Minh?",
