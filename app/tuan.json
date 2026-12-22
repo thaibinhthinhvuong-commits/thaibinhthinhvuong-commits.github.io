@@ -70,6 +70,37 @@
    ]
   }
  ],
+ "chuoi_bt": {
+  "ten": "Công ty của em",
+  "mo_ta": "Mỗi bạn lập một công ty giả lập đúng ngành mình học, rồi điều hành công ty đó qua 13 bài tập, từ tuần 2 đến tuần 14. Bài sau dùng tiếp kết quả của bài trước.",
+  "quy_dinh": [
+   "Làm bài trên giấy cá nhân. Đầu trang ghi MSSV, họ tên, lớp, số bài tập và tên công ty.",
+   "Chụp rõ nét, đủ trang, rồi nộp qua Google Form.",
+   "Giữ nguyên một công ty trong cả 13 bài. Muốn đổi công ty phải hỏi giảng viên.",
+   "Số liệu của công ty là giả định và phải ghi rõ như vậy. Thông tin về công ty có thật phải ghi nguồn.",
+   "Giữ lại toàn bộ bài giấy để làm hồ sơ tổng kết ở Bài tập 13."
+  ],
+  "cham": [
+   [
+    "Dùng đúng kiến thức của bài học",
+    "4 điểm"
+   ],
+   [
+    "Vận dụng cụ thể vào công ty của mình",
+    "4 điểm"
+   ],
+   [
+    "Nối tiếp hợp lý với các bài trước",
+    "1 điểm"
+   ],
+   [
+    "Trình bày rõ, đủ thông tin, có nguồn",
+    "1 điểm"
+   ]
+  ],
+  "form": null
+ },
+ "nguon_tom_tat": "Tài liệu dạy học môn Giáo dục chính trị, trình độ cao đẳng (Tổng cục Giáo dục nghề nghiệp, 2020)",
  "tuan": [
   {
    "so": 1,
@@ -97,7 +128,25 @@
    },
    "thuyet_trinh": null,
    "bai_tap_nhom": "Chia nhóm, cử nhóm trưởng, nhận đề tài và tuần thuyết trình. Mỗi nhóm thống nhất nội quy làm việc gồm 5 điều.",
-   "nhom": null
+   "nhom": null,
+   "tom_tat": {
+    "doan": "Giáo dục chính trị là môn học bắt buộc thuộc khối các môn học chung ở trình độ cao đẳng. Môn học giáo dục chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, đường lối của Đảng, pháp luật của Nhà nước và định hướng rèn luyện để trở thành người công dân tốt, người lao động tốt. Cách học lấy người học làm trung tâm, biến quá trình dạy học thành quá trình tự học và luôn liên hệ với nghề nghiệp đang được đào tạo.",
+    "y": [
+     "Chính trị trong điều kiện xây dựng chủ nghĩa xã hội trước hết là bảo đảm vai trò lãnh đạo của Đảng Cộng sản, hiệu lực quản lý của Nhà nước và quyền làm chủ của nhân dân.",
+     "Mục tiêu môn học gồm kiến thức, kỹ năng vận dụng vào thực tiễn và năng lực tự chủ, trách nhiệm.",
+     "Nội dung gồm chín bài, đi từ chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh đến việc rèn luyện của người công dân, người lao động.",
+     "Người học cần tự nghiên cứu giáo trình, tích cực thảo luận và liên hệ với thực tiễn nghề nghiệp của mình."
+    ],
+    "thuat_ngu": [
+     [
+      "Chính trị",
+      "Toàn bộ những hoạt động có liên quan đến các mối quan hệ giai cấp, dân tộc, quốc gia và các tầng lớp xã hội, mà cốt lõi là vấn đề giành chính quyền, duy trì và sử dụng quyền lực nhà nước (theo Từ điển Bách khoa Việt Nam)."
+     ]
+    ],
+    "muc": "Bài mở đầu",
+    "trang": "trang 1 đến 3"
+   },
+   "chuan_bi": "Chuẩn bị cho tuần 2. Chọn lĩnh vực đúng ngành em học, tìm một công ty có thật trong lĩnh vực đó và ghi lại tên, sản phẩm chính, nguồn thông tin. Tuần sau em sẽ thành lập công ty của riêng mình."
   },
   {
    "so": 2,
@@ -128,7 +177,37 @@
    },
    "thuyet_trinh": null,
    "bai_tap_nhom": "Lập đường thời gian với các mốc 1848, 1867, 1895, 1917, 1924. Mỗi mốc ghi một sự kiện và một câu về ý nghĩa.",
-   "nhom": null
+   "nhom": null,
+   "tom_tat": {
+    "doan": "Chủ nghĩa Mác - Lênin do Mác và Ăngghen sáng lập từ giữa thế kỷ XIX, được Lênin bổ sung, phát triển đầu thế kỷ XX. Học thuyết hình thành trên nền đại công nghiệp tư bản chủ nghĩa và các cuộc đấu tranh của công nhân, đồng thời kế thừa triết học cổ điển Đức, kinh tế chính trị học cổ điển Anh, chủ nghĩa xã hội không tưởng và các phát minh khoa học tự nhiên. Đây là học thuyết mở, không ngừng được bổ sung từ thực tiễn.",
+    "y": [
+     "Học thuyết gồm ba bộ phận là triết học, kinh tế chính trị học và chủ nghĩa xã hội khoa học.",
+     "Điều kiện kinh tế, xã hội là nền đại công nghiệp tư bản chủ nghĩa thế kỷ XIX và những cuộc đấu tranh của công nhân cần có lý luận dẫn đường.",
+     "Tuyên ngôn của Đảng Cộng sản (tháng 2/1848) mở đầu giai đoạn Mác, Ăngghen.",
+     "Lênin lãnh đạo Cách mạng Tháng Mười Nga (1917), phát triển lý luận về xây dựng chủ nghĩa xã hội, trong đó có chính sách kinh tế mới.",
+     "Bên cạnh điều kiện khách quan, vai trò của nhân tố chủ quan, tức tài năng và tâm huyết của những người sáng lập, rất quan trọng."
+    ],
+    "thuat_ngu": [
+     [
+      "Chủ nghĩa Mác - Lênin",
+      "Hệ thống lý luận thống nhất được cấu thành từ ba bộ phận lý luận cơ bản là triết học Mác - Lênin, kinh tế chính trị học Mác - Lênin và chủ nghĩa xã hội khoa học."
+     ]
+    ],
+    "muc": "Bài 1, mục I",
+    "trang": "trang 4 đến 6"
+   },
+   "bt": {
+    "so": 1,
+    "ten": "Thành lập công ty",
+    "kien_thuc": "Điều kiện khách quan và nhân tố chủ quan cho sự ra đời của chủ nghĩa Mác - Lênin, tinh thần kế thừa có chọn lọc.",
+    "viec": [
+     "Đặt tên công ty, chọn sản phẩm hoặc dịch vụ đúng ngành em đang học. Công ty là giả lập, tên không trùng với công ty có thật.",
+     "Chọn một công ty có thật cùng ngành để tham khảo. Ghi tên, sản phẩm chính, nơi hoạt động và nguồn em lấy thông tin.",
+     "Nêu ba điều kiện khách quan khiến công ty của em có thể ra đời lúc này (nhu cầu thị trường, công nghệ, nguồn lao động, chính sách) và hai năng lực chủ quan của người sáng lập.",
+     "Chủ nghĩa Mác kế thừa có chọn lọc các học thuyết đi trước. Theo tinh thần đó, em học điều gì và không làm theo điều gì từ công ty tham khảo? Vì sao?"
+    ],
+    "san_pham": "Hồ sơ thành lập công ty, 1 đến 2 trang giấy, có sơ đồ bộ máy với ít nhất bốn vị trí việc làm và số vốn giả định."
+   }
   },
   {
    "so": 3,
@@ -159,7 +238,41 @@
    },
    "thuyet_trinh": "Quy luật lượng – chất trong học nghề và phát triển doanh nghiệp",
    "bai_tap_nhom": "Phân tích một mâu thuẫn thường gặp khi làm việc nhóm: hai mặt đối lập là gì, giải quyết thế nào để nhóm tiến lên.",
-   "nhom": 1
+   "nhom": 1,
+   "tom_tat": {
+    "doan": "Triết học Mác - Lênin nghiên cứu những quy luật chung nhất của tự nhiên, xã hội và tư duy, gồm chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử. Vật chất có trước và quyết định ý thức. Phép biện chứng duy vật có hai nguyên lý, sáu cặp phạm trù và ba quy luật cơ bản. Nhận thức đi từ trực quan sinh động đến tư duy trừu tượng rồi trở về thực tiễn, và thực tiễn là nơi kiểm nghiệm đúng sai.",
+    "y": [
+     "Hai nguyên lý cơ bản là mối liên hệ phổ biến và sự phát triển.",
+     "Quy luật lượng và chất chỉ ra cách thức của sự phát triển.",
+     "Quy luật thống nhất và đấu tranh của các mặt đối lập chỉ ra nguồn gốc, động lực. Đây là hạt nhân của phép biện chứng.",
+     "Quy luật phủ định của phủ định chỉ ra khuynh hướng của sự phát triển.",
+     "Quan hệ sản xuất phải phù hợp với trình độ phát triển của lực lượng sản xuất. Cơ sở hạ tầng quyết định kiến trúc thượng tầng."
+    ],
+    "thuat_ngu": [
+     [
+      "Vật chất",
+      "Phạm trù triết học dùng để chỉ thực tại khách quan, được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh và tồn tại không lệ thuộc vào cảm giác."
+     ],
+     [
+      "Thực tiễn",
+      "Toàn bộ hoạt động vật chất, cảm tính, có tính chất lịch sử, xã hội của con người nhằm cải tạo thế giới khách quan để phục vụ nhu cầu của con người."
+     ]
+    ],
+    "muc": "Bài 1, mục II, phần 1. Triết học Mác - Lênin",
+    "trang": "trong khoảng trang 6 đến 25"
+   },
+   "bt": {
+    "so": 2,
+    "ten": "Chẩn đoán công ty bằng tư duy biện chứng",
+    "kien_thuc": "Vật chất và ý thức, ba quy luật cơ bản của phép biện chứng duy vật, vai trò của thực tiễn.",
+    "viec": [
+     "Viết một mục tiêu em muốn công ty đạt trong sáu tháng. Kiểm tra mục tiêu đó bằng bốn điều kiện thực tế là vốn, người, máy móc, khách hàng. Sửa lại nếu mục tiêu còn chủ quan.",
+     "Chỉ ra một mâu thuẫn trong công ty (ví dụ chất lượng và giá thành). Hai mặt của mâu thuẫn dựa vào nhau và cản trở nhau thế nào? Em giải quyết ra sao?",
+     "Nêu một thay đổi về lượng cần tích lũy và dấu hiệu cho thấy công ty đã chuyển sang chất mới.",
+     "Đề xuất một cách thử nghiệm nhỏ để kiểm tra ý tưởng trong thực tiễn trước khi làm lớn."
+    ],
+    "san_pham": "Phiếu chẩn đoán 1 trang, có bảng hai cột ghi mong muốn và thực tế."
+   }
   },
   {
    "so": 4,
@@ -190,7 +303,41 @@
    },
    "thuyet_trinh": "Quy luật giá trị và chuyện giá cả trên sàn thương mại điện tử",
    "bai_tap_nhom": "So sánh hai cửa hàng bán cùng một sản phẩm: vì sao giá khác nhau? Dùng khái niệm giá trị, giá cả, cung cầu để giải thích.",
-   "nhom": 2
+   "nhom": 2,
+   "tom_tat": {
+    "doan": "Kinh tế chính trị học Mác - Lênin nghiên cứu các quan hệ xã hội của sản xuất và trao đổi, đặt trong liên hệ với lực lượng sản xuất và kiến trúc thượng tầng. Học thuyết giá trị chỉ ra lao động là cơ sở của giá trị hàng hóa. Học thuyết giá trị thặng dư làm rõ nguồn gốc của phần giá trị dôi ra khi sử dụng sức lao động. Đầu thế kỷ XX, Lênin nêu năm đặc điểm kinh tế cơ bản của chủ nghĩa tư bản độc quyền.",
+    "y": [
+     "Giá trị hàng hóa được đo bằng thời gian lao động xã hội cần thiết. Giá cả là biểu hiện bằng tiền của giá trị và còn chịu tác động của cạnh tranh, cung cầu, sức mua.",
+     "Quy luật giá trị đòi hỏi trao đổi theo nguyên tắc ngang giá, dựa trên hao phí lao động xã hội cần thiết.",
+     "Năng suất lao động tỷ lệ nghịch với giá trị của một đơn vị hàng hóa.",
+     "Lưu thông hàng hóa giản đơn là Hàng, Tiền, Hàng. Lưu thông tư bản là Tiền, Hàng, Tiền nhiều hơn.",
+     "Hai phương pháp chủ yếu là sản xuất giá trị thặng dư tuyệt đối và sản xuất giá trị thặng dư tương đối."
+    ],
+    "thuat_ngu": [
+     [
+      "Giá trị hàng hóa sức lao động",
+      "Toàn bộ những tư liệu sinh hoạt cần thiết để sản xuất, tái sản xuất sức lao động."
+     ],
+     [
+      "Tiền công hay tiền lương",
+      "Sự biểu thị bằng tiền giá trị sức lao động, hay là giá cả của sức lao động."
+     ]
+    ],
+    "muc": "Bài 1, mục II, phần 2. Kinh tế chính trị Mác - Lênin",
+    "trang": "trong khoảng trang 6 đến 25"
+   },
+   "bt": {
+    "so": 3,
+    "ten": "Bài toán giá trị của công ty",
+    "kien_thuc": "Lượng giá trị hàng hóa, giá cả, năng suất lao động, giá trị thặng dư.",
+    "viec": [
+     "Chọn một sản phẩm hoặc dịch vụ của công ty. Ghi thời gian làm ra một đơn vị ở công ty em và thời gian trung bình của ngành (số giả định, có lý do).",
+     "Nếu công ty em làm chậm hơn mức trung bình thì điều gì xảy ra khi bán ra thị trường? Đề xuất hai cách tăng năng suất lao động.",
+     "Tự đặt số liệu cho một tháng gồm tư bản bất biến c, tư bản khả biến v và giá trị mới do người lao động tạo ra. Tính giá trị thặng dư m, tỷ suất giá trị thặng dư m' và giá trị của hàng hóa.",
+     "Công ty dành phần giá trị tăng thêm cho những việc gì để vừa phát triển vừa bảo đảm quyền lợi người lao động?"
+    ],
+    "san_pham": "Bài tính trình bày đủ công thức, thay số, kết quả và một đoạn nhận xét 5 đến 7 câu."
+   }
   },
   {
    "so": 5,
@@ -221,7 +368,37 @@
    },
    "thuyet_trinh": "Công nhân trí thức trong nhà máy thông minh: điều gì thay đổi, điều gì còn nguyên",
    "bai_tap_nhom": "Lập bảng so sánh giai cấp công nhân thế kỷ XIX và hiện nay ở bốn mặt: công cụ lao động, trình độ, đời sống, vai trò.",
-   "nhom": 3
+   "nhom": 3,
+   "tom_tat": {
+    "doan": "Chủ nghĩa xã hội khoa học nghiên cứu những quy luật chính trị, xã hội của quá trình hình thành và phát triển hình thái kinh tế, xã hội cộng sản chủ nghĩa. Giai cấp công nhân có sứ mệnh lịch sử đi đầu trong việc xóa bỏ chế độ tư bản chủ nghĩa và xây dựng xã hội mới. Quá trình đó phải trải qua thời kỳ quá độ. Với bản chất khoa học và cách mạng, chủ nghĩa Mác - Lênin là nền tảng tư tưởng, kim chỉ nam cho hành động.",
+    "y": [
+     "Giai cấp công nhân ra đời và phát triển cùng nền sản xuất đại công nghiệp.",
+     "Ngày nay, giai cấp công nhân gồm cả lao động chân tay và lao động trí óc, trong sản xuất và dịch vụ công nghiệp.",
+     "Sứ mệnh của giai cấp công nhân Việt Nam hiện nay là thực hiện thành công công nghiệp hóa, hiện đại hóa, vì dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+     "Thời kỳ quá độ cải biến toàn diện về chính trị, kinh tế, tư tưởng và văn hóa, trong đó cái cũ và cái mới còn đan xen.",
+     "Đảng Cộng sản Việt Nam lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng."
+    ],
+    "thuat_ngu": [
+     [
+      "Giai cấp công nhân ngày nay",
+      "Lực lượng xã hội to lớn, đang phát triển, bao gồm những người lao động chân tay và trí óc, làm công hưởng lương trong các loại hình sản xuất kinh doanh và dịch vụ công nghiệp, hoặc sản xuất kinh doanh và dịch vụ có tính chất công nghiệp."
+     ]
+    ],
+    "muc": "Bài 1, mục II, phần 3. Chủ nghĩa xã hội khoa học và mục III",
+    "trang": "trong khoảng trang 6 đến 27"
+   },
+   "bt": {
+    "so": 4,
+    "ten": "Người lao động của công ty",
+    "kien_thuc": "Giai cấp công nhân ngày nay, vai trò và sứ mệnh của giai cấp công nhân Việt Nam.",
+    "viec": [
+     "Lập bảng nhân sự của công ty gồm vị trí, số người, việc chính, lao động chân tay hay trí óc, trình độ cần có.",
+     "Theo khái niệm trong giáo trình, những người nào trong bảng thuộc giai cấp công nhân ngày nay? Giải thích.",
+     "Khi công ty dùng thêm máy móc hoặc phần mềm, việc nào mất đi, việc nào xuất hiện? Công ty đào tạo lại người lao động thế nào?",
+     "Nêu ba quyền lợi công ty phải bảo đảm và ba trách nhiệm của người lao động."
+    ],
+    "san_pham": "Bảng nhân sự và bản cam kết hai chiều giữa công ty với người lao động, 1 trang."
+   }
   },
   {
    "so": 6,
@@ -252,7 +429,42 @@
    },
    "thuyet_trinh": "“Cần, kiệm, liêm, chính” trong môi trường doanh nghiệp",
    "bai_tap_nhom": "Soạn bộ quy tắc ứng xử 5 điều cho một cửa hàng hoặc xưởng sản xuất, mỗi điều gắn với một phẩm chất đạo đức.",
-   "nhom": 4
+   "nhom": 4,
+   "tom_tat": {
+    "doan": "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện nước ta, kế thừa truyền thống dân tộc và tiếp thu tinh hoa văn hóa nhân loại. Tư tưởng ấy hình thành qua năm thời kỳ, từ năm 1890 đến năm 1969. Đại hội VII (6/1991) khẳng định Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động.",
+    "y": [
+     "Độc lập dân tộc gắn liền với chủ nghĩa xã hội, kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+     "Nhân dân làm chủ, xây dựng Nhà nước thật sự của dân, do dân, vì dân.",
+     "Đại đoàn kết toàn dân. Phát triển kinh tế và văn hóa, không ngừng nâng cao đời sống của nhân dân.",
+     "Đạo đức cách mạng với các chuẩn mực cần, kiệm, liêm, chính, chí công vô tư.",
+     "Chăm lo bồi dưỡng thế hệ cách mạng cho đời sau.",
+     "Phong cách tư duy của Hồ Chí Minh là khoa học, cách mạng, độc lập, tự chủ và sáng tạo."
+    ],
+    "thuat_ngu": [
+     [
+      "Tư tưởng Hồ Chí Minh",
+      "Hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại."
+     ],
+     [
+      "Phong cách Hồ Chí Minh",
+      "Sự thể hiện bản chất, trí tuệ, đạo đức, tài năng của Người trong ứng xử với công việc và với mọi người."
+     ]
+    ],
+    "muc": "Bài 2",
+    "trang": "trang 28 đến 52"
+   },
+   "bt": {
+    "so": 5,
+    "ten": "Bộ quy tắc ứng xử",
+    "kien_thuc": "Đạo đức cách mạng theo tư tưởng Hồ Chí Minh, nói đi đôi với làm, nêu gương.",
+    "viec": [
+     "Soạn năm quy tắc ứng xử của công ty, lần lượt ứng với cần, kiệm, liêm, chính, chí công vô tư. Mỗi quy tắc nêu một hành vi cụ thể, quan sát được.",
+     "Xử lý tình huống. Nhân viên phát hiện khách chuyển khoản thừa, người quản lý bảo cứ để khách tự báo. Em quyết định thế nào và dựa vào quy tắc nào?",
+     "Người đứng đầu công ty nêu gương bằng hai việc gì trong tháng đầu tiên?",
+     "Chỉ ra một giới hạn khi vận dụng tư tưởng Hồ Chí Minh vào công ty. Ví dụ, vì sao không dùng hình ảnh, lời nói của Người để quảng cáo?"
+    ],
+    "san_pham": "Bộ quy tắc 1 trang, trình bày để có thể treo ở nơi làm việc."
+   }
   },
   {
    "so": 7,
@@ -283,7 +495,38 @@
    },
    "thuyet_trinh": "Từ bao cấp đến đổi mới: thay đổi cơ chế quản lý và bài học cho doanh nghiệp",
    "bai_tap_nhom": "Lập bảng so sánh trước và sau đổi mới ở bốn mặt: giá cả, phân phối, quyền kinh doanh, đời sống.",
-   "nhom": 5
+   "nhom": 5,
+   "tom_tat": {
+    "doan": "Đảng Cộng sản Việt Nam ra đời đầu năm 1930 tại Hương Cảng, chấm dứt cuộc khủng hoảng về đường lối cứu nước. Dưới sự lãnh đạo của Đảng, nhân dân ta làm nên Cách mạng Tháng Tám 1945, thắng lợi trong kháng chiến chống Pháp và chống Mỹ, thống nhất đất nước năm 1975. Từ Đại hội VI (12/1986), công cuộc đổi mới đưa đất nước ra khỏi khủng hoảng kinh tế, xã hội và trở thành nước đang phát triển có thu nhập trung bình.",
+    "y": [
+     "Hội nghị hợp nhất ba tổ chức cộng sản họp từ ngày 6/1 đến 7/2/1930, đặt tên Đảng là Đảng Cộng sản Việt Nam và thông qua Cương lĩnh chính trị đầu tiên.",
+     "Hội nghị Trung ương 8 (5/1941) là bước chuẩn bị quan trọng cho Cách mạng Tháng Tám năm 1945.",
+     "Chiến thắng Điện Biên Phủ (1954) và Đại thắng mùa Xuân (1975) kết thúc hai cuộc kháng chiến.",
+     "Đại hội VI (12/1986) tổng kết mười năm trước đổi mới và quyết tâm đổi mới.",
+     "Đại hội VII (6/1991) thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội."
+    ],
+    "thuat_ngu": [
+     [
+      "Sự ra đời của Đảng Cộng sản Việt Nam",
+      "Sản phẩm của sự kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước Việt Nam."
+     ]
+    ],
+    "muc": "Bài 3",
+    "trang": "trang 53 đến 71"
+   },
+   "bt": {
+    "so": 6,
+    "ten": "Vượt khủng hoảng và đổi mới",
+    "kien_thuc": "Chuẩn bị lực lượng và nắm thời cơ, tinh thần đổi mới từ Đại hội VI.",
+    "viec": [
+     "Giả định doanh thu công ty giảm một nửa trong ba tháng. Liệt kê ba nguyên nhân, trong đó có ít nhất hai nguyên nhân chủ quan.",
+     "Theo tinh thần nhìn thẳng vào sự thật của Đại hội VI, công ty phải thừa nhận điều gì đã làm chưa đúng?",
+     "Đề xuất một thay đổi về cách quản lý hoặc cách trả công. Nói rõ điều gì giữ nguyên, điều gì thay đổi.",
+     "Từ bài học chuẩn bị lực lượng trước Cách mạng Tháng Tám, công ty cần chuẩn bị sẵn những gì để đón cơ hội tiếp theo?",
+     "Nêu một điểm khác nhau căn bản giữa lịch sử cách mạng và chuyện kinh doanh, để phép liên hệ không khiên cưỡng."
+    ],
+    "san_pham": "Kế hoạch phục hồi 90 ngày, chia ba mốc 30, 60, 90 ngày."
+   }
   },
   {
    "so": 8,
@@ -317,7 +560,36 @@
    },
    "thuyet_trinh": "“Dân giàu, nước mạnh, dân chủ, công bằng, văn minh” nhìn từ địa phương em",
    "bai_tap_nhom": "Chọn một đặc trưng, tìm một dẫn chứng tích cực và một điểm còn hạn chế ở nơi em sống, đề xuất một việc sinh viên làm được.",
-   "nhom": 6
+   "nhom": 6,
+   "tom_tat": {
+    "doan": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) do Đại hội XI thông qua đã xác định tám đặc trưng của xã hội xã hội chủ nghĩa và tám phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam. Quá trình thực hiện là lâu dài, phải giải quyết tốt các mối quan hệ lớn, tránh phiến diện, cực đoan, duy ý chí.",
+    "y": [
+     "Bốn đặc trưng đầu nói về mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh; nhân dân làm chủ; kinh tế phát triển cao; văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+     "Bốn đặc trưng sau nói về con người ấm no, tự do, hạnh phúc; các dân tộc bình đẳng, đoàn kết; Nhà nước pháp quyền xã hội chủ nghĩa; quan hệ hữu nghị với các nước.",
+     "Bốn phương hướng đầu là công nghiệp hóa, hiện đại hóa; kinh tế thị trường định hướng xã hội chủ nghĩa; văn hóa, con người; quốc phòng, an ninh.",
+     "Bốn phương hướng sau là đối ngoại và hội nhập; nền dân chủ và đại đoàn kết; Nhà nước pháp quyền; xây dựng Đảng trong sạch, vững mạnh."
+    ],
+    "thuat_ngu": [
+     [
+      "Dân chủ",
+      "Vừa là mục tiêu, vừa là động lực và bản chất của chủ nghĩa xã hội. Dân là chủ và dân làm chủ mọi công việc của đất nước."
+     ]
+    ],
+    "muc": "Bài 4",
+    "trang": "trang 72 đến 82"
+   },
+   "bt": {
+    "so": 7,
+    "ten": "Tầm nhìn và đóng góp cho đất nước",
+    "kien_thuc": "Tám đặc trưng và tám phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam.",
+    "viec": [
+     "Viết tầm nhìn của công ty đến năm 2035 trong ba câu.",
+     "Chọn hai đặc trưng của xã hội xã hội chủ nghĩa. Công ty em góp phần vào từng đặc trưng bằng việc làm cụ thể nào?",
+     "Chọn một phương hướng trong tám phương hướng mà công ty gắn bó nhất. Giải thích.",
+     "Nêu một xung đột có thể xảy ra giữa lợi nhuận và lợi ích chung (môi trường, người lao động, khách hàng) và cách công ty giải quyết."
+    ],
+    "san_pham": "Bản tầm nhìn 1 trang kèm bảng ba cột gồm đặc trưng, việc làm của công ty, cách đo kết quả."
+   }
   },
   {
    "so": 9,
@@ -350,7 +622,37 @@
    },
    "thuyet_trinh": "Chuyển đổi số và cơ hội việc làm của sinh viên cao đẳng",
    "bai_tap_nhom": "Phác thảo phương án phát triển một cửa hàng nhỏ theo hướng bền vững ở ba mặt: kinh tế, xã hội, môi trường.",
-   "nhom": 7
+   "nhom": 7,
+   "tom_tat": {
+    "doan": "Chủ trương phát triển kinh tế, xã hội, văn hóa, con người nhấn mạnh phát triển nhanh gắn liền với phát triển bền vững, thực hiện ba đột phá chiến lược và phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa. Văn hóa được đặt ngang hàng với kinh tế, chính trị, xã hội. Con người là trung tâm và là chủ thể của sự phát triển.",
+    "y": [
+     "Ba đột phá chiến lược là hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa, phát triển nguồn nhân lực chất lượng cao, xây dựng kết cấu hạ tầng đồng bộ.",
+     "Nền kinh tế có nhiều hình thức sở hữu, nhiều thành phần kinh tế.",
+     "Tiến bộ và công bằng xã hội được thực hiện ngay trong từng bước và từng chính sách phát triển.",
+     "Văn hóa Việt Nam mang các đặc trưng dân tộc, nhân văn, dân chủ và khoa học.",
+     "Giáo dục và đào tạo, khoa học và công nghệ là quốc sách hàng đầu. Phát triển phải gắn với bảo vệ môi trường."
+    ],
+    "thuat_ngu": [
+     [
+      "Vai trò của văn hóa",
+      "Văn hóa là nền tảng tinh thần của xã hội, là mục tiêu, động lực phát triển bền vững đất nước."
+     ]
+    ],
+    "muc": "Bài 5, mục I",
+    "trang": "trang 83 đến 90"
+   },
+   "bt": {
+    "so": 8,
+    "ten": "Kế hoạch phát triển bền vững",
+    "kien_thuc": "Phát triển nhanh gắn với bền vững, con người là trung tâm, vai trò của văn hóa.",
+    "viec": [
+     "Đặt cho công ty một mục tiêu kinh tế, một mục tiêu xã hội, một mục tiêu môi trường trong một năm. Mỗi mục tiêu có con số và thời hạn.",
+     "Trong ba đột phá chiến lược, đột phá nào tác động trực tiếp nhất đến công ty em? Công ty tận dụng thế nào?",
+     "Nêu hai việc công ty làm để phát triển con người, tức là người lao động của mình.",
+     "Nếu chỉ đủ tiền thực hiện hai trong ba mục tiêu, em chọn gì trước? Lập luận."
+    ],
+    "san_pham": "Kế hoạch một năm, 1 trang, dạng bảng gồm mục tiêu, việc làm, người phụ trách, thời hạn."
+   }
   },
   {
    "so": 10,
@@ -383,7 +685,37 @@
    },
    "thuyet_trinh": "Nâng giá trị một sản phẩm địa phương: từ bán thô đến thương hiệu",
    "bai_tap_nhom": "Đóng vai ban quản lý chợ truyền thống: lập kế hoạch cải tạo để sạch, an toàn mà tiểu thương vẫn giữ được sinh kế.",
-   "nhom": 8
+   "nhom": 8,
+   "tom_tat": {
+    "doan": "Về kinh tế, trọng tâm là đổi mới mô hình tăng trưởng, kết hợp chiều rộng với chiều sâu và chú trọng chiều sâu, hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa, chủ động hội nhập. Về văn hóa, trọng tâm là xây dựng con người Việt Nam phát triển toàn diện, xây dựng môi trường văn hóa lành mạnh, văn hóa trong chính trị và trong kinh tế.",
+    "y": [
+     "Nâng cao năng suất lao động bằng nghiên cứu, ứng dụng khoa học, công nghệ và đổi mới sáng tạo.",
+     "Phát huy vai trò của doanh nghiệp nhà nước, doanh nghiệp tư nhân, doanh nghiệp có vốn đầu tư nước ngoài và khu vực nông nghiệp.",
+     "Bảo đảm quyền tự do kinh doanh, thực thi hiệu quả các hiệp định thương mại tự do.",
+     "Khuyến khích doanh nghiệp, doanh nhân xây dựng các thương hiệu Việt Nam có uy tín trong nước và quốc tế.",
+     "Xây dựng con người có tinh thần yêu nước, lòng tự hào dân tộc, đạo đức, lối sống và nhân cách tốt."
+    ],
+    "thuat_ngu": [
+     [
+      "Văn hóa doanh nghiệp, văn hóa doanh nhân",
+      "Xây dựng với ý thức tôn trọng pháp luật, giữ chữ tín, cạnh tranh lành mạnh, vì sự phát triển bền vững và bảo vệ Tổ quốc."
+     ]
+    ],
+    "muc": "Bài 5, mục II",
+    "trang": "trang 90 đến 103"
+   },
+   "bt": {
+    "so": 9,
+    "ten": "Nâng giá trị sản phẩm và văn hóa doanh nghiệp",
+    "kien_thuc": "Đổi mới mô hình tăng trưởng theo chiều sâu, văn hóa doanh nghiệp.",
+    "viec": [
+     "Vẽ chuỗi các khâu từ đầu vào đến khách hàng của sản phẩm chính. Đánh dấu khâu đang tạo ra ít giá trị nhất.",
+     "Đề xuất ba bước nâng giá trị sản phẩm mà không chỉ tăng thêm người hoặc tăng giờ làm.",
+     "Công ty tham khảo ở Bài tập 1 đã làm gì để nâng giá trị sản phẩm? Ghi nguồn thông tin.",
+     "Xây dựng văn hóa công ty theo ba ý trong giáo trình là tôn trọng pháp luật, giữ chữ tín, cạnh tranh lành mạnh. Mỗi ý một việc làm."
+    ],
+    "san_pham": "Sơ đồ chuỗi giá trị và phương án nâng cấp, 1 đến 2 trang."
+   }
   },
   {
    "so": 11,
@@ -417,7 +749,37 @@
    },
    "thuyet_trinh": "An toàn thông tin của sinh viên và doanh nghiệp trên không gian mạng",
    "bai_tap_nhom": "Soạn cẩm nang một trang giúp sinh viên nhận biết tin giả và lừa đảo trực tuyến.",
-   "nhom": 9
+   "nhom": 9,
+   "tom_tat": {
+    "doan": "Thế giới vận động theo xu hướng đa cực, đa trung tâm, còn nhiều phức tạp, nhưng hòa bình, độc lập, hợp tác và phát triển vẫn là xu thế lớn. Trong bối cảnh đó, tăng cường quốc phòng, giữ vững an ninh là nhiệm vụ trọng yếu, thường xuyên của Đảng, Nhà nước và toàn dân, trong đó Quân đội nhân dân và Công an nhân dân là lực lượng nòng cốt.",
+    "y": [
+     "Kinh tế kết hợp chặt chẽ với quốc phòng, an ninh trong từng chiến lược, quy hoạch và trên từng địa bàn.",
+     "Hội nghị Trung ương 8 khóa XI (10/2013) nêu sáu quan điểm về bảo vệ Tổ quốc.",
+     "Giữ vững môi trường hòa bình, ổn định để phát triển kinh tế, xã hội là lợi ích cao nhất của đất nước.",
+     "Phát huy cao nhất sức mạnh tổng hợp, nhất là vai trò của nhân dân.",
+     "Kiên trì giải quyết các tranh chấp bằng biện pháp hòa bình."
+    ],
+    "thuat_ngu": [
+     [
+      "Mục tiêu, nhiệm vụ của quốc phòng, an ninh",
+      "Bảo vệ vững chắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Tổ quốc, bảo vệ Đảng, Nhà nước, nhân dân và chế độ xã hội chủ nghĩa, giữ vững hòa bình, ổn định chính trị, bảo đảm an ninh quốc gia và trật tự, an toàn xã hội."
+     ]
+    ],
+    "muc": "Bài 6, mục I và mục II",
+    "trang": "trang 104 đến 112"
+   },
+   "bt": {
+    "so": 10,
+    "ten": "An toàn thông tin và trách nhiệm quốc phòng, an ninh",
+    "kien_thuc": "Quốc phòng, an ninh là sự nghiệp của toàn dân, kết hợp kinh tế với quốc phòng, an ninh.",
+    "viec": [
+     "Liệt kê bốn loại dữ liệu công ty đang giữ (khách hàng, nhân viên, tài chính, bí quyết). Dữ liệu nào lộ ra thì gây hại nhất? Vì sao?",
+     "Xử lý tình huống. Kế toán nhận tin nhắn tự xưng là cơ quan nhà nước, yêu cầu cài ứng dụng để quyết toán. Viết quy trình năm bước.",
+     "Nêu hai việc công ty làm để người lao động thực hiện nghĩa vụ quốc phòng, an ninh theo pháp luật.",
+     "Vì sao nói môi trường hòa bình, ổn định là lợi ích cao nhất, và điều đó liên quan thế nào đến việc kinh doanh của em?"
+    ],
+    "san_pham": "Quy định an toàn thông tin của công ty, 1 trang, dễ hiểu với nhân viên mới."
+   }
   },
   {
    "so": 12,
@@ -452,7 +814,37 @@
    },
    "thuyet_trinh": "Hội nhập quốc tế: cơ hội và yêu cầu với người lao động Việt Nam",
    "bai_tap_nhom": "Tìm một tình huống cho thấy “mọi người bình đẳng trước pháp luật”, phân tích theo đặc trưng của Nhà nước pháp quyền.",
-   "nhom": 10
+   "nhom": 10,
+   "tom_tat": {
+    "doan": "Đảng thực hiện nhất quán đường lối đối ngoại độc lập, tự chủ, hòa bình, hợp tác và phát triển, đa phương hóa, đa dạng hóa quan hệ, chủ động hội nhập quốc tế, trong đó hội nhập kinh tế là trọng tâm. Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là nhà nước của Nhân dân, do Nhân dân, vì Nhân dân, được tổ chức và hoạt động trên cơ sở Hiến pháp, pháp luật.",
+    "y": [
+     "Việt Nam là bạn, đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế.",
+     "Hoạt động đối ngoại phải bảo đảm lợi ích tối cao của quốc gia, dân tộc trên cơ sở luật pháp quốc tế, bình đẳng và cùng có lợi.",
+     "Nghị quyết số 22-NQ/TW (4/2013) xác định hội nhập quốc tế là sự nghiệp của toàn dân.",
+     "Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp.",
+     "Nhà nước tôn trọng và bảo đảm quyền con người, quyền công dân, và do Đảng Cộng sản Việt Nam lãnh đạo."
+    ],
+    "thuat_ngu": [
+     [
+      "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam",
+      "Nhà nước của Nhân dân, do Nhân dân, vì Nhân dân. Tất cả quyền lực nhà nước thuộc về Nhân dân mà nền tảng là liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức."
+     ]
+    ],
+    "muc": "Bài 6, mục III và Bài 7, mục I",
+    "trang": "trang 112 đến 125"
+   },
+   "bt": {
+    "so": 11,
+    "ten": "Ra thị trường quốc tế, đúng pháp luật",
+    "kien_thuc": "Đường lối đối ngoại và hội nhập, đặc trưng của Nhà nước pháp quyền.",
+    "viec": [
+     "Chọn một nước hoặc một nhóm khách nước ngoài mà công ty muốn phục vụ. Nêu hai lý do.",
+     "Lập bảng hai cơ hội, hai rủi ro khi hội nhập và cách ứng phó.",
+     "Tìm hai quy định công ty phải tuân thủ, một của Việt Nam và một của thị trường đó. Ghi tên văn bản và nguồn tra cứu.",
+     "Độc lập, tự chủ trong hội nhập nghĩa là gì đối với một công ty nhỏ? Cho ví dụ về việc không phụ thuộc vào một khách hàng hoặc một nhà cung cấp."
+    ],
+    "san_pham": "Phương án ra thị trường, 1 đến 2 trang."
+   }
   },
   {
    "so": 13,
@@ -485,7 +877,41 @@
    },
    "thuyet_trinh": "Chính phủ số: người dân và doanh nghiệp được lợi gì?",
    "bai_tap_nhom": "Thiết kế quy trình “một lần nộp hồ sơ” cho một thủ tục quen thuộc, vẽ sơ đồ các bước và người chịu trách nhiệm.",
-   "nhom": 11
+   "nhom": 11,
+   "tom_tat": {
+    "doan": "Xây dựng, hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa do Đảng lãnh đạo là nhiệm vụ trọng tâm của đổi mới hệ thống chính trị. Việc này tiến hành đồng bộ cả lập pháp, hành pháp, tư pháp, gắn với cơ chế kiểm soát quyền lực. Các giải pháp tập trung vào thể chế, bộ máy, đội ngũ cán bộ, công chức và đấu tranh phòng, chống tham nhũng, lãng phí.",
+    "y": [
+     "Bộ máy nhà nước tổ chức theo nguyên tắc tập trung dân chủ, có sự phân công, phân cấp.",
+     "Kiện toàn tổ chức gồm Quốc hội, Chính phủ, các cơ quan tư pháp và chính quyền địa phương.",
+     "Chú trọng xây dựng đội ngũ cán bộ, công chức. Cán bộ là cái gốc của mọi công việc.",
+     "Đẩy mạnh phòng, chống tham nhũng, lãng phí, quan liêu, hách dịch, cửa quyền, thực hành tiết kiệm.",
+     "Những lĩnh vực dễ phát sinh tham nhũng gồm đất đai, tài nguyên, ngân sách, mua sắm công, tài chính, ngân hàng."
+    ],
+    "thuat_ngu": [
+     [
+      "Chính phủ",
+      "Cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội."
+     ],
+     [
+      "Cơ quan tư pháp",
+      "Theo giáo trình, gồm Tòa án nhân dân, Viện kiểm sát nhân dân, các cơ quan điều tra và bổ trợ tư pháp."
+     ]
+    ],
+    "muc": "Bài 7, mục II",
+    "trang": "trang 125 đến 131"
+   },
+   "bt": {
+    "so": 12,
+    "ten": "Quản trị minh bạch",
+    "kien_thuc": "Hoàn thiện bộ máy, kiểm soát quyền lực, phòng, chống tham nhũng, lãng phí.",
+    "viec": [
+     "Vẽ lại sơ đồ bộ máy công ty, ghi rõ ai đề xuất, ai duyệt, ai kiểm tra trong việc mua hàng.",
+     "Chỉ ra hai chỗ dễ phát sinh tiêu cực hoặc lãng phí và cách kiểm soát từng chỗ.",
+     "Tìm hiểu một thủ tục hành chính công ty phải làm (ví dụ đăng ký kinh doanh). Ghi các bước, nơi nộp và nguồn tra cứu.",
+     "Viết một góp ý ngắn, lịch sự, có đề xuất cụ thể để thủ tục đó thuận tiện hơn cho doanh nghiệp."
+    ],
+    "san_pham": "Quy trình mua hàng có ba bước kiểm soát và bản góp ý, 1 đến 2 trang."
+   }
   },
   {
    "so": 14,
@@ -522,7 +948,41 @@
    },
    "thuyet_trinh": "Đoàn kết trong một tập thể đa dạng vùng miền, dân tộc, tôn giáo",
    "bai_tap_nhom": "Soạn bản cam kết “người lao động tốt” của nhóm gồm 5 điều, mỗi điều có cách tự đánh giá.",
-   "nhom": 12
+   "nhom": 12,
+   "tom_tat": {
+    "doan": "Đại đoàn kết toàn dân tộc là đường lối chiến lược của cách mạng Việt Nam, là động lực và nguồn lực to lớn trong xây dựng và bảo vệ Tổ quốc. Khối đại đoàn kết lấy mục tiêu chung làm điểm tương đồng và tôn trọng những điểm khác biệt không trái với lợi ích chung. Mỗi người góp phần vào đó bằng việc rèn luyện để trở thành người công dân tốt, người lao động tốt.",
+    "y": [
+     "Nền tảng của khối đại đoàn kết là liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức do Đảng lãnh đạo.",
+     "Hội nghị Trung ương 7 khóa IX (3/2003) nêu bốn quan điểm về đại đoàn kết toàn dân tộc.",
+     "Đại đoàn kết phải dựa trên việc giải quyết hài hòa quan hệ lợi ích giữa các thành viên trong xã hội.",
+     "Quyền của công dân không tách rời nghĩa vụ công dân.",
+     "Người lao động tốt có đạo đức nghề nghiệp, tay nghề ngày càng cao, tự giác chấp hành kỷ luật và an toàn lao động, biết hợp tác với mọi người."
+    ],
+    "thuat_ngu": [
+     [
+      "Người công dân tốt",
+      "Người thực hiện tốt quyền và nghĩa vụ cơ bản của công dân."
+     ],
+     [
+      "Người lao động tốt",
+      "Người công dân tốt có khả năng lao động tốt."
+     ]
+    ],
+    "muc": "Bài 8 và Bài 9",
+    "trang": "từ trang 132"
+   },
+   "bt": {
+    "so": 13,
+    "ten": "Đoàn kết và hồ sơ tổng kết",
+    "kien_thuc": "Đại đoàn kết, người công dân tốt, người lao động tốt.",
+    "viec": [
+     "Công ty có người lao động đến từ nhiều vùng miền, dân tộc, tôn giáo. Nêu ba quy định giúp mọi người đoàn kết và tôn trọng khác biệt.",
+     "Xử lý tình huống. Đơn hàng phải giao trong ngày nhưng cảm biến báo rò khí. Em dừng máy hay làm tiếp? Lập luận bằng phẩm chất của người lao động tốt.",
+     "Đọc lại mười hai bài trước. Quyết định nào em sẽ làm khác đi? Vì sao?",
+     "Viết cam kết của chính em với nghề, gồm ba điều, mỗi điều có cách tự kiểm tra."
+    ],
+    "san_pham": "Bản tổng kết hành trình công ty, 2 trang, kèm mục lục 13 bài đã làm."
+   }
   },
   {
    "so": 15,
@@ -551,7 +1011,23 @@
    },
    "thuyet_trinh": "Tổng kết môn học: những điều vận dụng được vào nghề của chúng em",
    "bai_tap_nhom": "Vẽ sơ đồ tư duy toàn môn, mỗi thành viên phụ trách một đến hai bài và trình bày trong một phút.",
-   "nhom": 13
+   "nhom": 13,
+   "tom_tat": {
+    "doan": "Chín bài học đi theo một mạch thống nhất. Hai bài đầu là nền tảng lý luận. Bài 3 là lịch sử và thành tựu dưới sự lãnh đạo của Đảng. Bài 4 là mô hình và con đường đi lên chủ nghĩa xã hội. Các bài từ 5 đến 8 là những lĩnh vực lớn của đất nước. Bài 9 trở lại với chính người học, với câu hỏi mỗi người rèn luyện thế nào để trở thành công dân tốt, người lao động tốt.",
+    "y": [
+     "Bài 1. Chủ nghĩa Mác - Lênin gồm ba bộ phận, là nền tảng tư tưởng, kim chỉ nam cho hành động.",
+     "Bài 2. Độc lập dân tộc gắn liền với chủ nghĩa xã hội là nội dung cốt lõi của tư tưởng Hồ Chí Minh.",
+     "Bài 3. Các mốc 1930, 1945, 1954, 1975 và 1986.",
+     "Bài 4. Tám đặc trưng và tám phương hướng theo Cương lĩnh năm 2011.",
+     "Bài 5. Ba đột phá chiến lược, văn hóa đặt ngang hàng với kinh tế.",
+     "Bài 6. Quốc phòng, an ninh là trọng yếu, thường xuyên. Đối ngoại độc lập, tự chủ.",
+     "Bài 7. Nhà nước của Nhân dân, do Nhân dân, vì Nhân dân.",
+     "Bài 8 và Bài 9. Đại đoàn kết toàn dân tộc, người công dân tốt, người lao động tốt."
+    ],
+    "thuat_ngu": [],
+    "muc": "Bài 1 đến Bài 9",
+    "trang": "toàn bộ giáo trình"
+   }
   }
  ]
 }
