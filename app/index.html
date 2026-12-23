@@ -230,7 +230,9 @@ const theoBai = cid => (DATA.tuan[cid] || {}).theo_bai;
 const dauPhan = (cid, so) => { const x = ((DATA.tuan[cid] || {}).phan || []).find(k => k.tu === +so); return x ? `<h2 class="phan">${esc(x.ten)}</h2>` : ''; };
 const weeksOf = cid => (DATA.tuan[cid] || {}).tuan || [];
 const TIET = cid => (DATA.tuan[cid] || {}).tiet || { tong: 5, dau: '1–3', sau: '4–5', nghi: 'Ra chơi' }; // cách chia tiết của một buổi
-const MA = { ktct: 'k', qtkd: 'q' }; // chữ đầu trong mã tuần, mã chuyên đề của từng môn
+const MA = { ktct: 'k', qtkd: 'q', triet: 't' }; // chữ đầu trong mã tuần, mã chuyên đề của từng môn
+const tenTiet = (T, k) => T[`ten_${k}`] || `Tiết ${T[k]}`; // môn chưa chốt số tiết thì dùng tên phần
+const soTiet = cid => TIET(cid).tong ? ` ${TIET(cid).tong} tiết` : '';
 const maTuan = (cid, so) => `${MA[cid] || ''}${so}`; // khóa lưu tiến độ và đường dẫn của một tuần
 const dm = iso => { const [, m, d] = iso.split('-'); return `${+d}/${+m}`; };
 const today = () => new Date().toLocaleDateString('sv-SE');
@@ -265,10 +267,10 @@ async function viewHoc() {
   try { await data(); } catch (e) { return showError(e); }
   const render = () => {
     const p = P(), chips = courseChips(), ws = weeksOf(currentCourse), theoTuan = ws.length && kieuXem === 'tuan', now = today();
-    $view.innerHTML = `<h1>${theoTuan ? `${ws.length} tuần học` : 'Bản đồ môn học'}</h1><p class="lead">${theoTuan ? `${DATA.tuan[currentCourse].hoc_ky ? `${esc(DATA.tuan[currentCourse].hoc_ky)}. ` : ''}Mỗi tuần một buổi ${TIET(currentCourse).tong} tiết. Mở từng tuần để xem việc cần làm trong buổi học.` : 'Đi lần lượt từng bài. Mỗi '}${theoTuan ? '' : theoBai(currentCourse) ? `bài có câu hỏi dẫn nhập, ${lessonsOf(currentCourse).some(l => secsOf(l.id).some(x => x.podcast_url)) ? 'podcast, ' : ''}ba mục ý chính và bài tập vận dụng, học xong thì đánh dấu để theo dõi tiến độ.` : 'mục có podcast dẫn nhập và các ý chính, học xong thì đánh dấu để theo dõi tiến độ.'}</p>
+    $view.innerHTML = `<h1>${theoTuan ? `${ws.length} tuần học` : 'Bản đồ môn học'}</h1><p class="lead">${theoTuan ? `${DATA.tuan[currentCourse].hoc_ky ? `${esc(DATA.tuan[currentCourse].hoc_ky)}. ` : ''}Mỗi tuần một buổi${soTiet(currentCourse)}. Mở từng tuần để xem việc cần làm trong buổi học.` : 'Đi lần lượt từng bài. Mỗi '}${theoTuan ? '' : theoBai(currentCourse) ? `bài có câu hỏi dẫn nhập, ${lessonsOf(currentCourse).some(l => secsOf(l.id).some(x => x.podcast_url)) ? 'podcast, ' : ''}ba mục ý chính và bài tập vận dụng, học xong thì đánh dấu để theo dõi tiến độ.` : 'mục có podcast dẫn nhập và các ý chính, học xong thì đánh dấu để theo dõi tiến độ.'}</p>
       <div id="inst" class="install"><button class="btn ghost" id="instbtn">Cài lên màn hình chính</button></div>
       ${chips}
-      ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi ${TIET(currentCourse).tong} tiết</small></button>` : ''}
+      ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi${soTiet(currentCourse) || ' học'}</small></button>` : ''}
       ${(DATA.tuan[currentCourse] || {}).chuoi_bt ? `<button class="row" style="--c:var(--accent)" data-n="cong-ty">${(xs => `${esc(DATA.tuan[currentCourse].chuoi_bt.ten)}, chuỗi ${xs.length} bài tập<small>Bài tập cá nhân hệ số 2, từ tuần ${xs[0].so} đến tuần ${xs.at(-1).so}</small>`)(ws.filter(w => w.bt))}</button>` : ''}
       ${ws.length ? `<div class="seg" role="group" aria-label="Cách xem"><button data-k="tuan" aria-pressed="${!!theoTuan}">Theo tuần</button><button data-k="bai" aria-pressed="${!theoTuan}">Theo ${currentCourse === 'qtkd' ? 'chương' : 'bài'}</button></div>` : ''}
       ${theoTuan ? ws.map(w => { const cur = w.tu && now >= w.tu && now <= w.den, d = (p.tuan || {})[maTuan(currentCourse, w.so)];
@@ -294,7 +296,7 @@ async function viewNoiQuy(mon) {
   const loai = m => m[0] === '−' ? 'tru' : m[0] === '+' ? 'cong' : '';
   $view.innerHTML = `<h1>Nội quy lớp học</h1><p class="lead">Áp dụng cho môn ${esc(c.title)}, trong tất cả các buổi học.</p>
     <ol class="rules">${t.noi_quy.map(x => `<li><b>${esc(x.viec)}</b><span class="pt ${loai(x.muc)}">${esc(x.muc)}</span><small>${esc(x.ghi)}</small></li>`).join('')}</ol>
-    <h1>Một buổi học ${TIET(mon).tong} tiết</h1>
+    <h1>Một buổi học${soTiet(mon)}</h1>
     ${t.buoi_hoc.map((b, i) => `${i ? `<div class="break">${TIET(mon).nghi}</div>` : ''}<section class="period"><h2 class="ph">${esc(b.tiet)}</h2><ol class="rules">${b.viec.map(([v, h]) => `<li><b>${esc(v)}</b>${h ? `<span class="pt">${esc(h)}</span>` : ''}</li>`).join('')}</ol></section>`).join('')}
     <div class="actions"><button class="btn" id="vaohoc">Vào tuần 1</button></div>`;
   window.scrollTo(0, 0);
@@ -350,14 +352,14 @@ async function viewTuan(ma) {
   const key = maTuan(mon, w.so), done = () => !!(P().tuan || {})[key];
   $view.innerHTML = `<h1>${esc(w.tieu_de)}</h1><p class="lead">${esc(w.bai)}. Tuần ${w.so}${w.tu ? `, dự kiến ${dm(w.tu)} – ${dm(w.den)}` : ` trong ${ws.length} tuần`}.</p>
     ${moi && w.so === 1 ? `<button class="row" style="--c:var(--ink)" data-go="#/noi-quy/${mon}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học</small></button>` : ''}
-    <section class="period" style="--c:${esc(c)}" aria-label="Tiết ${T.dau}"><h2 class="ph">Tiết ${T.dau}</h2><p class="sub">${moi ? 'Ôn bài cũ, học bài mới và bài tập cá nhân' : 'Ôn tập, học bài mới, vận dụng và kiểm tra'}</p><ol class="steps">
+    <section class="period" style="--c:${esc(c)}" aria-label="${tenTiet(T, 'dau')}"><h2 class="ph">${tenTiet(T, 'dau')}</h2><p class="sub">${moi ? 'Ôn bài cũ, học bài mới và bài tập cá nhân' : 'Ôn tập, học bài mới, vận dụng và kiểm tra'}</p><ol class="steps">
       ${step(1, w.so === 1 ? 'Làm quen và trả lời câu hỏi của giáo viên' : 'Ôn tập và trả lời câu hỏi của giáo viên', li(w.on_tap))}
       ${step(2, w.so === ws.length ? 'Hệ thống hóa kiến thức' : moi ? 'Giới thiệu nội dung bài mới' : 'Học bài mới', `${tomTat}${li(moi ? w.bai_moi.slice(0, nua) : w.bai_moi)}<div class="tools">${ls.map(l => `<button class="btn ghost small" data-go="#/bai/${l.id}">Xem ${soBai(l)}</button>`).join('')}${pods.map(s => `<button class="btn ghost small play" data-s="${s.id}">Nghe ${esc(s.podcast_title)}</button>`).join('')}${pods.length || !DATA.tuan[mon].podcast ? '' : `<a class="btn ghost small" style="text-decoration:none" href="${esc(DATA.tuan[mon].podcast)}" target="_blank" rel="noopener">Podcast môn học</a>`}</div><div class="player" id="pl"></div>${cd.length ? `<div class="cdlist"><h4>Học nâng cao, ${cd.length} chuyên đề</h4>${cdRows(cd)}</div>` : ''}`)}
-      ${step(3, w.bt ? 'Làm bài tập cá nhân vận dụng, điểm hệ số 2' : moi ? 'Làm bài tập cá nhân vận dụng' : 'Làm bài tập vận dụng', `${baiTap || `<p>${esc(w.van_dung)}</p>`}${w.chuan_bi ? `<p style="margin-top:10px">${esc(w.chuan_bi)}</p>` : ''}${ls.length ? `<div class="tools">${ls.map(l => `<button class="btn ghost small" data-go="#/on-tap/${l.id}">Ôn tập ${soBai(l)}</button>`).join('')}</div>` : ''}`)}
+      ${step(3, w.bt || DATA.tuan[mon].bt_he_so ? 'Làm bài tập cá nhân vận dụng, điểm hệ số 2' : moi ? 'Làm bài tập cá nhân vận dụng' : 'Làm bài tập vận dụng', `${baiTap || `<p>${esc(w.van_dung)}</p>`}${w.chuan_bi ? `<p style="margin-top:10px">${esc(w.chuan_bi)}</p>` : ''}${ls.length ? `<div class="tools">${ls.map(l => `<button class="btn ghost small" data-go="#/on-tap/${l.id}">Ôn tập ${soBai(l)}</button>`).join('')}</div>` : ''}`)}
       ${moi ? '' : step(4, 'Làm bài test tích lũy điểm hệ số 1', TEST)}
     </ol></section>
     <div class="break">${T.nghi}</div>
-    <section class="period" style="--c:${esc(c)}" aria-label="Tiết ${T.sau}"><h2 class="ph">Tiết ${T.sau}</h2><p class="sub">${w.thuyet_trinh ? (moi ? 'Thuyết trình nhóm, học tiếp và trắc nghiệm. Có điểm danh' : 'Thuyết trình, bài tập nhóm và điểm danh') : 'Chưa có thuyết trình. Nhóm 1 bắt đầu từ tuần 3'}</p><ol class="steps">
+    <section class="period" style="--c:${esc(c)}" aria-label="${tenTiet(T, 'sau')}"><h2 class="ph">${tenTiet(T, 'sau')}</h2><p class="sub">${w.thuyet_trinh ? (moi ? 'Thuyết trình nhóm, học tiếp và trắc nghiệm. Có điểm danh' : 'Thuyết trình, bài tập nhóm và điểm danh') : 'Chưa có thuyết trình. Nhóm 1 bắt đầu từ tuần 3'}</p><ol class="steps">
       ${post.map(([t, b], k) => step(k + 1, t, b)).join('')}
     </ol></section>
     <div class="actions"><button class="btn done-btn" id="xong" aria-pressed="${done()}">${done() ? 'Đã xong tuần này' : 'Đánh dấu đã xong'}</button></div>

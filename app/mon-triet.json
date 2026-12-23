@@ -67,5 +67,699 @@
    "hoi": "Điều gì làm nên một con người, và thế nào là sống tự do cùng với người khác?"
   }
  },
- "tuan": []
+ "tuan": [
+  {
+   "so": 1,
+   "tieu_de": "Triết học và vấn đề cơ bản của triết học",
+   "bai": "Bài 1 và Bài 2",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    53,
+    54
+   ],
+   "muc": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "2.1",
+    "2.2",
+    "2.3"
+   ],
+   "on_tap": [
+    "Em từng tự hỏi điều gì lớn lao về cuộc sống hoặc thế giới?",
+    "Theo em, muốn thành công thì điều kiện hay ý chí quan trọng hơn?"
+   ],
+   "bai_moi": [
+    "Nguồn gốc của triết học",
+    "Khái niệm và đối tượng của triết học",
+    "Triết học là hạt nhân lý luận của thế giới quan",
+    "Nội dung vấn đề cơ bản của triết học",
+    "Các trường phái triết học",
+    "Biện chứng và siêu hình"
+   ],
+   "van_dung": "Viết khoảng nửa trang về thế giới quan của em, gồm em tin điều gì về thế giới, điều gì là quan trọng trong cuộc sống. Chỉ ra một quan niệm đến từ gia đình, một từ khoa học và một mà em chưa từng kiểm tra.",
+   "test": {
+    "ma": "T1",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": null,
+   "bai_tap_nhom": "Chia nhóm, cử nhóm trưởng, nhận tuần thuyết trình. Mỗi nhóm thống nhất nội quy làm việc gồm 5 điều và cách chia điểm khi có người không làm.",
+   "nhom": null,
+   "tom_tat": {
+    "doan": "Triết học ra đời khi tư duy con người đủ sức khái quát và xã hội có tầng lớp lao động trí óc. Mọi hệ thống triết học đều phải trả lời quan hệ giữa vật chất và ý thức. Từ cách trả lời đó mà có duy vật và duy tâm, khả tri và bất khả tri. Về phương pháp, có hai lối nghĩ đối lập là biện chứng và siêu hình.",
+    "y": [
+     "Triết học ra đời ở cả phương Đông và phương Tây vào khoảng thế kỷ VIII đến thế kỷ VI trước Công nguyên.",
+     "Triết học là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí của con người trong thế giới đó.",
+     "Thế giới quan là hệ thống tri thức, quan điểm, tình cảm, niềm tin, lý tưởng về thế giới và vị trí của con người trong thế giới.",
+     "Vấn đề cơ bản của triết học là mối quan hệ giữa vật chất và ý thức.",
+     "Chủ nghĩa duy vật cho rằng vật chất có trước, gồm ba hình thức là chất phác, siêu hình và biện chứng.",
+     "Phương pháp siêu hình xem xét đối tượng trong trạng thái cô lập, tĩnh tại."
+    ],
+    "thuat_ngu": [
+     [
+      "Triết học",
+      "Hệ thống quan điểm lý luận chung nhất về thế giới và vị trí của con người trong thế giới đó."
+     ],
+     [
+      "Thế giới quan",
+      "Hệ thống tri thức, quan điểm, tình cảm, niềm tin, lý tưởng về thế giới và vị trí của con người trong thế giới."
+     ],
+     [
+      "Vấn đề cơ bản của triết học",
+      "Mối quan hệ giữa vật chất và ý thức, hay giữa tồn tại và tư duy."
+     ]
+    ],
+    "muc": "nội dung các mục 1.1 đến 2.3 trong app",
+    "trang": "trang 5 đến 24"
+   }
+  },
+  {
+   "so": 2,
+   "tieu_de": "Triết học Mác Lênin và phạm trù vật chất",
+   "bai": "Bài 3 và Bài 4",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    55,
+    56
+   ],
+   "muc": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "4.1",
+    "4.2",
+    "4.3"
+   ],
+   "on_tap": [
+    "Vấn đề cơ bản của triết học gồm hai mặt nào?",
+    "Phương pháp siêu hình và phương pháp biện chứng khác nhau ở điểm nào?",
+    "Kể một ví dụ về lối nghĩ siêu hình mà em gặp trong tuần qua."
+   ],
+   "bai_moi": [
+    "Sự ra đời và phát triển của triết học Mác Lênin",
+    "Thực chất cuộc cách mạng trong triết học, đối tượng và chức năng",
+    "Vai trò của triết học Mác Lênin",
+    "Từ quan niệm cũ đến khủng hoảng vật lý",
+    "Định nghĩa vật chất của Lênin",
+    "Vận động, không gian, thời gian và tính thống nhất của thế giới"
+   ],
+   "van_dung": "Chọn một vật trong phòng em. Mô tả nó đang vận động như thế nào ở ít nhất ba hình thức. Sau đó nêu một điều trong xã hội tồn tại khách quan dù em không muốn, và em nên ứng xử với nó thế nào.",
+   "test": {
+    "ma": "T2",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": null,
+   "bai_tap_nhom": "Lập trục thời gian từ 1841 đến 1924 với ít nhất tám mốc về Mác, Ăngghen, Lênin. Ghi nguồn cho từng mốc và chọn một mốc nhóm cho là quan trọng nhất, giải thích vì sao.",
+   "nhom": null,
+   "tom_tat": {
+    "doan": "Triết học Mác Lênin thống nhất chủ nghĩa duy vật với phép biện chứng và mở rộng sang lĩnh vực xã hội. Vật chất là thực tại khách quan, tồn tại không lệ thuộc vào ý thức. Vật chất tồn tại bằng cách vận động, trong không gian và thời gian. Thế giới thống nhất ở tính vật chất.",
+    "y": [
+     "Triết học Mác ra đời trong những năm 40 của thế kỷ XIX, khi đại công nghiệp phát triển và phong trào công nhân cần lý luận dẫn đường.",
+     "Mác và Ăngghen thống nhất chủ nghĩa duy vật với phép biện chứng, mở rộng quan điểm duy vật sang lĩnh vực xã hội.",
+     "Triết học Mác Lênin là thế giới quan, phương pháp luận khoa học cho nhận thức và thực tiễn.",
+     "Chủ nghĩa duy vật trước Mác thường đồng nhất vật chất với một dạng cụ thể như nước, lửa, nguyên tử.",
+     "Vật chất là phạm trù triết học chỉ thực tại khách quan, được đem lại cho con người trong cảm giác và tồn tại không lệ thuộc vào cảm giác.",
+     "Vận động là phương thức tồn tại của vật chất, gồm năm hình thức cơ bản là cơ học, vật lý, hóa học, sinh học, xã hội."
+    ],
+    "thuat_ngu": [
+     [
+      "Triết học Mác Lênin",
+      "Hệ thống quan điểm duy vật biện chứng về tự nhiên, xã hội và tư duy, là thế giới quan và phương pháp luận khoa học, cách mạng."
+     ],
+     [
+      "Vật chất",
+      "Phạm trù triết học chỉ thực tại khách quan, được đem lại cho con người trong cảm giác và tồn tại không lệ thuộc vào cảm giác."
+     ],
+     [
+      "Vận động",
+      "Mọi sự biến đổi nói chung, là thuộc tính cố hữu và phương thức tồn tại của vật chất."
+     ]
+    ],
+    "muc": "nội dung các mục 3.1 đến 4.3 trong app",
+    "trang": "trang 24 đến 76"
+   }
+  },
+  {
+   "so": 3,
+   "tieu_de": "Ý thức và quan hệ giữa vật chất và ý thức",
+   "bai": "Bài 5",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    57
+   ],
+   "muc": [
+    "5.1",
+    "5.2",
+    "5.3"
+   ],
+   "on_tap": [
+    "Vì sao không thể đồng nhất vật chất với nguyên tử?",
+    "Vì sao nói vận động là tuyệt đối, đứng im là tương đối?",
+    "Triết học Mác Lênin có hai chức năng cơ bản nào?"
+   ],
+   "bai_moi": [
+    "Nguồn gốc của ý thức",
+    "Bản chất và kết cấu của ý thức",
+    "Quan hệ giữa vật chất và ý thức"
+   ],
+   "van_dung": "Lập bảng hai cột cho một mục tiêu của em trong học kỳ này. Cột một là điều kiện khách quan đang có và đang thiếu, cột hai là việc em chủ động làm. Đánh dấu chỗ em dễ rơi vào chủ quan hoặc thụ động.",
+   "test": {
+    "ma": "T3",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Trí tuệ nhân tạo ngày càng giỏi, vậy điều gì vẫn là riêng của ý thức con người",
+   "bai_tap_nhom": "Thảo luận câu hỏi trí tuệ nhân tạo có ý thức hay không. Mỗi thành viên dùng ít nhất một luận điểm về nguồn gốc hoặc bản chất của ý thức. Ghi lại điểm nhóm chưa thống nhất.",
+   "nhom": 1,
+   "tom_tat": {
+    "doan": "Ý thức có nguồn gốc tự nhiên và nguồn gốc xã hội, trong đó lao động và ngôn ngữ giữ vai trò trực tiếp. Ý thức là hình ảnh chủ quan của thế giới khách quan, có tính sáng tạo. Vật chất quyết định ý thức, ý thức tác động trở lại qua hoạt động thực tiễn.",
+    "y": [
+     "Nguồn gốc tự nhiên gồm bộ óc người và thế giới khách quan tác động vào bộ óc.",
+     "Ý thức là hình ảnh chủ quan của thế giới khách quan, là sự phản ánh tích cực, sáng tạo.",
+     "Vật chất quyết định nguồn gốc, nội dung, bản chất và sự vận động của ý thức."
+    ],
+    "thuat_ngu": [
+     [
+      "Ý thức",
+      "Hình ảnh chủ quan của thế giới khách quan, sự phản ánh tích cực, sáng tạo hiện thực vào óc người."
+     ],
+     [
+      "Chủ quan, duy ý chí",
+      "Lấy mong muốn thay cho điều kiện thực tế, bất chấp quy luật khách quan."
+     ]
+    ],
+    "muc": "nội dung các mục 5.1 đến 5.3 trong app",
+    "trang": "trang 76 đến 93"
+   }
+  },
+  {
+   "so": 4,
+   "tieu_de": "Hai nguyên lý và các cặp phạm trù",
+   "bai": "Bài 6 và Bài 7",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    58,
+    59
+   ],
+   "muc": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "7.1",
+    "7.2",
+    "7.3"
+   ],
+   "on_tap": [
+    "Ý thức tác động trở lại vật chất bằng con đường nào?",
+    "Chủ quan, duy ý chí khác với thụ động, ỷ lại ra sao?",
+    "Tri thức có vai trò gì trong kết cấu của ý thức?"
+   ],
+   "bai_moi": [
+    "Biện chứng khách quan, biện chứng chủ quan",
+    "Nguyên lý về mối liên hệ phổ biến",
+    "Nguyên lý về sự phát triển",
+    "Cái riêng và cái chung, nguyên nhân và kết quả",
+    "Tất nhiên và ngẫu nhiên, nội dung và hình thức",
+    "Bản chất và hiện tượng, khả năng và hiện thực"
+   ],
+   "van_dung": "Chọn một vấn đề em đang gặp, ví dụ thiếu ngủ hoặc hết tiền cuối tháng. Phân tích bằng cặp nguyên nhân và kết quả, chỉ ra nguyên nhân chính, nguyên nhân phụ và kết quả nào quay lại làm nguyên nhân mới.",
+   "test": {
+    "ma": "T4",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Vì sao kết quả học tập sa sút, phân tích bằng nguyên tắc toàn diện và cặp nguyên nhân, kết quả",
+   "bai_tap_nhom": "Chọn một doanh nghiệp hoặc sản phẩm có thật, ghi nguồn. Trình bày quá trình phát triển qua ba giai đoạn, chỉ ra cái mới, cái được kế thừa và cái bị loại bỏ ở mỗi giai đoạn.",
+   "nhom": 2,
+   "tom_tat": {
+    "doan": "Phép biện chứng duy vật gồm hai nguyên lý, sáu cặp phạm trù và ba quy luật. Nguyên lý về mối liên hệ phổ biến dẫn tới nguyên tắc toàn diện. Nguyên lý về sự phát triển dẫn tới nguyên tắc phát triển. Các cặp phạm trù giúp đi từ hiện tượng tới bản chất, từ kết quả tới nguyên nhân.",
+    "y": [
+     "Biện chứng khách quan là biện chứng của bản thân thế giới vật chất. Biện chứng chủ quan là sự phản ánh nó vào tư duy.",
+     "Mối liên hệ là sự ràng buộc, quy định, ảnh hưởng lẫn nhau giữa các yếu tố trong một đối tượng hoặc giữa các đối tượng.",
+     "Phát triển là vận động theo khuynh hướng đi lên, có sự ra đời của cái mới. Không phải mọi vận động đều là phát triển.",
+     "Cái chung chỉ tồn tại trong cái riêng, thông qua cái riêng. Cái đơn nhất là nét chỉ có ở một sự vật.",
+     "Tất nhiên do nguyên nhân cơ bản bên trong quy định, nhất định xảy ra. Ngẫu nhiên do sự gặp nhau của hoàn cảnh bên ngoài.",
+     "Bản chất là cái bên trong, tương đối ổn định, bộc lộ qua hiện tượng. Hiện tượng có thể làm sai lệch bản chất."
+    ],
+    "thuat_ngu": [
+     [
+      "Mối liên hệ",
+      "Sự ràng buộc, quy định và ảnh hưởng lẫn nhau giữa các yếu tố trong một đối tượng hoặc giữa các đối tượng."
+     ],
+     [
+      "Phát triển",
+      "Vận động đi lên, trong đó cái mới ra đời thay thế cái cũ."
+     ],
+     [
+      "Nguyên nhân và kết quả",
+      "Nguyên nhân là sự tác động gây ra biến đổi. Kết quả là biến đổi do tác động đó tạo ra."
+     ]
+    ],
+    "muc": "nội dung các mục 6.1 đến 7.3 trong app",
+    "trang": "trang 94 đến 113"
+   }
+  },
+  {
+   "so": 5,
+   "tieu_de": "Ba quy luật cơ bản của phép biện chứng",
+   "bai": "Bài 8",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    60
+   ],
+   "muc": [
+    "8.1",
+    "8.2",
+    "8.3"
+   ],
+   "on_tap": [
+    "Nguyên tắc toàn diện khác với xem xét dàn đều ở điểm nào?",
+    "Cho một ví dụ hiện tượng làm sai lệch bản chất.",
+    "Vì sao không phải mọi vận động đều là phát triển?"
+   ],
+   "bai_moi": [
+    "Quy luật lượng và chất",
+    "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "Quy luật phủ định của phủ định"
+   ],
+   "van_dung": "Chọn một kỹ năng em muốn đạt, ví dụ giao tiếp tiếng Anh. Xác định lượng cần tích lũy, điểm nút dự kiến, dấu hiệu của chất mới. Viết kế hoạch tám tuần có mốc đo cụ thể.",
+   "test": {
+    "ma": "T5",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Từ sinh viên năm nhất đến người đi làm, tích lũy về lượng và bước nhảy về chất",
+   "bai_tap_nhom": "Chọn lịch sử phát triển của điện thoại hoặc xe máy. Chỉ ra một lần thay đổi về chất, một mâu thuẫn thúc đẩy thay đổi và một lần phủ định có kế thừa. Ghi nguồn thông tin.",
+   "nhom": 3,
+   "tom_tat": {
+    "doan": "Quy luật lượng và chất chỉ ra cách thức của sự phát triển. Quy luật thống nhất và đấu tranh của các mặt đối lập chỉ ra nguồn gốc, động lực. Quy luật phủ định của phủ định chỉ ra khuynh hướng đi lên theo đường xoáy ốc.",
+    "y": [
+     "Chất là tính quy định làm sự vật là nó. Lượng là quy mô, trình độ, tốc độ, số lượng.",
+     "Mâu thuẫn biện chứng là sự vừa thống nhất, vừa đấu tranh giữa các mặt đối lập.",
+     "Phủ định biện chứng tạo tiền đề cho phát triển, có tính khách quan và kế thừa."
+    ],
+    "thuat_ngu": [
+     [
+      "Độ",
+      "Giới hạn trong đó sự thay đổi về lượng chưa làm thay đổi căn bản về chất."
+     ],
+     [
+      "Mâu thuẫn biện chứng",
+      "Sự liên hệ vừa thống nhất, vừa đấu tranh, chuyển hóa lẫn nhau giữa các mặt đối lập."
+     ],
+     [
+      "Phủ định biện chứng",
+      "Sự phủ định tạo tiền đề, điều kiện cho phát triển, có kế thừa cái cũ."
+     ]
+    ],
+    "muc": "nội dung các mục 8.1 đến 8.3 trong app",
+    "trang": "trang 113 đến 124"
+   }
+  },
+  {
+   "so": 6,
+   "tieu_de": "Lý luận nhận thức",
+   "bai": "Bài 9",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    61
+   ],
+   "muc": [
+    "9.1",
+    "9.2",
+    "9.3"
+   ],
+   "on_tap": [
+    "Ba quy luật lần lượt trả lời câu hỏi nào về sự phát triển?",
+    "Phân biệt độ, điểm nút và bước nhảy.",
+    "Kể một mâu thuẫn đã giúp em tiến bộ."
+   ],
+   "bai_moi": [
+    "Quan niệm và nguyên tắc về nhận thức",
+    "Thực tiễn và vai trò của thực tiễn",
+    "Các giai đoạn nhận thức và chân lý"
+   ],
+   "van_dung": "Chọn một điều em từng tin là đúng rồi thực tế cho thấy khác. Mô tả quá trình từ quan sát, suy nghĩ đến kiểm nghiệm. Hiện nay em còn niềm tin nào chưa kiểm nghiệm?",
+   "test": {
+    "ma": "T6",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Tin giả trên mạng xã hội và cách kiểm tra chân lý bằng thực tiễn",
+   "bai_tap_nhom": "Chọn một thông tin về sức khỏe hoặc học tập đang lan truyền trên mạng. Lập kế hoạch kiểm chứng gồm nguồn cần tìm, bằng chứng cần có, thử nghiệm nhỏ và an toàn nếu có thể. Báo cáo kết luận và giới hạn.",
+   "nhom": 4,
+   "tom_tat": {
+    "doan": "Nhận thức là sự phản ánh tích cực, sáng tạo trên cơ sở thực tiễn. Con đường nhận thức đi từ trực quan sinh động đến tư duy trừu tượng, rồi trở về thực tiễn. Thực tiễn là cơ sở, động lực, mục đích của nhận thức và là tiêu chuẩn của chân lý.",
+    "y": [
+     "Nhận thức là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan vào óc người trên cơ sở thực tiễn.",
+     "Thực tiễn là toàn bộ hoạt động vật chất cảm tính, có tính lịch sử xã hội và có mục đích của con người nhằm cải tạo tự nhiên và xã hội.",
+     "Nhận thức cảm tính gồm cảm giác, tri giác, biểu tượng. Nhận thức lý tính gồm khái niệm, phán đoán, suy lý."
+    ],
+    "thuat_ngu": [
+     [
+      "Thực tiễn",
+      "Toàn bộ hoạt động vật chất cảm tính, có tính lịch sử xã hội của con người nhằm cải tạo tự nhiên và xã hội."
+     ],
+     [
+      "Nhận thức lý tính",
+      "Giai đoạn tư duy trừu tượng, gồm khái niệm, phán đoán, suy lý."
+     ],
+     [
+      "Chân lý",
+      "Tri thức phù hợp với hiện thực khách quan và được thực tiễn kiểm nghiệm."
+     ]
+    ],
+    "muc": "nội dung các mục 9.1 đến 9.3 trong app",
+    "trang": "trang 124 đến 142"
+   }
+  },
+  {
+   "so": 7,
+   "tieu_de": "Hình thái kinh tế xã hội",
+   "bai": "Bài 10 và Bài 11",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    62,
+    63
+   ],
+   "muc": [
+    "10.1",
+    "10.2",
+    "10.3",
+    "11.1",
+    "11.2",
+    "11.3"
+   ],
+   "on_tap": [
+    "Thực tiễn có những hình thức cơ bản nào?",
+    "Nhận thức cảm tính khác nhận thức lý tính ra sao?",
+    "Vì sao ý kiến đa số chưa chắc là chân lý?"
+   ],
+   "bai_moi": [
+    "Sản xuất vật chất là cơ sở của xã hội",
+    "Phương thức sản xuất",
+    "Quy luật quan hệ sản xuất phù hợp với trình độ lực lượng sản xuất",
+    "Cơ sở hạ tầng và kiến trúc thượng tầng",
+    "Quan hệ biện chứng giữa hai mặt",
+    "Hình thái kinh tế xã hội"
+   ],
+   "van_dung": "Quan sát một nơi làm việc em biết. Liệt kê lực lượng sản xuất, rồi trả lời ba câu hỏi ai sở hữu, ai quản lý, chia kết quả thế nào. Điểm nào đang thúc đẩy, điểm nào đang kìm hãm công việc?",
+   "test": {
+    "ma": "T7",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Công nghệ mới và cách làm việc cũ, bài học về sự phù hợp giữa lực lượng sản xuất và quan hệ sản xuất",
+   "bai_tap_nhom": "Vẽ sơ đồ một xã hội gồm lực lượng sản xuất, quan hệ sản xuất, kiến trúc thượng tầng. Đặt mười thẻ sự vật vào đúng chỗ, ví dụ robot, luật lao động, chùa, cổ phần, tay nghề. Giải thích các thẻ khó xếp.",
+   "nhom": 5,
+   "tom_tat": {
+    "doan": "Sản xuất vật chất là cơ sở của đời sống xã hội. Quan hệ sản xuất phải phù hợp với trình độ của lực lượng sản xuất. Cơ sở hạ tầng quyết định kiến trúc thượng tầng, kiến trúc thượng tầng tác động trở lại. Các hình thái kinh tế xã hội phát triển theo quá trình lịch sử tự nhiên.",
+    "y": [
+     "Sản xuất xã hội gồm sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người.",
+     "Phương thức sản xuất là sự thống nhất giữa lực lượng sản xuất ở một trình độ nhất định và quan hệ sản xuất tương ứng.",
+     "Lực lượng sản xuất quyết định quan hệ sản xuất.",
+     "Cơ sở hạ tầng là toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế của xã hội.",
+     "Cơ sở hạ tầng quyết định kiến trúc thượng tầng.",
+     "Hình thái kinh tế xã hội gồm lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng."
+    ],
+    "thuat_ngu": [
+     [
+      "Lực lượng sản xuất",
+      "Sự kết hợp người lao động với tư liệu sản xuất, tạo ra sức sản xuất để cải biến tự nhiên."
+     ],
+     [
+      "Quan hệ sản xuất",
+      "Tổng hợp các quan hệ kinh tế vật chất giữa người với người trong quá trình sản xuất."
+     ],
+     [
+      "Cơ sở hạ tầng",
+      "Toàn bộ những quan hệ sản xuất của một xã hội trong sự vận động hiện thực, hợp thành cơ cấu kinh tế của xã hội đó."
+     ],
+     [
+      "Kiến trúc thượng tầng",
+      "Toàn bộ những quan điểm, tư tưởng xã hội cùng các thiết chế tương ứng hình thành trên một cơ sở hạ tầng."
+     ]
+    ],
+    "muc": "nội dung các mục 10.1 đến 11.3 trong app",
+    "trang": "trang 144 đến 165"
+   }
+  },
+  {
+   "so": 8,
+   "tieu_de": "Giai cấp, dân tộc, nhà nước và cách mạng xã hội",
+   "bai": "Bài 12 và Bài 13",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    64,
+    65
+   ],
+   "muc": [
+    "12.1",
+    "12.2",
+    "12.3",
+    "13.1",
+    "13.2",
+    "13.3"
+   ],
+   "on_tap": [
+    "Quan hệ sản xuất gồm ba mặt nào, mặt nào quyết định?",
+    "Cơ sở hạ tầng theo nghĩa triết học khác gì với hạ tầng giao thông?",
+    "Vì sao phát triển rút ngắn không phải là đốt cháy giai đoạn?"
+   ],
+   "bai_moi": [
+    "Giai cấp và đấu tranh giai cấp",
+    "Dân tộc",
+    "Quan hệ giai cấp, dân tộc, nhân loại",
+    "Nguồn gốc, bản chất, đặc trưng của nhà nước",
+    "Chức năng, kiểu và hình thức nhà nước",
+    "Cách mạng xã hội"
+   ],
+   "van_dung": "Chọn một dịch vụ công em đã dùng, như làm căn cước hoặc khám bảo hiểm y tế. Nó thuộc chức năng nào của nhà nước? Điều gì tốt, điều gì cần cải thiện, và em đề xuất gì?",
+   "test": {
+    "ma": "T8",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Giữ lợi ích dân tộc và cùng thế giới giải quyết một vấn đề toàn cầu",
+   "bai_tap_nhom": "Chọn một vấn đề toàn cầu. Trình bày lợi ích của Việt Nam, lợi ích chung của nhân loại, chỗ hai lợi ích gặp nhau và chỗ có thể căng thẳng. Đề xuất một việc sinh viên làm được.",
+   "nhom": 6,
+   "tom_tat": {
+    "doan": "Giai cấp hình thành trên cơ sở kinh tế, trước hết là quan hệ với tư liệu sản xuất. Dân tộc là hình thức cộng đồng người ổn định, phổ biến hiện nay. Nhà nước ra đời khi mâu thuẫn giai cấp không thể điều hòa. Cách mạng xã hội là sự thay đổi căn bản về chất của một hình thái kinh tế xã hội.",
+    "y": [
+     "Theo Lênin, giai cấp là những tập đoàn người khác nhau về địa vị trong hệ thống sản xuất, về quan hệ với tư liệu sản xuất, vai trò tổ chức lao động và cách hưởng thụ của cải.",
+     "Các hình thức cộng đồng người đi từ thị tộc, bộ lạc, bộ tộc đến dân tộc.",
+     "Giai cấp quyết định dân tộc, vấn đề dân tộc ảnh hưởng mạnh trở lại vấn đề giai cấp.",
+     "Nhà nước ra đời khi mâu thuẫn giai cấp không thể điều hòa, nhằm giữ xung đột trong vòng trật tự.",
+     "Nhà nước có chức năng thống trị chính trị và chức năng xã hội, chức năng đối nội và chức năng đối ngoại.",
+     "Nguồn gốc sâu xa là mâu thuẫn giữa lực lượng sản xuất tiến bộ và quan hệ sản xuất lỗi thời."
+    ],
+    "thuat_ngu": [
+     [
+      "Giai cấp",
+      "Những tập đoàn người to lớn khác nhau về địa vị trong một hệ thống sản xuất xã hội nhất định, trước hết về quan hệ với tư liệu sản xuất."
+     ],
+     [
+      "Dân tộc",
+      "Cộng đồng người ổn định, thống nhất về lãnh thổ, ngôn ngữ, kinh tế, văn hóa và tâm lý, có nhà nước và pháp luật thống nhất."
+     ],
+     [
+      "Nhà nước",
+      "Tổ chức quyền lực chính trị ra đời khi mâu thuẫn giai cấp không thể điều hòa, theo quan điểm mácxít là công cụ của giai cấp thống trị."
+     ],
+     [
+      "Cách mạng xã hội",
+      "Sự thay đổi căn bản về chất, chuyển từ hình thái kinh tế xã hội này lên hình thái mới, tiến bộ hơn."
+     ]
+    ],
+    "muc": "nội dung các mục 12.1 đến 13.3 trong app",
+    "trang": "trang 166 đến 212"
+   }
+  },
+  {
+   "so": 9,
+   "tieu_de": "Ý thức xã hội và triết học về con người",
+   "bai": "Bài 14 và Bài 15",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [
+    66,
+    67
+   ],
+   "muc": [
+    "14.1",
+    "14.2",
+    "14.3",
+    "15.1",
+    "15.2",
+    "15.3"
+   ],
+   "on_tap": [
+    "Dấu hiệu nào quan trọng nhất để phân biệt các giai cấp?",
+    "Nhà nước có ba đặc trưng cơ bản nào?",
+    "Cách mạng xã hội khác tiến hóa xã hội ở điểm nào?"
+   ],
+   "bai_moi": [
+    "Tồn tại xã hội và kết cấu của ý thức xã hội",
+    "Các hình thái ý thức xã hội",
+    "Tính độc lập tương đối của ý thức xã hội",
+    "Con người và bản chất con người",
+    "Tha hóa và giải phóng con người",
+    "Cá nhân và xã hội, quần chúng và lãnh tụ, con người ở Việt Nam"
+   ],
+   "van_dung": "Chọn một phong tục hoặc thói quen ở quê em. Nó hình thành từ điều kiện sống nào? Ngày nay còn phù hợp không, nên giữ, bỏ hay điều chỉnh phần nào?",
+   "test": {
+    "ma": "T9",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Áp lực phải giống người khác trên mạng xã hội, nhìn từ quan hệ giữa cá nhân và xã hội",
+   "bai_tap_nhom": "Thiết kế ba nguyên tắc cho một nơi làm việc giúp người lao động không bị tha hóa. Mỗi nguyên tắc có việc làm cụ thể, chi phí ước tính và cách đo. Nhóm khác phản biện tính khả thi.",
+   "nhom": 7,
+   "tom_tat": {
+    "doan": "Tồn tại xã hội quyết định ý thức xã hội, ý thức xã hội có tính độc lập tương đối. Con người là thực thể sinh học và xã hội, trong tính hiện thực của nó bản chất con người là tổng hòa các quan hệ xã hội. Quần chúng nhân dân là lực lượng sáng tạo ra lịch sử.",
+    "y": [
+     "Tồn tại xã hội là toàn bộ sinh hoạt vật chất và điều kiện sinh hoạt vật chất, gồm phương thức sản xuất, điều kiện tự nhiên, dân số.",
+     "Tồn tại xã hội quyết định nội dung, tính chất và xu hướng biến đổi của ý thức xã hội.",
+     "Ý thức xã hội thường lạc hậu hơn tồn tại xã hội, nhưng tư tưởng khoa học có thể vượt trước.",
+     "Con người là thực thể sinh học và xã hội, thống nhất hai mặt.",
+     "Lao động bị tha hóa là lao động mà người lao động bị phụ thuộc vào sản phẩm và hoạt động của chính mình, đánh mất tính người trong lao động.",
+     "Cá nhân và xã hội thống nhất nhưng có mâu thuẫn. Đề cao một phía và bỏ quên phía kia đều sai."
+    ],
+    "thuat_ngu": [
+     [
+      "Ý thức xã hội",
+      "Mặt tinh thần của đời sống xã hội, phản ánh tồn tại xã hội, gồm tâm lý xã hội và hệ tư tưởng."
+     ],
+     [
+      "Bản chất con người",
+      "Trong tính hiện thực của nó, là tổng hòa các quan hệ xã hội."
+     ],
+     [
+      "Lao động bị tha hóa",
+      "Lao động trong đó con người bị phụ thuộc vào sản phẩm, hoạt động của mình và đánh mất mình."
+     ]
+    ],
+    "muc": "nội dung các mục 14.1 đến 15.3 trong app",
+    "trang": "trang 212 đến 254"
+   }
+  },
+  {
+   "so": 10,
+   "tieu_de": "Ôn tập và tổng kết môn học",
+   "bai": "Bài 1 đến Bài 15",
+   "tu": null,
+   "den": null,
+   "lesson_ids": [],
+   "muc": [],
+   "on_tap": [
+    "Nêu một luận điểm triết học làm em thay đổi cách nghĩ.",
+    "Ý thức xã hội lạc hậu hơn tồn tại xã hội thể hiện ở điều gì quanh em?",
+    "Vì sao nói con người vừa là sản phẩm, vừa là chủ thể của lịch sử?"
+   ],
+   "bai_moi": [
+    "Chương 1, vấn đề cơ bản của triết học và vai trò của triết học Mác Lênin",
+    "Chương 2, vật chất và ý thức, hai nguyên lý, sáu cặp phạm trù, ba quy luật, lý luận nhận thức",
+    "Chương 3, hình thái kinh tế xã hội, giai cấp, dân tộc, nhà nước, ý thức xã hội, con người",
+    "Liên hệ giữa ba chương, từ cách nhìn thế giới đến cách nhìn xã hội và con người"
+   ],
+   "van_dung": "Chọn một quyết định quan trọng sắp tới của em. Phân tích bằng ít nhất ba công cụ đã học, ví dụ tôn trọng khách quan, nguyên tắc toàn diện, lượng và chất, tiêu chuẩn thực tiễn. Kết luận em sẽ làm gì và kiểm tra kết quả bằng cách nào.",
+   "test": {
+    "ma": "T10",
+    "so_cau": null,
+    "link": null
+   },
+   "thuyet_trinh": "Triết học giúp gì cho nghề em đang học, ba bài học từ cả môn",
+   "bai_tap_nhom": "Mỗi nhóm vẽ một sơ đồ tổng kết cả môn trên một tờ giấy lớn, treo lên lớp. Các nhóm đi xem, ghi một câu hỏi và một góp ý cho nhóm khác.",
+   "nhom": 8
+  }
+ ],
+ "hoc_ky": null,
+ "tiet": {
+  "tong": null,
+  "dau": "",
+  "sau": "",
+  "ten_dau": "Phần 1",
+  "ten_sau": "Phần 2",
+  "nghi": "Nghỉ giữa giờ"
+ },
+ "noi_quy": [
+  {
+   "viec": "Nói chuyện trong lớp",
+   "muc": "−1 điểm",
+   "ghi": "Trừ điểm cả nhóm."
+  },
+  {
+   "viec": "Đi trễ",
+   "muc": "−0,5 điểm",
+   "ghi": "Tính cho mỗi lần."
+  },
+  {
+   "viec": "Vắng không phép",
+   "muc": "−1 điểm",
+   "ghi": "Tính cho mỗi lần."
+  },
+  {
+   "viec": "Vắng có xin phép (P)",
+   "muc": "−0,5 điểm",
+   "ghi": "Lần đầu không trừ. Từ lần thứ 2, trừ cho mỗi lần."
+  },
+  {
+   "viec": "Phát biểu",
+   "muc": "+0,25 điểm",
+   "ghi": "Cộng cho mỗi lần."
+  },
+  {
+   "viec": "Xin phép ra khỏi lớp",
+   "muc": "1 bạn/lượt",
+   "ghi": "Mỗi lượt chỉ 1 bạn ra ngoài. Bạn đó trở vào thì bạn khác mới được ra."
+  }
+ ],
+ "buoi_hoc": [
+  {
+   "tiet": "Phần 1",
+   "viec": [
+    [
+     "Ôn bài cũ",
+     ""
+    ],
+    [
+     "Giới thiệu nội dung bài mới",
+     ""
+    ],
+    [
+     "Làm bài tập cá nhân vận dụng",
+     "Hệ số 2"
+    ]
+   ]
+  },
+  {
+   "tiet": "Phần 2",
+   "viec": [
+    [
+     "Thuyết trình nhóm",
+     "Hệ số 2"
+    ],
+    [
+     "Giới thiệu nội dung tiếp theo",
+     ""
+    ],
+    [
+     "Làm bài trắc nghiệm",
+     "Hệ số 1"
+    ]
+   ]
+  }
+ ],
+ "nguon_tom_tat": "Giáo trình Triết học Mác - Lênin, khối ngành ngoài lý luận chính trị, bản năm 2019",
+ "bt_he_so": 2
 }
