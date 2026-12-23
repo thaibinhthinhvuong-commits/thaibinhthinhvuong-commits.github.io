@@ -203,7 +203,7 @@ const P = () => { const v = store.get(); v.sec ??= {}; v.best ??= {}; v.known ??
 let DATA = null;
 async function data() {
   if (DATA) return DATA;
-  const tuan = Promise.all(['tuan.json', 'tuan-ktct.json', 'tuan-qtkd.json', 'mon-ktud.json'].map(f => fetch(f, { cache: 'no-cache' }).then(ok).catch(() => null))).then(xs => Object.fromEntries(xs.filter(Boolean).map(x => [x.course_id, x])));
+  const tuan = Promise.all(['tuan.json', 'tuan-ktct.json', 'tuan-qtkd.json', 'mon-ktud.json', 'mon-triet.json'].map(f => fetch(f, { cache: 'no-cache' }).then(ok).catch(() => null))).then(xs => Object.fromEntries(xs.filter(Boolean).map(x => [x.course_id, x])));
   const nc = Promise.all(['nang-cao.json', 'nang-cao-ktct.json', 'nang-cao-qtkd.json'].map(f => fetch(f, { cache: 'no-cache' }).then(ok).catch(() => null)))
     .then(xs => xs.filter(Boolean)).then(xs => xs.length ? { nguon: Object.assign({}, ...xs.map(x => Object.fromEntries(Object.entries(x.nguon).map(([k, v]) => [`${x.chuyen_de[0].mon || 'gdct'}/${k}`, v])))), chuyen_de: xs.flatMap(x => x.chuyen_de.map(c => ({ mon: 'gdct', ...c }))) } : null);
   try {
@@ -265,7 +265,7 @@ async function viewHoc() {
   try { await data(); } catch (e) { return showError(e); }
   const render = () => {
     const p = P(), chips = courseChips(), ws = weeksOf(currentCourse), theoTuan = ws.length && kieuXem === 'tuan', now = today();
-    $view.innerHTML = `<h1>${theoTuan ? `${ws.length} tuần học` : 'Bản đồ môn học'}</h1><p class="lead">${theoTuan ? `${DATA.tuan[currentCourse].hoc_ky ? `${esc(DATA.tuan[currentCourse].hoc_ky)}. ` : ''}Mỗi tuần một buổi ${TIET(currentCourse).tong} tiết. Mở từng tuần để xem việc cần làm trong buổi học.` : 'Đi lần lượt từng bài. Mỗi '}${theoTuan ? '' : theoBai(currentCourse) ? 'bài có podcast dẫn nhập, ba mục ý chính và bài tập vận dụng, học xong thì đánh dấu để theo dõi tiến độ.' : 'mục có podcast dẫn nhập và các ý chính, học xong thì đánh dấu để theo dõi tiến độ.'}</p>
+    $view.innerHTML = `<h1>${theoTuan ? `${ws.length} tuần học` : 'Bản đồ môn học'}</h1><p class="lead">${theoTuan ? `${DATA.tuan[currentCourse].hoc_ky ? `${esc(DATA.tuan[currentCourse].hoc_ky)}. ` : ''}Mỗi tuần một buổi ${TIET(currentCourse).tong} tiết. Mở từng tuần để xem việc cần làm trong buổi học.` : 'Đi lần lượt từng bài. Mỗi '}${theoTuan ? '' : theoBai(currentCourse) ? `bài có câu hỏi dẫn nhập, ${lessonsOf(currentCourse).some(l => secsOf(l.id).some(x => x.podcast_url)) ? 'podcast, ' : ''}ba mục ý chính và bài tập vận dụng, học xong thì đánh dấu để theo dõi tiến độ.` : 'mục có podcast dẫn nhập và các ý chính, học xong thì đánh dấu để theo dõi tiến độ.'}</p>
       <div id="inst" class="install"><button class="btn ghost" id="instbtn">Cài lên màn hình chính</button></div>
       ${chips}
       ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi ${TIET(currentCourse).tong} tiết</small></button>` : ''}
@@ -423,7 +423,8 @@ async function viewBai(id) {
     ${cds(x => x.mon === l.course_id && x.bai == l.code).length ? `<div class="cdlist"><h4>Học nâng cao</h4>${cdRows(cds(x => x.mon === l.course_id && x.bai == l.code))}</div>` : ''}
     ${tb ? `<div class="pager">${vt > 0 ? `<button class="btn ghost small" data-go="#/bai/${anh[vt - 1].id}">‹ Bài ${esc(anh[vt - 1].code)}</button>` : '<span></span>'}${vt < anh.length - 1 ? `<button class="btn ghost small" data-go="#/bai/${anh[vt + 1].id}">Bài ${esc(anh[vt + 1].code)} ›</button>` : ''}</div>` : ''}
     ${mb.nguon ? `<p class="note">Nguồn đọc thêm. <a href="${esc(DATA.tuan[l.course_id].nguon_url)}" target="_blank" rel="noopener">${esc(mb.nguon)}</a> (tiếng Anh). Số liệu trong câu hỏi là giả định để luyện tập.</p>` : ''}
-    <p class="note">Ý chính chỉ để định hướng. Người học cần đọc trực tiếp ${tb ? 'các bài nguồn và tài liệu chuyên ngành' : 'giáo trình và tác phẩm gốc'}.</p>`;
+    ${tb && DATA.tuan[l.course_id].ghi_chu ? `<p class="note">${esc(DATA.tuan[l.course_id].ghi_chu)}</p>` : ''}
+    <p class="note">Ý chính chỉ để định hướng. Người học cần đọc trực tiếp ${tb ? esc(DATA.tuan[l.course_id].can_doc || 'các bài nguồn và tài liệu chuyên ngành') : 'giáo trình và tác phẩm gốc'}.</p>`;
   if (tb) window.scrollTo(0, 0);
   $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
   document.querySelectorAll('.play').forEach(b => b.onclick = () => {

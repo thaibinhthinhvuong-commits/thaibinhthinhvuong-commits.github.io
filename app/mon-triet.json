@@ -1,0 +1,71 @@
+{
+ "course_id": "triet",
+ "theo_bai": true,
+ "ghi_chu": "Nguồn. Giáo trình Triết học Mác - Lênin, trình độ đại học, khối các ngành ngoài lý luận chính trị, GS.TS. Phạm Văn Đức chủ biên, bản năm 2019, 3 tín chỉ, 45 tiết. Số trang ghi theo bản này, bản in khác có thể lệch trang. Câu hỏi và ví dụ đời sống được soạn thêm để luyện tập.",
+ "can_doc": "giáo trình và tác phẩm gốc",
+ "phan": [
+  {
+   "ten": "Chương 1. Triết học và vai trò của triết học trong đời sống xã hội",
+   "tu": 1,
+   "den": 3
+  },
+  {
+   "ten": "Chương 2. Chủ nghĩa duy vật biện chứng",
+   "tu": 4,
+   "den": 9
+  },
+  {
+   "ten": "Chương 3. Chủ nghĩa duy vật lịch sử",
+   "tu": 10,
+   "den": 15
+  }
+ ],
+ "bai": {
+  "53": {
+   "hoi": "Vì sao con người cần đến triết học, và một câu hỏi như ta sống để làm gì có thể được suy nghĩ một cách có hệ thống không?"
+  },
+  "54": {
+   "hoi": "Thế giới này do vật chất hay tinh thần quyết định, và ta có thể hiểu được nó đến đâu?"
+  },
+  "55": {
+   "hoi": "Điều gì làm cho triết học của Mác khác với các nền triết học trước đó, và nó giúp ích gì cho người học hôm nay?"
+  },
+  "56": {
+   "hoi": "Khi khoa học liên tục phát hiện ra những hạt nhỏ hơn nữa, ta còn có thể nói vật chất là gì một cách vững chắc không?"
+  },
+  "57": {
+   "hoi": "Ý thức từ đâu mà có, và chỉ có ý chí thì đã đủ để thành công chưa?"
+  },
+  "58": {
+   "hoi": "Vì sao xét một sự việc tách rời khỏi các mối liên hệ và quá trình của nó thì dễ kết luận sai?"
+  },
+  "59": {
+   "hoi": "Làm sao nhìn qua vẻ bề ngoài để thấy bản chất, qua kết quả để thấy nguyên nhân?"
+  },
+  "60": {
+   "hoi": "Sự vật phát triển bằng cách nào, nhờ động lực gì và theo khuynh hướng nào?"
+  },
+  "61": {
+   "hoi": "Làm sao biết một hiểu biết là đúng, khi ai cũng tin rằng mình đúng?"
+  },
+  "62": {
+   "hoi": "Vì sao muốn hiểu một xã hội, trước hết phải xem người ta sản xuất và phân chia kết quả như thế nào?"
+  },
+  "63": {
+   "hoi": "Kinh tế, pháp luật và tư tưởng của một xã hội gắn với nhau ra sao?"
+  },
+  "64": {
+   "hoi": "Điều gì chia con người thành các giai cấp, và điều gì gắn kết họ thành một dân tộc?"
+  },
+  "65": {
+   "hoi": "Nhà nước từ đâu mà có, để làm gì, và khi nào một xã hội thay đổi tận gốc?"
+  },
+  "66": {
+   "hoi": "Vì sao cuộc sống đã đổi khác mà nếp nghĩ cũ vẫn còn, và tư tưởng mới có thể thay đổi cuộc sống không?"
+  },
+  "67": {
+   "hoi": "Điều gì làm nên một con người, và thế nào là sống tự do cùng với người khác?"
+  }
+ },
+ "tuan": []
+}
