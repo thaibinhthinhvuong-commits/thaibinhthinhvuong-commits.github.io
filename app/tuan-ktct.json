@@ -140,7 +140,24 @@
    },
    "thuyet_trinh": null,
    "bai_tap_nhom": "Chia nhóm, cử nhóm trưởng, nhận tuần thuyết trình. Mỗi nhóm thống nhất nội quy làm việc gồm 5 điều và cách chia điểm khi có người không làm.",
-   "nhom": null
+   "nhom": null,
+   "tom_tat": {
+    "doan": "Kinh tế chính trị ra đời khi sản xuất tư bản chủ nghĩa nảy nở ở Tây Âu. Mác và Ăngghen kế thừa có phê phán kinh tế chính trị cổ điển Anh, Lênin tiếp tục phát triển. Môn học nghiên cứu các quan hệ xã hội của sản xuất và trao đổi, dùng phương pháp chủ yếu là trừu tượng hóa khoa học. Môn học có bốn chức năng là nhận thức, thực tiễn, tư tưởng và phương pháp luận.",
+    "y": [
+     "Năm 1615, Montchrétien dùng thuật ngữ kinh tế chính trị trong tác phẩm Chuyên luận về kinh tế chính trị.",
+     "Chủ nghĩa trọng thương coi trọng tích lũy kim loại quý. Chủ nghĩa trọng nông coi nông nghiệp là nguồn gốc của sự giàu có. Trường phái cổ điển Anh nghiên cứu giá trị, tiền tệ, giá cả, lợi nhuận.",
+     "Quy luật kinh tế tồn tại khách quan, con người không thể thủ tiêu mà chỉ nhận thức và vận dụng. Chính sách kinh tế là sản phẩm chủ quan, có thể phù hợp hoặc không và có thể thay thế.",
+     "Trong doanh nghiệp có ba nhóm là người chủ, người quản lý điều hành và người làm thuê, khác nhau về vai trò, quyền hạn, rủi ro và lợi ích."
+    ],
+    "thuat_ngu": [
+     [
+      "Trừu tượng hóa khoa học",
+      "Sự gạt bỏ khỏi đối tượng nghiên cứu những cái ngẫu nhiên, tạm thời, cá biệt, không bản chất để giữ lại những cái ổn định, điển hình, bền vững phản ánh bản chất của sự vật."
+     ]
+    ],
+    "muc": "Bài 1, mục 1.1 đến 1.4",
+    "trang": "trang 2 đến 8"
+   }
   },
   {
    "so": 2,
@@ -186,6 +203,28 @@
      "Đề xuất một cách tăng năng suất. Tính lại thời gian làm ra một đơn vị và cho biết giá trị mỗi đơn vị thay đổi thế nào nếu cả ngành cùng làm được như vậy."
     ],
     "san_pham": "Hồ sơ công ty và phiếu phân tích món hàng, 1 đến 2 trang giấy."
+   },
+   "tom_tat": {
+    "doan": "Sản xuất hàng hóa ra đời khi có phân công lao động xã hội và sự tách biệt tương đối về mặt kinh tế giữa các chủ thể sản xuất. Hàng hóa có hai thuộc tính là giá trị sử dụng và giá trị, bắt nguồn từ tính hai mặt của lao động sản xuất hàng hóa. Lượng giá trị đo bằng thời gian lao động xã hội cần thiết. Tiền tệ là kết quả phát triển lâu dài của sản xuất và trao đổi hàng hóa.",
+    "y": [
+     "Lao động cụ thể tạo ra giá trị sử dụng. Lao động trừu tượng tạo nên giá trị. Đây là hai mặt của cùng một lao động, không phải hai thứ lao động.",
+     "Năng suất lao động tăng thì giá trị một đơn vị hàng hóa giảm. Cường độ lao động tăng thì giá trị một đơn vị hàng hóa không đổi.",
+     "Bốn hình thái giá trị là giản đơn hay ngẫu nhiên, mở rộng, chung và hình thái tiền tệ.",
+     "Năm chức năng của tiền tệ là thước đo giá trị, phương tiện lưu thông, phương tiện tích lũy và cất trữ, phương tiện thanh toán, tiền tệ thế giới.",
+     "Dịch vụ là hàng hóa không thể cất trữ, việc sản xuất và tiêu dùng diễn ra đồng thời."
+    ],
+    "thuat_ngu": [
+     [
+      "Hàng hóa",
+      "Sản phẩm của lao động, có thể thỏa mãn nhu cầu nào đó của con người thông qua trao đổi, mua bán."
+     ],
+     [
+      "Tiền tệ",
+      "Một hàng hóa đặc biệt được tách ra từ trong thế giới hàng hóa làm vật ngang giá chung cho tất cả các hàng hóa đem trao đổi."
+     ]
+    ],
+    "muc": "Bài 2, mục 2.1",
+    "trang": "trang 13 đến 20"
    }
   },
   {
@@ -233,6 +272,28 @@
      "Nêu một khuyết tật của thị trường có thể xảy ra trong ngành em và trách nhiệm của công ty."
     ],
     "san_pham": "Sơ đồ thị trường và bảng giá ba nơi bán, 1 đến 2 trang giấy."
+   },
+   "tom_tat": {
+    "doan": "Thị trường là tổng hòa các quan hệ kinh tế, trong đó nhu cầu được đáp ứng qua trao đổi, mua bán. Nền kinh tế thị trường vận hành theo cơ chế thị trường, có nhiều ưu điểm nhưng không tự khắc phục được các khuyết tật. Bốn quy luật chủ yếu là quy luật giá trị, cung cầu, lưu thông tiền tệ và cạnh tranh. Người sản xuất, người tiêu dùng, chủ thể trung gian và nhà nước giữ những vai trò khác nhau.",
+    "y": [
+     "Quy luật giá trị điều tiết sản xuất và lưu thông, kích thích cải tiến kỹ thuật để tăng năng suất lao động.",
+     "Lượng tiền cần thiết cho lưu thông là M = P × Q / V. Phát hành tiền giấy quá mức gây mất giá và lạm phát.",
+     "Cạnh tranh nội bộ ngành hình thành giá trị thị trường. Cạnh tranh giữa các ngành nhằm tìm nơi đầu tư có lợi nhất.",
+     "Ba khuyết điểm của kinh tế thị trường là rủi ro khủng hoảng, cạn kiệt tài nguyên và suy thoái môi trường, phân hóa thu nhập và cơ hội.",
+     "Đại hội VI năm 1986 là bước ngoặt trong nhận thức về kinh tế thị trường ở Việt Nam."
+    ],
+    "thuat_ngu": [
+     [
+      "Cơ chế thị trường",
+      "Hệ thống các quan hệ mang tính tự điều chỉnh tuân theo yêu cầu của các quy luật kinh tế."
+     ],
+     [
+      "Cạnh tranh",
+      "Sự ganh đua giữa những chủ thể kinh tế với nhau nhằm có được những ưu thế về sản xuất cũng như tiêu thụ và thông qua đó thu được lợi ích tối đa."
+     ]
+    ],
+    "muc": "Bài 2, mục 2.2 đến 2.4",
+    "trang": "trang 20 đến 31"
    }
   },
   {
@@ -280,6 +341,28 @@
      "Người lao động trong công ty nhìn vào bảng tính này sẽ hỏi điều gì? Em trả lời thế nào?"
     ],
     "san_pham": "Bảng tính có đủ công thức, thay số, kết quả và một đoạn nhận xét 5 đến 7 câu."
+   },
+   "tom_tat": {
+    "doan": "Công thức chung của tư bản là T – H – T’, trong đó phần dôi ra là giá trị thặng dư. Nguồn gốc của phần này là hàng hóa sức lao động, thứ hàng hóa khi sử dụng tạo ra giá trị lớn hơn giá trị bản thân nó. Tư bản bất biến chuyển nguyên giá trị vào sản phẩm, còn tư bản khả biến tăng lên trong quá trình sản xuất. Tư bản vận động không ngừng qua tuần hoàn và chu chuyển.",
+    "y": [
+     "Sức lao động thành hàng hóa khi người lao động tự do về thân thể và không có đủ tư liệu sản xuất.",
+     "Giá trị hàng hóa là g = c + (v + m), trong đó c là giá trị cũ, v + m là giá trị mới.",
+     "Tuần hoàn của tư bản đi qua ba hình thái là tư bản tiền tệ, tư bản sản xuất và tư bản hàng hóa.",
+     "Tư bản cố định chuyển giá trị dần theo hao mòn. Tư bản lưu động chuyển giá trị một lần, toàn phần.",
+     "Mỗi người có thể nâng giá trị sức lao động của mình bằng học tập, rèn sức khỏe và mở rộng quan hệ nghề nghiệp."
+    ],
+    "thuat_ngu": [
+     [
+      "Sức lao động",
+      "Toàn bộ những năng lực thể chất và tinh thần tồn tại trong cơ thể, trong một con người đang sống, và được người đó đem ra vận dụng mỗi khi sản xuất ra một giá trị sử dụng nào đó."
+     ],
+     [
+      "Tiền công",
+      "Giá cả của hàng hóa sức lao động."
+     ]
+    ],
+    "muc": "Bài 3, mục 3.1.1 và 3.4",
+    "trang": "trang 36 đến 42 và trang 50 đến 52"
    }
   },
   {
@@ -327,6 +410,28 @@
      "So sánh p’ với m’. Vì sao hai con số khác nhau?"
     ],
     "san_pham": "Bảng tính nối tiếp Bài tập 3 và kế hoạch tích lũy, 1 đến 2 trang giấy."
+   },
+   "tom_tat": {
+    "doan": "Giá trị thặng dư được đo bằng tỷ suất và khối lượng, được sản xuất bằng phương pháp tuyệt đối và tương đối. Một phần giá trị thặng dư chuyển trở lại thành tư bản gọi là tích lũy tư bản. Trên thị trường, giá trị thặng dư biểu hiện thành lợi nhuận, lợi tức và địa tô.",
+    "y": [
+     "Tỷ suất giá trị thặng dư m’ = m / v × 100% phản ánh trình độ khai thác sức lao động. Khối lượng M = m’ × V phản ánh quy mô.",
+     "Phương pháp tuyệt đối kéo dài ngày lao động. Phương pháp tương đối rút ngắn thời gian lao động tất yếu.",
+     "Tích lũy làm tăng cấu tạo hữu cơ c/v, tăng tích tụ và tập trung tư bản, tăng chênh lệch thu nhập.",
+     "Chi phí sản xuất k = c + v. Lợi nhuận p = g − k. Tỷ suất lợi nhuận p’ = p / (c + v) × 100%.",
+     "Lợi tức và địa tô đều là những phần được chia ra từ giá trị thặng dư."
+    ],
+    "thuat_ngu": [
+     [
+      "Tích lũy tư bản",
+      "Sự chuyển hóa một phần giá trị thặng dư trở lại thành tư bản."
+     ],
+     [
+      "Lợi tức",
+      "Cái giá mà nhà tư bản hoạt động phải trả cho người sở hữu tư bản cho vay về quyền được tạm thời sử dụng khoản tư bản tiền tệ của người đó."
+     ]
+    ],
+    "muc": "Bài 3, mục 3.1.2 đến 3.3",
+    "trang": "trang 42 đến 50"
    }
   },
   {
@@ -335,8 +440,15 @@
    "bai": "Bài 4",
    "tu": null,
    "den": null,
-   "lesson_ids": [],
-   "muc": [],
+   "lesson_ids": [
+    32
+   ],
+   "muc": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4"
+   ],
    "on_tap": [
     "Giá trị thặng dư tương đối và siêu ngạch liên hệ với nhau thế nào?",
     "Tích lũy tư bản phụ thuộc vào những nhân tố nào?",
@@ -369,6 +481,24 @@
      "Nếu sau này công ty em trở thành công ty lớn nhất ngành, em sẽ không làm những điều gì với đối thủ nhỏ và khách hàng?"
     ],
     "san_pham": "Bản đồ cạnh tranh của ngành và phép tính tác động, 1 đến 2 trang giấy."
+   },
+   "tom_tat": {
+    "doan": "Cạnh tranh gay gắt dẫn tới tích tụ, tập trung sản xuất và hình thành độc quyền. Độc quyền không thủ tiêu cạnh tranh mà làm cạnh tranh đa dạng, gay gắt hơn. Lênin nêu năm đặc điểm kinh tế của độc quyền và ba đặc trưng của độc quyền nhà nước. Ngày nay độc quyền có nhiều biểu hiện mới, gắn với công ty xuyên quốc gia và toàn cầu hóa.",
+    "y": [
+     "Ba nguyên nhân hình thành độc quyền là sự phát triển của lực lượng sản xuất, cạnh tranh gay gắt, khủng hoảng kinh tế cùng hệ thống tín dụng.",
+     "Bốn hình thức liên kết từ thấp đến cao là cartel, syndicate, trust và consortium.",
+     "Tư bản tài chính là sự hợp nhất tư bản ngân hàng và tư bản công nghiệp.",
+     "Độc quyền có mặt tích cực là thúc đẩy khoa học, kỹ thuật và sản xuất lớn. Mặt tiêu cực là gây hại người tiêu dùng, kìm hãm tiến bộ kỹ thuật và tăng phân hóa giàu nghèo.",
+     "Tỷ lệ tập trung thị trường CR là tổng thị phần của n công ty lớn nhất trong ngành. CR càng gần 1 thì mức độ độc quyền càng cao."
+    ],
+    "thuat_ngu": [
+     [
+      "Độc quyền",
+      "Sự liên minh giữa các doanh nghiệp lớn, có khả năng thâu tóm việc sản xuất và tiêu thụ một số loại hàng hóa, có khả năng định ra giá cả độc quyền, nhằm thu lợi nhuận độc quyền cao."
+     ]
+    ],
+    "muc": "Bài 4, mục 4.1 đến 4.4",
+    "trang": "trang 58 đến 75"
    }
   },
   {
@@ -377,8 +507,15 @@
    "bai": "Bài 5",
    "tu": null,
    "den": null,
-   "lesson_ids": [],
-   "muc": [],
+   "lesson_ids": [
+    33
+   ],
+   "muc": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4"
+   ],
    "on_tap": [
     "Độc quyền có xóa bỏ cạnh tranh không? Vì sao?",
     "Giá cả độc quyền có hai chiều nào?",
@@ -410,6 +547,27 @@
      "Nêu một quy định hoặc chính sách của nhà nước tác động đến công ty, ghi nguồn. Chính sách đó điều hòa lợi ích của ai với ai?"
     ],
     "san_pham": "Sơ đồ lợi ích và quy chế chia lợi nhuận, 1 đến 2 trang giấy."
+   },
+   "tom_tat": {
+    "doan": "Việt Nam phát triển kinh tế thị trường định hướng xã hội chủ nghĩa, vận hành theo quy luật thị trường và có sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo. Thể chế cần tiếp tục hoàn thiện vì còn chưa đồng bộ, chưa đầy đủ và kém hiệu lực, hiệu quả. Các quan hệ lợi ích kinh tế vừa thống nhất vừa mâu thuẫn, Nhà nước có vai trò bảo đảm hài hòa.",
+    "y": [
+     "Năm đặc trưng nằm ở mục tiêu, quan hệ sở hữu và thành phần kinh tế, quan hệ quản lý, quan hệ phân phối, gắn tăng trưởng với công bằng xã hội.",
+     "Các hình thức phân phối gồm theo kết quả lao động, hiệu quả kinh tế, mức đóng góp vốn và nguồn lực khác, qua an sinh và phúc lợi xã hội.",
+     "Bốn quan hệ lợi ích cơ bản là giữa người lao động và người sử dụng lao động, giữa những người sử dụng lao động, giữa những người lao động, giữa lợi ích cá nhân, nhóm và xã hội.",
+     "Nhà nước bảo vệ lợi ích hợp pháp, điều hòa lợi ích, ngăn ngừa quan hệ lợi ích tiêu cực và giải quyết mâu thuẫn."
+    ],
+    "thuat_ngu": [
+     [
+      "Kinh tế thị trường định hướng xã hội chủ nghĩa",
+      "Nền kinh tế vận hành theo các quy luật của thị trường, đồng thời góp phần hướng tới từng bước xác lập một xã hội mà ở đó dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo."
+     ],
+     [
+      "Thể chế",
+      "Những quy tắc, luật pháp, bộ máy quản lý và cơ chế vận hành nhằm điều chỉnh các hoạt động của con người trong một chế độ xã hội."
+     ]
+    ],
+    "muc": "Bài 5, mục 5.1 đến 5.4",
+    "trang": "trang 81 đến 99"
    }
   },
   {
@@ -418,8 +576,12 @@
    "bai": "Bài 6 (phần 1)",
    "tu": null,
    "den": null,
-   "lesson_ids": [],
-   "muc": [],
+   "lesson_ids": [
+    34
+   ],
+   "muc": [
+    "6.1"
+   ],
    "on_tap": [
     "Năm đặc trưng của kinh tế thị trường định hướng xã hội chủ nghĩa là gì?",
     "Vì sao luật đúng mà thực thi yếu lại gây thiệt cho người làm đúng?",
@@ -451,6 +613,27 @@
      "Nêu một rủi ro khi đưa công nghệ vào và cách phòng ngừa."
     ],
     "san_pham": "Sơ đồ quy trình trước và sau khi thay đổi, kèm phép tính, 1 đến 2 trang giấy."
+   },
+   "tom_tat": {
+    "doan": "Nhân loại đã trải qua ba cuộc cách mạng công nghiệp và đang ở cuộc thứ tư. Mỗi cuộc cách mạng thúc đẩy lực lượng sản xuất, hoàn thiện quan hệ sản xuất và đổi mới quản trị. Việt Nam thực hiện công nghiệp hóa, hiện đại hóa theo định hướng xã hội chủ nghĩa, gắn với kinh tế tri thức, trong kinh tế thị trường và hội nhập quốc tế.",
+    "y": [
+     "Bốn cuộc cách mạng công nghiệp lần lượt gắn với hơi nước và cơ giới hóa, điện và dây chuyền, máy tính và tự động hóa, kết nối thế giới thực với thế giới số.",
+     "Ba mô hình công nghiệp hóa tiêu biểu là mô hình cổ điển, mô hình kiểu Liên Xô, mô hình Nhật Bản và các nước công nghiệp mới.",
+     "Hai lý do tất yếu là quy luật phổ biến phát triển lực lượng sản xuất và yêu cầu xây dựng cơ sở vật chất, kỹ thuật cho chủ nghĩa xã hội.",
+     "Chuyển dịch cơ cấu kinh tế theo hướng tăng tỷ trọng công nghiệp, dịch vụ, giảm tỷ trọng nông nghiệp trong GDP."
+    ],
+    "thuat_ngu": [
+     [
+      "Công nghiệp hóa",
+      "Quá trình chuyển đổi nền sản xuất xã hội từ dựa trên lao động thủ công là chính sang nền sản xuất xã hội dựa chủ yếu trên lao động bằng máy móc nhằm tạo ra năng suất lao động xã hội cao."
+     ],
+     [
+      "Cơ cấu kinh tế",
+      "Mối quan hệ tỷ lệ giữa các ngành, các vùng và các thành phần kinh tế."
+     ]
+    ],
+    "muc": "Bài 6, mục 6.1",
+    "trang": "trang 107 đến 121"
    }
   },
   {
@@ -459,8 +642,13 @@
    "bai": "Bài 6 (phần 2)",
    "tu": null,
    "den": null,
-   "lesson_ids": [],
-   "muc": [],
+   "lesson_ids": [
+    34
+   ],
+   "muc": [
+    "6.2",
+    "6.3"
+   ],
    "on_tap": [
     "Lợi thế của nước công nghiệp hóa đi sau là gì, và cần điều kiện nào?",
     "Vì sao xuất khẩu nhiều chưa chắc đã thu được nhiều giá trị?",
@@ -492,6 +680,23 @@
      "Xếp tám bài tập thành một hồ sơ. Viết trang mở đầu nói rõ em đã thay đổi quyết định nào nhờ kiến thức môn học."
     ],
     "san_pham": "Bài tập 8 và hồ sơ tổng kết đủ tám bài, dùng để ôn tập ở tuần 10."
+   },
+   "tom_tat": {
+    "doan": "Hội nhập kinh tế quốc tế là xu thế khách quan trong toàn cầu hóa và là phương thức phát triển phổ biến của các nước. Hội nhập mở rộng thị trường, đem lại vốn và công nghệ, đồng thời tạo ra cạnh tranh gay gắt và nguy cơ phụ thuộc. Việt Nam hội nhập sâu trên nền tảng một nền kinh tế độc lập, tự chủ.",
+    "y": [
+     "Các mức độ hội nhập gồm thỏa thuận thương mại ưu đãi, khu vực mậu dịch tự do, liên minh thuế quan, thị trường chung, liên minh kinh tế và tiền tệ.",
+     "Các hình thức gồm ngoại thương, đầu tư quốc tế, hợp tác quốc tế, dịch vụ và thu ngoại tệ.",
+     "Phương hướng gồm nhận thức đúng thời cơ và thách thức, xây dựng chiến lược và lộ trình, thực hiện đầy đủ cam kết, hoàn thiện thể chế, xây dựng kinh tế độc lập, tự chủ.",
+     "Độc lập, tự chủ là nền tảng. Hội nhập là phương thức phát triển. Không đóng cửa biệt lập, cũng không tuyệt đối hóa độc lập một cách cứng nhắc."
+    ],
+    "thuat_ngu": [
+     [
+      "Hội nhập kinh tế quốc tế",
+      "Quá trình quốc gia thực hiện gắn kết nền kinh tế của mình với nền kinh tế thế giới dựa trên sự chia sẻ lợi ích, đồng thời tuân thủ các chuẩn mực quốc tế chung."
+     ]
+    ],
+    "muc": "Bài 6, mục 6.2 và 6.3",
+    "trang": "trang 121 đến 136"
    }
   },
   {
@@ -521,7 +726,22 @@
    },
    "thuyet_trinh": "Tổng kết môn học qua một sản phẩm quen thuộc",
    "bai_tap_nhom": "Vẽ sơ đồ tư duy toàn môn, mỗi thành viên phụ trách một bài và trình bày trong một phút.",
-   "nhom": 8
+   "nhom": 8,
+   "tom_tat": {
+    "doan": "Sáu bài đi theo một mạch thống nhất. Bài 1 trả lời môn học nghiên cứu gì. Bài 2 bắt đầu từ hàng hóa và thị trường. Bài 3 tìm nguồn gốc của giá trị thặng dư. Bài 4 đi từ cạnh tranh đến độc quyền. Bài 5 và Bài 6 trở về Việt Nam, với mô hình kinh tế, quan hệ lợi ích, công nghiệp hóa và hội nhập.",
+    "y": [
+     "Bài 1. Đối tượng là các quan hệ xã hội của sản xuất và trao đổi. Phương pháp chủ yếu là trừu tượng hóa khoa học.",
+     "Bài 2. Hai thuộc tính của hàng hóa, tính hai mặt của lao động, bốn quy luật của thị trường.",
+     "Bài 3. Hàng hóa sức lao động là chìa khóa. Nhớ các công thức g = c + (v + m), m’ = m / v, p’ = p / (c + v).",
+     "Bài 4. Độc quyền sinh ra từ cạnh tranh nhưng không thủ tiêu cạnh tranh.",
+     "Bài 5. Năm đặc trưng của kinh tế thị trường định hướng xã hội chủ nghĩa, bốn quan hệ lợi ích cơ bản.",
+     "Bài 6. Công nghiệp hóa, hiện đại hóa gắn với kinh tế tri thức. Hội nhập đi cùng độc lập, tự chủ."
+    ],
+    "thuat_ngu": [],
+    "muc": "Bài 1 đến Bài 6",
+    "trang": "toàn bộ giáo trình"
+   }
   }
- ]
+ ],
+ "nguon_tom_tat": "Giáo trình Kinh tế chính trị Mác - Lênin, mã môn học POL1112, bản năm 2024"
 }

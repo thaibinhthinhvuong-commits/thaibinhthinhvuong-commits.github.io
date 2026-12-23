@@ -1,0 +1,98 @@
+{
+ "course_id": "ktud",
+ "theo_bai": true,
+ "podcast": "https://open.spotify.com/show/5NIQBL9ytfD12EFFhJenvj",
+ "nguon_url": "https://socialstudieshelp.com/economics/",
+ "phan": [
+  {
+   "ten": "Phần 1. Nền tảng kinh tế học",
+   "tu": 1,
+   "den": 6
+  },
+  {
+   "ten": "Phần 2. Kinh tế học vi mô",
+   "tu": 7,
+   "den": 12
+  },
+  {
+   "ten": "Phần 3. Hành vi và phát triển",
+   "tu": 13,
+   "den": 18
+  }
+ ],
+ "bai": {
+  "35": {
+   "hoi": "Vì sao sự khan hiếm buộc mọi người phải lựa chọn, và những khái niệm như chi phí cơ hội, đánh đổi, động cơ khuyến khích, độ thỏa dụng và phân tích cận biên giúp ta hiểu các lựa chọn ấy ra sao?",
+   "nguon": "Các bài số 1 đến 8, chuyên mục Economics, Social Studies Help"
+  },
+  "36": {
+   "hoi": "Các nhà kinh tế đơn giản hóa thế giới bằng mô hình như thế nào, và cần phân biệt nhận định thực chứng với nhận định chuẩn tắc ra sao?",
+   "nguon": "Các bài số 9 đến 12, chuyên mục Economics, Social Studies Help"
+  },
+  "37": {
+   "hoi": "Một nền kinh tế cần những nguồn lực nào để sản xuất, và vì sao vốn con người cùng tài nguyên thiên nhiên lại quan trọng?",
+   "nguon": "Các bài số 13 đến 16, chuyên mục Economics, Social Studies Help"
+  },
+  "38": {
+   "hoi": "Mỗi xã hội trả lời ba câu hỏi cơ bản sản xuất gì, sản xuất thế nào, sản xuất cho ai bằng cách nào, và con người cân nhắc chi phí với lợi ích ra sao khi nguồn lực có hạn?",
+   "nguon": "Các bài số 17 đến 20, chuyên mục Economics, Social Studies Help"
+  },
+  "39": {
+   "hoi": "Các nhà kinh tế dùng đồ thị, dữ liệu và các chỉ số như thế nào, và vì sao phải phân biệt tương quan với nhân quả?",
+   "nguon": "Các bài số 21 đến 24, chuyên mục Economics, Social Studies Help"
+  },
+  "40": {
+   "hoi": "Tư duy kinh tế giúp ta hiểu giá cả, hành vi tiêu dùng, mức sống, các cuộc khủng hoảng và tác động môi trường trong đời sống thực ra sao?",
+   "nguon": "Các bài số 25 đến 30, chuyên mục Economics, Social Studies Help"
+  },
+  "41": {
+   "hoi": "Giá cả trên thị trường được hình thành như thế nào từ sự tương tác giữa người mua và người bán, và vì sao cần phân biệt dịch chuyển đường cung cầu với di chuyển dọc theo đường?",
+   "nguon": "Các bài số 31 đến 35, chuyên mục Economics, Social Studies Help"
+  },
+  "42": {
+   "hoi": "Điều gì xảy ra khi nhà nước áp giá trần hay giá sàn, khi nào thị trường dư thừa hay thiếu hụt, và thay đổi sở thích người tiêu dùng tác động ra sao?",
+   "nguon": "Các bài số 36 đến 39, chuyên mục Economics, Social Studies Help"
+  },
+  "43": {
+   "hoi": "Người mua và người bán phản ứng mạnh hay yếu đến đâu khi giá cả và thu nhập thay đổi, và điều đó có ý nghĩa gì với doanh nghiệp khi định giá?",
+   "nguon": "Các bài số 40 đến 45, chuyên mục Economics, Social Studies Help"
+  },
+  "44": {
+   "hoi": "Doanh nghiệp tính toán chi phí như thế nào, và vì sao lợi suất cận biên giảm dần và quy mô sản xuất lại quyết định chi phí trên mỗi đơn vị sản phẩm?",
+   "nguon": "Các bài số 46 đến 50, chuyên mục Economics, Social Studies Help"
+  },
+  "45": {
+   "hoi": "Số lượng doanh nghiệp và mức độ quyền lực thị trường khác nhau giữa cạnh tranh hoàn hảo, độc quyền, cạnh tranh độc quyền và độc quyền nhóm ra sao, và người tiêu dùng chịu tác động thế nào?",
+   "nguon": "Các bài số 51 đến 57, chuyên mục Economics, Social Studies Help"
+  },
+  "46": {
+   "hoi": "Điều gì quyết định mức lương trên thị trường lao động, và tiền lương tối thiểu, công đoàn, phân biệt đối xử và vốn con người ảnh hưởng đến thu nhập ra sao?",
+   "nguon": "Các bài số 58 đến 62, chuyên mục Economics, Social Studies Help"
+  },
+  "47": {
+   "hoi": "Vì sao con người không phải lúc nào cũng ra quyết định kinh tế “hợp lý” như mô hình truyền thống giả định, và điều đó thay đổi cách ta hiểu kinh tế học ra sao?",
+   "nguon": "Các bài số 245 đến 249, chuyên mục Economics, Social Studies Help"
+  },
+  "48": {
+   "hoi": "Cách các lựa chọn được thiết kế và trình bày ảnh hưởng thế nào đến hành vi, và ranh giới giữa định hướng với thao túng nằm ở đâu?",
+   "nguon": "Các bài số 250 đến 254, chuyên mục Economics, Social Studies Help"
+  },
+  "49": {
+   "hoi": "Phát triển kinh tế khác tăng trưởng kinh tế ở chỗ nào, và ta đo lường sự phát triển bằng những thước đo nào?",
+   "nguon": "Các bài số 255 đến 259, chuyên mục Economics, Social Studies Help"
+  },
+  "50": {
+   "hoi": "Nghèo đói và bất bình đẳng hình thành từ đâu, được đo lường thế nào, và chính sách có thể làm gì để thu hẹp chúng?",
+   "nguon": "Các bài số 260 đến 264, chuyên mục Economics, Social Studies Help"
+  },
+  "51": {
+   "hoi": "Nền kinh tế có thể tiếp tục tăng trưởng mà không làm tổn hại môi trường và thế hệ sau hay không?",
+   "nguon": "Các bài số 265 đến 269, chuyên mục Economics, Social Studies Help"
+  },
+  "52": {
+   "hoi": "Điều gì quyết định cơ hội để một người, hay con cái họ, đi lên trên nấc thang kinh tế?",
+   "nguon": "Các bài số 270 đến 274, chuyên mục Economics, Social Studies Help"
+  }
+ },
+ "tuan": []
+}
