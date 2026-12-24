@@ -104,7 +104,23 @@
     "1 điểm"
    ]
   ],
-  "form": null
+  "form": null,
+  "hd": {
+   "cong_ty_mau": "Tiệm bánh mì Nắng Sớm, công ty giả lập dùng làm ví dụ trong cả 8 bài. Mỗi tháng làm 3.500 ổ, bán 20.000 đồng một ổ. Mọi con số đều là giả định và được dùng nối tiếp từ bài này sang bài sau.",
+   "sau_buoc": [
+    "Lấy một tờ giấy A4. Dòng đầu ghi MSSV, họ tên, lớp. Dòng hai ghi số bài tập và tên công ty của em.",
+    "Từ Bài tập 2, mở lại bài trước, chép các con số cũ ra góc giấy. Bài mới dùng đúng các số đó.",
+    "Đọc phần Hiểu nhanh để nắm ý của bài học bằng lời đơn giản.",
+    "Làm lần lượt từng việc. Mỗi việc đọc các bước, xem ví dụ, rồi chép mẫu câu ra giấy và điền phần của công ty em.",
+    "Gặp phép tính thì viết đủ ba dòng là công thức, thay số, kết quả có đơn vị.",
+    "Dò lại bằng phần Tự kiểm tra, chụp thẳng, đủ sáng, đủ trang rồi nộp theo đường dẫn thầy gửi trong giờ học."
+   ],
+   "luu_y": [
+    "Ví dụ chỉ để em hiểu cách làm. Công ty của em khác ngành thì câu trả lời và con số phải khác.",
+    "Số tự nghĩ ra thì ghi chữ giả định bên cạnh. Thông tin có thật thì ghi nguồn gồm tên trang, đường dẫn và ngày xem.",
+    "Bí ở đâu thì viết điều em đang nghĩ kèm dấu hỏi rồi hỏi thầy trong giờ. Đừng bỏ trắng."
+   ]
+  }
  },
  "tuan": [
   {
@@ -202,7 +218,68 @@
      "Giả định thời gian làm ra một đơn vị ở công ty em và thời gian trung bình của ngành, nói rõ vì sao em đặt như vậy. Công ty em đang có lợi hay bất lợi khi đem bán?",
      "Đề xuất một cách tăng năng suất. Tính lại thời gian làm ra một đơn vị và cho biết giá trị mỗi đơn vị thay đổi thế nào nếu cả ngành cùng làm được như vậy."
     ],
-    "san_pham": "Hồ sơ công ty và phiếu phân tích món hàng, 1 đến 2 trang giấy."
+    "san_pham": "Hồ sơ công ty và phiếu phân tích món hàng, 1 đến 2 trang giấy.",
+    "hd": {
+     "tg": "45 đến 60 phút",
+     "hieu": [
+      "Giá trị sử dụng là món hàng dùng để làm gì. Giá trị là lao động của người sản xuất nằm trong món hàng, đo bằng thời gian trung bình của cả ngành.",
+      "Lao động cụ thể là từng nghề, từng thao tác nhìn thấy được, như nhào bột, nướng, gói.",
+      "Năng suất tăng là cùng một giờ làm ra nhiều hơn nhờ cách làm tốt hơn. Khi đó giá trị một đơn vị hàng hóa giảm."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Viết tên ngành em học và ba thứ người ta trả tiền cho ngành đó.",
+        "Khoanh một thứ em hiểu rõ nhất. Đó là món hàng của công ty.",
+        "Đặt một cái tên ngắn, tra trên mạng xem có trùng không. Trùng thì đổi."
+       ],
+       "mau": "Công ty của em tên là ……, bán ……, cho khách là …… Đây là công ty giả lập.",
+       "vd": "Công ty của em tên là Tiệm bánh mì Nắng Sớm, bán bánh mì ăn sáng, cho khách là sinh viên và người đi làm. Đây là công ty giả lập."
+      },
+      {
+       "lam": [
+        "Hỏi khách mua món này để làm gì. Câu trả lời là giá trị sử dụng.",
+        "Tưởng tượng món hàng đi ngược về lúc chưa có gì.",
+        "Ghi ít nhất bốn loại lao động đã góp vào, kể cả người ngoài công ty."
+       ],
+       "mau": "Giá trị sử dụng của …… là …… Các lao động cụ thể đã góp vào gồm ……, ……, ……, ……",
+       "vd": "Giá trị sử dụng của bánh mì là làm no bụng nhanh vào buổi sáng. Các lao động cụ thể gồm người trồng lúa mì, người xay bột, thợ nướng bánh, người bán hàng."
+      },
+      {
+       "lam": [
+        "Cộng số phút từng thao tác để có thời gian của công ty em.",
+        "Đặt thời gian trung bình của ngành, ghi giả định và một lý do.",
+        "So hai số. Em nhiều phút hơn là bất lợi, ít phút hơn là có lợi."
+       ],
+       "mau": "Một …… ở công ty em mất …… phút. Trung bình ngành là …… phút (giả định), vì …… Vậy công ty em đang …… vì ……",
+       "vd": "Một ổ bánh mì ở Nắng Sớm mất 6 phút. Trung bình ngành là 5 phút (giả định), vì các tiệm lớn có máy cắt. Tiệm đang bất lợi, vì thị trường chỉ công nhận khoảng 5 phút, 1 phút dư ra không được trả tiền."
+      },
+      {
+       "lam": [
+        "Chọn một cách làm nhanh hơn, không phải làm thêm giờ hay làm gấp hơn.",
+        "Ghi thời gian mới.",
+        "Trả lời hai trường hợp. Chỉ mình em nhanh hơn thì sao? Cả ngành cùng nhanh hơn thì sao?"
+       ],
+       "mau": "Em …… nên thời gian giảm từ …… xuống …… phút. Nếu chỉ công ty em làm được thì …… Nếu cả ngành cùng làm được thì ……",
+       "vd": "Tiệm chuẩn bị nhân từ tối hôm trước nên giảm từ 6 xuống 4 phút. Nếu chỉ tiệm làm được thì tiệm lời hơn vì vẫn bán theo giá chung. Nếu cả ngành cùng còn 4 phút thì giá trị mỗi ổ giảm, giá bán cũng có xu hướng giảm theo."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 là hồ sơ công ty gồm tên, món hàng, khách và câu trả lời việc 2.",
+      "Trang 2 kẻ bảng ba dòng là thời gian của em, thời gian của ngành, thời gian sau khi cải tiến, rồi viết nhận xét."
+     ],
+     "loi": [
+      "Lẫn giá trị sử dụng với giá trị. Ăn no là giá trị sử dụng, giá 20.000 đồng không phải là giá trị sử dụng.",
+      "Coi làm gấp hơn, mệt hơn là tăng năng suất. Đó là tăng cường độ lao động.",
+      "Nghĩ rằng làm càng lâu thì món hàng càng có giá trị."
+     ],
+     "kiem": [
+      "Có tên công ty và chữ giả lập",
+      "Có ít nhất bốn loại lao động cụ thể",
+      "Đủ hai con số thời gian và lý do",
+      "Trả lời cả hai trường hợp ở việc 4"
+     ]
+    }
    },
    "tom_tat": {
     "doan": "Sản xuất hàng hóa ra đời khi có phân công lao động xã hội và sự tách biệt tương đối về mặt kinh tế giữa các chủ thể sản xuất. Hàng hóa có hai thuộc tính là giá trị sử dụng và giá trị, bắt nguồn từ tính hai mặt của lao động sản xuất hàng hóa. Lượng giá trị đo bằng thời gian lao động xã hội cần thiết. Tiền tệ là kết quả phát triển lâu dài của sản xuất và trao đổi hàng hóa.",
@@ -271,7 +348,68 @@
      "Giả định nhu cầu giảm một phần ba trong một tháng. Giá, sản lượng và công ty em thay đổi ra sao?",
      "Nêu một khuyết tật của thị trường có thể xảy ra trong ngành em và trách nhiệm của công ty."
     ],
-    "san_pham": "Sơ đồ thị trường và bảng giá ba nơi bán, 1 đến 2 trang giấy."
+    "san_pham": "Sơ đồ thị trường và bảng giá ba nơi bán, 1 đến 2 trang giấy.",
+    "hd": {
+     "tg": "60 phút, trong đó khoảng 20 phút đi xem giá",
+     "hieu": [
+      "Thị trường là nơi nhu cầu được đáp ứng qua mua bán, có người sản xuất, người tiêu dùng, trung gian và nhà nước.",
+      "Giá cả xoay quanh giá trị. Người mua nhiều hơn hàng có thì giá lên, hàng nhiều hơn người mua thì giá xuống.",
+      "Ba khuyết điểm của thị trường là dễ có khủng hoảng, cạn kiệt tài nguyên và hại môi trường, phân hóa giàu nghèo."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Viết tên công ty ở giữa trang, vẽ bốn ô xung quanh.",
+        "Ghi vào bốn ô là người sản xuất, người tiêu dùng, trung gian, nhà nước.",
+        "Mỗi ô ghi một ví dụ có thật và nguồn. Vẽ mũi tên, ghi trên mũi tên là hàng, tiền hay quy định."
+       ],
+       "mau": "Người sản xuất là …… Người tiêu dùng là …… Trung gian là …… Nhà nước là …… Nguồn ……, xem ngày ……",
+       "vd": "Người sản xuất là tiệm và xưởng bột. Người tiêu dùng là sinh viên trường em. Trung gian là một ứng dụng giao đồ ăn. Nhà nước là cơ quan quản lý an toàn thực phẩm ở địa phương. Em ghi đúng tên thật mà em tra được."
+      },
+      {
+       "lam": [
+        "Chọn ba nơi bán món cùng loại. Đi xem trực tiếp hoặc xem trên mạng.",
+        "Kẻ bảng bốn cột là nơi bán, giá, điểm khác biệt, ngày xem.",
+        "Đặt giá của mình rồi viết hai lý do, một về hao phí lao động, một về cung cầu."
+       ],
+       "mau": "Ba nơi bán giá ……, ……, …… Công ty em bán giá …… vì hao phí lao động …… và vì cung cầu ở đây ……",
+       "vd": "Ba tiệm gần trường bán 15.000, 20.000 và 25.000 đồng (số ví dụ, em phải ghi giá thật). Nắng Sớm bán 20.000 đồng vì công sức làm gần bằng mức chung, và buổi sáng khách đông nhưng tiệm cũng nhiều."
+      },
+      {
+       "lam": [
+        "Ghi số lượng bán mỗi tháng.",
+        "Lấy số đó nhân 2 rồi chia 3 để ra lượng khách còn mua.",
+        "Trả lời ba câu. Giá sẽ có xu hướng thế nào? Nên làm bao nhiêu? Công ty đổi gì?"
+       ],
+       "mau": "Mỗi tháng bán ……, nhu cầu giảm một phần ba còn khoảng …… Giá có xu hướng …… Công ty giảm sản lượng còn …… và ……",
+       "vd": "Mỗi tháng bán 3.500 ổ, nhu cầu giảm một phần ba còn khoảng 2.330 ổ. Hàng nhiều hơn người mua nên giá có xu hướng giảm. Tiệm làm khoảng 2.400 ổ, giữ giá, tặng thêm nước cho khách quen thay vì làm dư rồi bỏ."
+      },
+      {
+       "lam": [
+        "Đọc ba khuyết điểm ở phần Hiểu nhanh.",
+        "Chọn một điều có thể xảy ra trong ngành em, kể bằng một hình ảnh cụ thể.",
+        "Ghi một việc công ty em nhận trách nhiệm."
+       ],
+       "mau": "Trong ngành em có thể xảy ra …… Biểu hiện là …… Công ty em có trách nhiệm ……",
+       "vd": "Trong ngành đồ ăn có thể xảy ra hại môi trường. Biểu hiện là mỗi sáng hàng trăm túi ni lông bị vứt. Tiệm có trách nhiệm dùng giấy gói và không tự động đưa túi."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 là sơ đồ thị trường, có mũi tên và tên ví dụ.",
+      "Trang 2 trên là bảng giá ba nơi bán, dưới là việc 3 và 4."
+     ],
+     "loi": [
+      "Bịa giá của nơi bán có thật. Không xem được thì đổi nơi khác.",
+      "Giảm một phần ba lại lấy số cũ chia 3. Chia 3 là phần mất đi, phần còn lại là hai phần ba.",
+      "Giải thích giá chỉ bằng câu em thấy hợp lý."
+     ],
+     "kiem": [
+      "Sơ đồ đủ bốn nhóm, có nguồn",
+      "Bảng giá có ba nơi và ngày xem",
+      "Giá của em có đủ hai lý do",
+      "Phép tính một phần ba đúng"
+     ]
+    }
    },
    "tom_tat": {
     "doan": "Thị trường là tổng hòa các quan hệ kinh tế, trong đó nhu cầu được đáp ứng qua trao đổi, mua bán. Nền kinh tế thị trường vận hành theo cơ chế thị trường, có nhiều ưu điểm nhưng không tự khắc phục được các khuyết tật. Bốn quy luật chủ yếu là quy luật giá trị, cung cầu, lưu thông tiền tệ và cạnh tranh. Người sản xuất, người tiêu dùng, chủ thể trung gian và nhà nước giữ những vai trò khác nhau.",
@@ -340,7 +478,71 @@
      "Chia ngày lao động thành thời gian lao động tất yếu và thời gian lao động thặng dư theo số liệu của em.",
      "Người lao động trong công ty nhìn vào bảng tính này sẽ hỏi điều gì? Em trả lời thế nào?"
     ],
-    "san_pham": "Bảng tính có đủ công thức, thay số, kết quả và một đoạn nhận xét 5 đến 7 câu."
+    "san_pham": "Bảng tính có đủ công thức, thay số, kết quả và một đoạn nhận xét 5 đến 7 câu.",
+    "hd": {
+     "tg": "60 phút, có máy tính bỏ túi",
+     "hieu": [
+      "Ký hiệu c là tư bản bất biến, gồm nguyên liệu, điện, hao mòn máy. Phần này chỉ chuyển nguyên giá trị cũ vào sản phẩm.",
+      "Ký hiệu v là tư bản khả biến, dùng để thuê sức lao động, trả bằng tiền công. Người lao động tạo ra giá trị mới lớn hơn v. Phần lớn hơn đó là m, giá trị thặng dư.",
+      "Các công thức là m = giá trị mới − v, m’ = m : v × 100%, G = c + v + m."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Kẻ bảng hai cột là c và v.",
+        "Ghi từng khoản chi một tháng vào đúng cột. Thứ mua về để dùng thì vào c, tiền trả cho người làm thì vào v.",
+        "Cộng từng cột. Tiền mua máy không ghi cả cái máy, chỉ ghi phần hao mòn trong tháng."
+       ],
+       "mau": "c gồm …… + …… + …… = …… v gồm …… = …… (số giả định, đơn vị triệu đồng)",
+       "vd": "Đơn vị triệu đồng, số giả định. c gồm nguyên liệu 26, điện 2, hao mòn máy 2, cộng là 30. v là tiền công cả tháng, bằng 20."
+      },
+      {
+       "lam": [
+        "Đặt giá trị mới trong tháng, phải lớn hơn v.",
+        "Lấy giá trị mới trừ v được m.",
+        "Lấy m chia v rồi nhân 100% được m’.",
+        "Cộng c + v + m được G. Chia G cho số sản phẩm để biết giá trị một đơn vị."
+       ],
+       "mau": "Giá trị mới = …… m = …… − …… = …… m’ = …… : …… × 100% = …… G = …… + …… + …… = ……",
+       "vd": "Giá trị mới = 40. m = 40 − 20 = 20. m’ = 20 : 20 × 100% = 100%. G = 30 + 20 + 20 = 70 triệu đồng. Mỗi tháng 3.500 ổ nên mỗi ổ là 70.000.000 : 3.500 = 20.000 đồng."
+      },
+      {
+       "lam": [
+        "Ghi số giờ làm một ngày.",
+        "Thời gian tất yếu = số giờ × v : giá trị mới. Đây là phần giờ làm ra đủ tiền công.",
+        "Thời gian thặng dư = số giờ − thời gian tất yếu.",
+        "Vẽ một thanh ngang, chia thành hai đoạn và ghi số giờ."
+       ],
+       "mau": "Ngày làm …… giờ. Thời gian tất yếu = …… × …… : …… = …… giờ. Thời gian thặng dư = …… − …… = …… giờ.",
+       "vd": "Ngày làm 8 giờ. Thời gian tất yếu = 8 × 20 : 40 = 4 giờ. Thời gian thặng dư = 8 − 4 = 4 giờ. Lấy 4 : 4 × 100% cũng ra m’ = 100%, khớp với việc 2."
+      },
+      {
+       "lam": [
+        "Đóng vai một người làm công trong công ty.",
+        "Viết một câu hỏi thật thẳng về phần m.",
+        "Đóng vai người quản lý trả lời, có con số và có một cam kết."
+       ],
+       "mau": "Người lao động hỏi …… Em trả lời …… Công ty cam kết ……",
+       "vd": "Người lao động hỏi vì sao em tạo ra 40 triệu mà chỉ nhận 20 triệu. Em trả lời rằng phần 20 triệu còn lại dùng để trả lãi vay, thuê mặt bằng, mở rộng và thưởng. Tiệm cam kết công khai cách dùng phần này mỗi quý."
+      }
+     ],
+     "trinh_bay": [
+      "Đầu trang là bảng chi phí hai cột c và v.",
+      "Giữa trang là các phép tính, mỗi phép ba dòng, và thanh thời gian ngày lao động.",
+      "Cuối trang là đoạn nhận xét 5 đến 7 câu, trong đó có câu hỏi và câu trả lời ở việc 4."
+     ],
+     "loi": [
+      "Cộng c + v + giá trị mới. Giá trị mới đã gồm v và m, nên G = c + giá trị mới.",
+      "Chia m cho c + v khi tính m’. Số đó là tỷ suất lợi nhuận, để dành cho Bài tập 4.",
+      "Ghi tiền thuê mặt bằng và lãi vay vào c. Hai khoản này sẽ xét ở Bài tập 4."
+     ],
+     "kiem": [
+      "Mỗi khoản chi nằm đúng cột",
+      "m’ tính theo tiền và theo giờ ra cùng kết quả",
+      "G = c + v + m cộng đúng",
+      "Có đơn vị và chữ giả định"
+     ]
+    }
    },
    "tom_tat": {
     "doan": "Công thức chung của tư bản là T – H – T’, trong đó phần dôi ra là giá trị thặng dư. Nguồn gốc của phần này là hàng hóa sức lao động, thứ hàng hóa khi sử dụng tạo ra giá trị lớn hơn giá trị bản thân nó. Tư bản bất biến chuyển nguyên giá trị vào sản phẩm, còn tư bản khả biến tăng lên trong quá trình sản xuất. Tư bản vận động không ngừng qua tuần hoàn và chu chuyển.",
@@ -409,7 +611,69 @@
      "Giả định công ty vay một phần vốn và thuê mặt bằng. Tính tỷ suất lợi nhuận p’, rồi chỉ ra phần trả lãi vay và phần trả tiền thuê lấy từ đâu.",
      "So sánh p’ với m’. Vì sao hai con số khác nhau?"
     ],
-    "san_pham": "Bảng tính nối tiếp Bài tập 3 và kế hoạch tích lũy, 1 đến 2 trang giấy."
+    "san_pham": "Bảng tính nối tiếp Bài tập 3 và kế hoạch tích lũy, 1 đến 2 trang giấy.",
+    "hd": {
+     "tg": "75 phút, có máy tính bỏ túi",
+     "hieu": [
+      "Muốn tăng giá trị thặng dư có hai hướng. Kéo dài ngày lao động là phương pháp tuyệt đối. Rút ngắn thời gian lao động tất yếu nhờ năng suất là phương pháp tương đối.",
+      "Một công ty riêng lẻ làm nhanh hơn mức chung mà vẫn bán theo giá chung thì có phần lời thêm, gọi là giá trị thặng dư siêu ngạch.",
+      "Tích lũy là lấy một phần m để mở rộng. Tỷ suất lợi nhuận là p’ = m : (c + v) × 100%, khi hàng bán đúng giá trị. Tiền lãi vay và tiền thuê mặt bằng đều được trích từ m."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Chép c, v, m, m’ từ Bài tập 3.",
+        "Phương án A, tăng giờ làm. Tính giá trị mới theo số giờ mới, giữ nguyên v để thấy cơ chế, rồi tính m’.",
+        "Phương án B, tăng năng suất. Tính số hàng mới, tiền bán theo giá chung, trừ c mới, trừ v, rồi tính m’.",
+        "Kẻ bảng ghi mỗi phương án được gì, mất gì."
+       ],
+       "mau": "Phương án A có giá trị mới = ……, m = ……, m’ = …… Phương án B có tiền bán = ……, c mới = ……, m = ……, m’ = …… Em chọn …… vì ……",
+       "vd": "A, làm 10 giờ thay vì 8 giờ. Giá trị mới = 40 × 10 : 8 = 50, m = 50 − 20 = 30, m’ = 150%. Được nhiều m hơn nhưng người làm kiệt sức, và làm thêm giờ mà không trả thêm tiền là trái luật. B, vẫn 8 giờ nhưng làm 4.200 ổ. Tiền bán = 84, nguyên liệu tăng lên 31,2 nên c = 35,2, m = 84 − 35,2 − 20 = 28,8, m’ = 144%. Em chọn B vì không vắt sức người, dù phần lời thêm sẽ giảm khi tiệm khác cũng làm được."
+      },
+      {
+       "lam": [
+        "Lấy m của Bài tập 3 làm mốc.",
+        "Chọn tỷ lệ phần trăm để tích lũy rồi tính ra tiền.",
+        "Chia số tiền đó cho c và cho v. Tính c : v trước và sau."
+       ],
+       "mau": "Công ty tích lũy ……% của …… là …… Trong đó …… vào c và …… vào v. c/v trước là ……, sau là ……",
+       "vd": "Tiệm tích lũy 50% của 20 là 10 triệu. Trong đó 8 triệu mua thêm máy và nguyên liệu, 2 triệu thuê thêm giờ công. c/v trước là 30 : 20 = 1,5. Sau là 38 : 22, khoảng 1,73. Con số tăng nghĩa là phần máy móc, nguyên liệu lớn lên nhanh hơn phần thuê người."
+      },
+      {
+       "lam": [
+        "Dùng c, v, m của Bài tập 3 để tính p’.",
+        "Đặt số vốn vay và lãi suất một tháng, tính tiền lãi. Đặt tiền thuê mặt bằng.",
+        "Lấy m trừ hai khoản đó, ghi phần còn lại."
+       ],
+       "mau": "p’ = …… : (…… + ……) × 100% = …… Lãi vay = …… Tiền thuê = …… Hai khoản này lấy từ ……, còn lại ……",
+       "vd": "p’ = 20 : (30 + 20) × 100% = 40%. Vay 50 triệu, lãi 1% một tháng là 0,5 triệu. Thuê mặt bằng 4 triệu. Hai khoản này lấy từ m, còn lại 20 − 0,5 − 4 = 15,5 triệu đồng."
+      },
+      {
+       "lam": [
+        "Viết hai công thức cạnh nhau.",
+        "Khoanh chỗ khác nhau. Tử số giống nhau, mẫu số khác nhau.",
+        "Viết một câu nói mỗi con số cho biết điều gì."
+       ],
+       "mau": "m’ = ……, p’ = …… Hai số khác nhau vì …… m’ cho biết ……, p’ cho biết ……",
+       "vd": "m’ = 100%, p’ = 40%. Hai số khác nhau vì m’ chỉ chia cho v, còn p’ chia cho cả c và v. m’ cho biết trình độ khai thác sức lao động, p’ cho biết bỏ vốn vào đây có lời nhiều hay ít."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 ghi bảng so sánh hai phương án, có đủ phép tính.",
+      "Trang 2 ghi kế hoạch tích lũy, phép tính p’, tiền lãi, tiền thuê và câu so sánh p’ với m’."
+     ],
+     "loi": [
+      "Dùng số khác với Bài tập 3 mà không giải thích.",
+      "Quên rằng làm nhiều hàng hơn thì nguyên liệu cũng tăng.",
+      "Nói lãi vay do tiền tự đẻ ra. Theo bài học, lãi vay là một phần của giá trị thặng dư."
+     ],
+     "kiem": [
+      "Các số nối tiếp Bài tập 3",
+      "Mỗi phương án có cả mặt được và mặt mất",
+      "Có c/v trước và sau",
+      "p’ nhỏ hơn m’ và có giải thích"
+     ]
+    }
    },
    "tom_tat": {
     "doan": "Giá trị thặng dư được đo bằng tỷ suất và khối lượng, được sản xuất bằng phương pháp tuyệt đối và tương đối. Một phần giá trị thặng dư chuyển trở lại thành tư bản gọi là tích lũy tư bản. Trên thị trường, giá trị thặng dư biểu hiện thành lợi nhuận, lợi tức và địa tô.",
@@ -480,7 +744,68 @@
      "Chọn một cách để công ty nhỏ đứng vững như liên kết, tìm thị trường ngách hay khác biệt sản phẩm. Giải thích lựa chọn.",
      "Nếu sau này công ty em trở thành công ty lớn nhất ngành, em sẽ không làm những điều gì với đối thủ nhỏ và khách hàng?"
     ],
-    "san_pham": "Bản đồ cạnh tranh của ngành và phép tính tác động, 1 đến 2 trang giấy."
+    "san_pham": "Bản đồ cạnh tranh của ngành và phép tính tác động, 1 đến 2 trang giấy.",
+    "hd": {
+     "tg": "60 phút, có mạng để tra cứu",
+     "hieu": [
+      "Cạnh tranh là các công ty ganh đua để có lợi thế. Độc quyền là khi vài công ty lớn liên minh, nắm phần lớn việc sản xuất, tiêu thụ và có khả năng định giá.",
+      "Độc quyền không làm mất cạnh tranh. Độc quyền có mặt tốt là đủ sức nghiên cứu, làm lớn, và mặt xấu là dễ ép giá, chèn ép công ty nhỏ.",
+      "CR là tổng thị phần của vài công ty lớn nhất. Càng gần 1 thì ngành càng gần độc quyền."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Tra trên mạng tên ngành kèm chữ thị phần hoặc công ty lớn nhất.",
+        "Chép ba tên, việc họ làm, nguồn, ngày xem. Có số thị phần thì chép, không có thì ghi chưa tìm được.",
+        "Trả lời ngành gần bên nào bằng hai dấu hiệu. Có nhiều người bán không? Người mới vào có dễ không? Ai đặt giá?"
+       ],
+       "mau": "Ba công ty là ……, ……, …… (nguồn ……, xem ngày ……). Ngành này gần với …… vì …… và ……",
+       "vd": "Ngành bánh mì gần với cạnh tranh hơn, vì đi một con đường đã thấy nhiều tiệm, và người mới mở tiệm không cần vốn quá lớn. Tên ba công ty có thật em phải tự tra và ghi nguồn."
+      },
+      {
+       "lam": [
+        "Kể những bên mà thiếu họ thì công ty phải dừng.",
+        "Chọn một bên, ghi số tiền trả họ mỗi tháng, lấy từ Bài tập 3.",
+        "Nhân số tiền đó với 10%. Lấy lợi nhuận còn lại ở Bài tập 4 trừ đi."
+       ],
+       "mau": "Công ty phụ thuộc vào …… Mỗi tháng trả …… Tăng 10% là thêm …… Lợi nhuận còn …… − …… = ……",
+       "vd": "Tiệm phụ thuộc vào nơi bán nguyên liệu, mỗi tháng trả 26 triệu. Tăng 10% là thêm 2,6 triệu. Lợi nhuận sau lãi vay và tiền thuê còn 15,5 − 2,6 = 12,9 triệu đồng, nếu tiệm giữ nguyên giá bán."
+      },
+      {
+       "lam": [
+        "Đọc ba cách. Liên kết là cùng nhau mua, cùng nhau bán. Thị trường ngách là phục vụ nhóm khách nhỏ mà công ty lớn bỏ qua. Khác biệt là làm điều nơi khác chưa làm.",
+        "Chọn một cách hợp với số vốn của em.",
+        "Ghi việc đầu tiên sẽ làm và điều phải chấp nhận."
+       ],
+       "mau": "Em chọn …… vì …… Việc đầu tiên là …… Em chấp nhận ……",
+       "vd": "Em chọn liên kết vì ba tiệm nhỏ mua chung bột sẽ có giá tốt hơn. Việc đầu tiên là hẹn hai tiệm cùng đường. Em chấp nhận phải chờ nhau khi đặt hàng. Chúng em chỉ mua chung, không thỏa thuận cùng nâng giá bán."
+      },
+      {
+       "lam": [
+        "Tưởng tượng công ty em lớn nhất ngành.",
+        "Viết hai điều không làm với đối thủ nhỏ.",
+        "Viết hai điều không làm với khách, mỗi điều thêm chữ vì."
+       ],
+       "mau": "Với đối thủ nhỏ, em không …… vì …… Với khách hàng, em không …… vì ……",
+       "vd": "Với đối thủ nhỏ, em không bán dưới giá vốn để ép họ đóng cửa, không bắt nơi bán bột từ chối họ. Với khách, em không tăng giá khi hết đối thủ, không giấu lỗi sản phẩm, vì khách không còn chỗ khác để đi."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 là bản đồ cạnh tranh. Công ty em ở giữa, ba công ty lớn phía trên, đối thủ cùng cỡ hai bên, nhà cung cấp phía dưới.",
+      "Trang 2 ghi phép tính tăng 10%, cách đứng vững và điều cam kết không làm."
+     ],
+     "loi": [
+      "Bịa thị phần của công ty có thật.",
+      "Thấy công ty lớn là kết luận ngay độc quyền. Phải nhìn dấu hiệu.",
+      "Liên kết bằng cách cùng nhau nâng giá. Việc đó hại khách và có thể trái luật cạnh tranh."
+     ],
+     "kiem": [
+      "Ba công ty có thật, có nguồn",
+      "Có hai dấu hiệu cho nhận định",
+      "Phép tính 10% nối tiếp số bài trước",
+      "Cách chọn có nêu điều phải chấp nhận"
+     ]
+    }
    },
    "tom_tat": {
     "doan": "Cạnh tranh gay gắt dẫn tới tích tụ, tập trung sản xuất và hình thành độc quyền. Độc quyền không thủ tiêu cạnh tranh mà làm cạnh tranh đa dạng, gay gắt hơn. Lênin nêu năm đặc điểm kinh tế của độc quyền và ba đặc trưng của độc quyền nhà nước. Ngày nay độc quyền có nhiều biểu hiện mới, gắn với công ty xuyên quốc gia và toàn cầu hóa.",
@@ -546,7 +871,68 @@
      "Viết quy chế chia lợi nhuận gồm bốn phần là tích lũy, thưởng, phúc lợi và đóng góp cho cộng đồng. Ghi tỷ lệ và lý do.",
      "Nêu một quy định hoặc chính sách của nhà nước tác động đến công ty, ghi nguồn. Chính sách đó điều hòa lợi ích của ai với ai?"
     ],
-    "san_pham": "Sơ đồ lợi ích và quy chế chia lợi nhuận, 1 đến 2 trang giấy."
+    "san_pham": "Sơ đồ lợi ích và quy chế chia lợi nhuận, 1 đến 2 trang giấy.",
+    "hd": {
+     "tg": "60 phút",
+     "hieu": [
+      "Lợi ích kinh tế là phần lợi vật chất mỗi bên nhận được khi tham gia làm ăn.",
+      "Các bên vừa cần nhau, vừa có chỗ mâu thuẫn. Công ty có lời thì mới trả được lương, nhưng lương tăng thì phần lời trước mắt lại giảm.",
+      "Nhà nước giữ cho lợi ích các bên hài hòa bằng luật, thuế, chính sách."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Viết năm bên là chủ công ty, người lao động, khách hàng, công ty đối tác, nhà nước.",
+        "Dưới mỗi bên ghi một câu bắt đầu bằng chữ Tôi muốn.",
+        "Nối hai bên có liên quan. Nét liền là cùng muốn, nét đứt là dễ mâu thuẫn."
+       ],
+       "mau": "Chủ muốn …… Người lao động muốn …… Khách muốn …… Đối tác muốn …… Nhà nước muốn ……",
+       "vd": "Chủ muốn có lời và mở thêm tiệm. Người lao động muốn lương đủ sống, đúng ngày. Khách muốn bánh sạch, giá vừa. Nơi bán bột muốn được trả tiền đúng hạn. Nhà nước muốn tiệm làm đúng luật và nộp thuế."
+      },
+      {
+       "lam": [
+        "Nhìn đường nối giữa chủ và người lao động.",
+        "Viết một điều cả hai cùng được.",
+        "Viết một điều bên này được thì bên kia thiệt, kèm cách làm dịu."
+       ],
+       "mau": "Hai bên cùng muốn …… vì …… Hai bên mâu thuẫn ở …… Cách làm dịu là ……",
+       "vd": "Hai bên cùng muốn tiệm đông khách, vì chủ có lời còn người làm có việc ổn định. Hai bên mâu thuẫn ở mức lương. Cách làm dịu là lương cố định cộng phần thưởng khi tháng đó có lời."
+      },
+      {
+       "lam": [
+        "Ghi số lợi nhuận đem chia, giả định.",
+        "Đặt bốn tỷ lệ là tích lũy, thưởng, phúc lợi, cộng đồng. Cộng lại phải đúng 100%.",
+        "Nhân ra tiền từng phần rồi viết lý do."
+       ],
+       "mau": "Lợi nhuận đem chia là …… Tích lũy ……% là …… Thưởng ……% là …… Phúc lợi ……% là …… Cộng đồng ……% là …… Lý do là ……",
+       "vd": "Lợi nhuận đem chia là 10 triệu (giả định). Tích lũy 50% là 5 triệu. Thưởng 25% là 2,5 triệu. Phúc lợi 15% là 1,5 triệu. Cộng đồng 10% là 1 triệu. Cộng lại đủ 10 triệu. Tiệm mới mở nên phần tích lũy lớn nhất."
+      },
+      {
+       "lam": [
+        "Chọn một chủ đề gần công ty như lương tối thiểu, bảo hiểm xã hội, thuế, an toàn thực phẩm.",
+        "Tra trên trang của cơ quan nhà nước, chép tên văn bản, ngày xem, và xem còn hiệu lực không.",
+        "Trả lời văn bản này bảo vệ ai và yêu cầu ai làm gì."
+       ],
+       "mau": "Quy định …… (nguồn ……, xem ngày ……) yêu cầu …… Quy định này điều hòa lợi ích giữa …… và ……",
+       "vd": "Em chọn chủ đề lương tối thiểu, tự tra văn bản đang có hiệu lực rồi chép tên. Loại quy định này điều hòa lợi ích giữa người lao động và người sử dụng lao động, vì đặt ra mức lương mà công ty không được trả thấp hơn."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 là sơ đồ năm bên, có nét liền, nét đứt và chú thích.",
+      "Trang 2 là quy chế chia lợi nhuận dạng bảng bốn dòng, rồi đến quy định của nhà nước."
+     ],
+     "loi": [
+      "Bốn tỷ lệ cộng lại không đủ hoặc vượt 100%.",
+      "Tính tiền lương hằng tháng vào phần chia lợi nhuận. Lương là chi phí, đã trả trước rồi.",
+      "Ghi tên luật theo trí nhớ mà không tra."
+     ],
+     "kiem": [
+      "Sơ đồ đủ năm bên",
+      "Có một điểm thống nhất và một điểm mâu thuẫn",
+      "Bốn tỷ lệ cộng đúng 100% và có số tiền",
+      "Quy định có nguồn, ngày xem"
+     ]
+    }
    },
    "tom_tat": {
     "doan": "Việt Nam phát triển kinh tế thị trường định hướng xã hội chủ nghĩa, vận hành theo quy luật thị trường và có sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo. Thể chế cần tiếp tục hoàn thiện vì còn chưa đồng bộ, chưa đầy đủ và kém hiệu lực, hiệu quả. Các quan hệ lợi ích kinh tế vừa thống nhất vừa mâu thuẫn, Nhà nước có vai trò bảo đảm hài hòa.",
@@ -612,7 +998,69 @@
      "Người lao động ở khâu đó sẽ ra sao? Lập kế hoạch đào tạo hoặc chuyển việc.",
      "Nêu một rủi ro khi đưa công nghệ vào và cách phòng ngừa."
     ],
-    "san_pham": "Sơ đồ quy trình trước và sau khi thay đổi, kèm phép tính, 1 đến 2 trang giấy."
+    "san_pham": "Sơ đồ quy trình trước và sau khi thay đổi, kèm phép tính, 1 đến 2 trang giấy.",
+    "hd": {
+     "tg": "60 phút, có máy tính bỏ túi",
+     "hieu": [
+      "Cơ giới hóa là dùng máy thay sức người. Số hóa là dùng phần mềm, dữ liệu để làm và quản lý.",
+      "Hiện đại hóa không phải là mua thứ đắt nhất, mà là chọn đúng khâu để năng suất tăng.",
+      "Công nghệ thay đổi thì cách tổ chức và người lao động cũng phải thay đổi theo."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Viết các khâu theo thứ tự, ít nhất năm ô, nối bằng mũi tên.",
+        "Dưới mỗi ô ghi chữ Tay, Máy hoặc Phần mềm.",
+        "Ghi số phút hoặc số giờ mỗi khâu. Khâu tốn nhất thì tô đậm."
+       ],
+       "mau": "…… (……) → …… (……) → …… (……) → …… (……) → …… (……). Khâu tốn thời gian nhất là ……",
+       "vd": "Nhận hàng (tay) → nhào bột (tay) → nướng (máy) → kẹp nhân, gói (tay) → bán và thu tiền (tay). Khâu tốn thời gian nhất là nhào bột, mỗi ngày 2,5 giờ."
+      },
+      {
+       "lam": [
+        "Chọn khâu tô đậm, ghi loại máy hoặc phần mềm và giá giả định.",
+        "Tính số giờ tiết kiệm một tháng rồi nhân với tiền công một giờ.",
+        "Trừ chi phí tăng thêm như điện, bảo trì.",
+        "Lấy giá máy chia cho số còn lại, ra số tháng thu lại vốn."
+       ],
+       "mau": "Giá …… là …… Mỗi tháng tiết kiệm …… giờ × …… = …… Trừ chi phí thêm …… còn …… Số tháng thu lại vốn = …… : …… = ……",
+       "vd": "Máy nhào bột giá 12 triệu (giả định). Mỗi ngày bớt 2 giờ, một tháng 30 ngày là 60 giờ, nhân 25.000 đồng là 1,5 triệu. Trừ điện và bảo trì 0,3 triệu còn 1,2 triệu. Số tháng thu lại vốn = 12 : 1,2 = 10 tháng."
+      },
+      {
+       "lam": [
+        "Gọi tên vị trí đang làm khâu đó.",
+        "Chọn một trong hai hướng là học để dùng máy, hoặc chuyển sang việc khác.",
+        "Viết kế hoạch gồm học gì, ai dạy, bao lâu, lương trong lúc học."
+       ],
+       "mau": "Người làm …… sẽ …… Người đó học …… trong ……, do …… dạy, lương ……",
+       "vd": "Thợ nhào bột sẽ chuyển sang vận hành máy và làm nhân mới. Người đó học dùng máy trong ba buổi, do nơi bán máy hướng dẫn, vẫn hưởng đủ lương trong lúc học."
+      },
+      {
+       "lam": [
+        "Hỏi câu này. Nếu máy hoặc phần mềm hỏng lúc đông khách thì sao?",
+        "Nghĩ thêm về an toàn, lộ dữ liệu, tốn tiền sửa.",
+        "Chọn một rủi ro, viết cách phòng trước khi nó xảy ra."
+       ],
+       "mau": "Rủi ro là …… Công ty phòng ngừa bằng …… Nếu vẫn xảy ra thì ……",
+       "vd": "Rủi ro là máy hỏng lúc sáng sớm. Tiệm phòng ngừa bằng bảo trì mỗi tháng và nhào sẵn một phần từ tối. Nếu vẫn xảy ra thì hai người cùng nhào tay, bán bớt một loại bánh."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 vẽ hai sơ đồ, trên là trước khi thay đổi, dưới là sau khi thay đổi, tô đậm khâu đã đổi.",
+      "Trang 2 ghi phép tính thu hồi vốn, kế hoạch cho người lao động và rủi ro."
+     ],
+     "loi": [
+      "Quên trừ tiền điện, bảo trì khi tính tiết kiệm.",
+      "Tính tiền tiết kiệm nhưng số giờ dôi ra không dùng vào việc gì. Phải nói người đó chuyển sang làm gì.",
+      "Cho người lao động nghỉ việc mà không có kế hoạch nào."
+     ],
+     "kiem": [
+      "Quy trình có ít nhất năm khâu",
+      "Phép tính ra số tháng, có chữ giả định",
+      "Có kế hoạch cho người lao động",
+      "Rủi ro có cách phòng trước"
+     ]
+    }
    },
    "tom_tat": {
     "doan": "Nhân loại đã trải qua ba cuộc cách mạng công nghiệp và đang ở cuộc thứ tư. Mỗi cuộc cách mạng thúc đẩy lực lượng sản xuất, hoàn thiện quan hệ sản xuất và đổi mới quản trị. Việt Nam thực hiện công nghiệp hóa, hiện đại hóa theo định hướng xã hội chủ nghĩa, gắn với kinh tế tri thức, trong kinh tế thị trường và hội nhập quốc tế.",
@@ -679,7 +1127,70 @@
      "Giả định 60% doanh thu đến từ thị trường đó và đơn hàng giảm một phần tư. Tính phần doanh thu bị mất và đề xuất cách giảm phụ thuộc.",
      "Xếp tám bài tập thành một hồ sơ. Viết trang mở đầu nói rõ em đã thay đổi quyết định nào nhờ kiến thức môn học."
     ],
-    "san_pham": "Bài tập 8 và hồ sơ tổng kết đủ tám bài, dùng để ôn tập ở tuần 10."
+    "san_pham": "Bài tập 8 và hồ sơ tổng kết đủ tám bài, dùng để ôn tập ở tuần 10.",
+    "hd": {
+     "tg": "90 phút, để sẵn 7 bài trước trên bàn",
+     "hieu": [
+      "Hội nhập giúp có thêm thị trường, vốn, công nghệ, nhưng cũng thêm đối thủ và dễ bị phụ thuộc.",
+      "Chuỗi cung ứng là đường đi của sản phẩm từ nguyên liệu đến tay khách.",
+      "Độc lập, tự chủ không phải là đóng cửa, mà là có nhiều lựa chọn để không ai ép được mình."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Viết từng khâu từ nguyên liệu đến khách, nối bằng mũi tên.",
+        "Xem bao bì hoặc tra mạng để biết thứ nào đến từ nước ngoài. Đánh dấu sao.",
+        "Ghi một nơi thay thế cho khâu có dấu sao."
+       ],
+       "mau": "…… → …… → …… → …… → …… Khâu phụ thuộc nước ngoài là …… Nguồn thay thế là ……",
+       "vd": "Lúa mì* → xưởng bột → tiệm bánh → ứng dụng giao hàng → khách. Khâu phụ thuộc nước ngoài là lúa mì, em kiểm tra lại trên bao bột. Nguồn thay thế là mua bột của hai xưởng nhập lúa mì từ các nước khác nhau, và thử trộn một phần bột gạo."
+      },
+      {
+       "lam": [
+        "Chọn một nước và hình dung khách ở đó mua gì của mình.",
+        "Tìm hai cơ hội và hai rào cản về thuế, tiêu chuẩn, vận chuyển, thói quen.",
+        "Mỗi thông tin có thật ghi nguồn và ngày xem."
+       ],
+       "mau": "Thị trường …… có cơ hội là …… và …… Rào cản là …… và …… Nguồn ……, xem ngày ……",
+       "vd": "Tiệm muốn bán bánh mì sấy sang một nước châu Á. Cơ hội có thể là khách thích đồ ăn nhẹ và có cộng đồng người Việt. Rào cản có thể là tiêu chuẩn thực phẩm và phí gửi hàng. Đây mới là dự đoán, em phải tra và ghi nguồn cho từng ý."
+      },
+      {
+       "lam": [
+        "Lấy doanh thu một tháng nhân 60%, ra phần từ thị trường đó.",
+        "Lấy phần đó nhân 25%, ra số tiền bị mất.",
+        "Lấy số bị mất chia tổng doanh thu để biết mất bao nhiêu phần trăm.",
+        "Viết hai cách để lần sau mất ít hơn."
+       ],
+       "mau": "Phần từ thị trường đó = …… × 60% = …… Bị mất = …… × 25% = ……, bằng ……% tổng doanh thu. Để giảm phụ thuộc, công ty …… và ……",
+       "vd": "Doanh thu 70 triệu (giả định). Phần từ thị trường đó = 70 × 60% = 42 triệu. Bị mất = 42 × 25% = 10,5 triệu, bằng 15% tổng doanh thu. Để giảm phụ thuộc, tiệm đặt mức không quá 30% doanh thu từ một thị trường và giữ khách quen gần trường."
+      },
+      {
+       "lam": [
+        "Xếp tám bài theo thứ tự, đánh số trang.",
+        "Mỗi bài viết một dòng ghi quyết định chính.",
+        "Chọn một quyết định đã đổi. Viết trước đây nghĩ gì, nhờ kiến thức nào, nay làm thế nào."
+       ],
+       "mau": "Ở Bài tập ……, em từng …… Nhờ học về ……, em đổi thành …… vì ……",
+       "vd": "Ở Bài tập 1, em từng nghĩ làm càng kỹ, càng lâu thì bán càng đắt. Nhờ học về thời gian lao động xã hội cần thiết, em đổi thành tìm cách làm nhanh hơn mà vẫn ngon, vì thị trường không trả tiền cho phần chậm hơn mức chung."
+      }
+     ],
+     "trinh_bay": [
+      "Bài tập 8 gồm một trang sơ đồ chuỗi cung ứng và một trang phép tính.",
+      "Hồ sơ gồm trang mở đầu, mục lục tám dòng, rồi đủ tám bài theo thứ tự. Bài nào thiếu thì ghi là chưa có."
+     ],
+     "loi": [
+      "Lấy 25% của cả doanh thu. Chỉ phần đến từ thị trường đó bị giảm.",
+      "Hiểu tự chủ là không mua, không bán với nước ngoài.",
+      "Trang mở đầu chỉ kể đã làm tám bài, không nói đã thay đổi điều gì."
+     ],
+     "kiem": [
+      "Chuỗi cung ứng có dấu sao và nguồn thay thế",
+      "Hai cơ hội, hai rào cản, có nguồn",
+      "Phép tính đủ ba bước",
+      "Trang mở đầu nêu một quyết định đã đổi",
+      "Mục lục đủ tám dòng"
+     ]
+    }
    },
    "tom_tat": {
     "doan": "Hội nhập kinh tế quốc tế là xu thế khách quan trong toàn cầu hóa và là phương thức phát triển phổ biến của các nước. Hội nhập mở rộng thị trường, đem lại vốn và công nghệ, đồng thời tạo ra cạnh tranh gay gắt và nguy cơ phụ thuộc. Việt Nam hội nhập sâu trên nền tảng một nền kinh tế độc lập, tự chủ.",
