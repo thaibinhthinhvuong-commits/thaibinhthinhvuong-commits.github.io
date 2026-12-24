@@ -159,7 +159,7 @@
   .case { background:var(--right-bg); padding:16px; } .case h3 { margin:0 0 8px; } .case p:last-child { margin:0; font-weight:500; }
   .src { padding-left:20px; font-size:.9rem; line-height:1.5; margin:0; } .src li { margin:0 0 6px; } .src a { color:var(--ink); }
   .tt { background:var(--paper); padding:14px 16px; margin:0 0 12px; } .step .tt h4, .step .bt h4 { font-size:.9rem; margin:0 0 6px; color:var(--right); }
-  .hd { margin:8px 0 12px; font-family:var(--sans); font-size:.95rem; } .hd summary { cursor:pointer; font-weight:600; color:var(--right); padding:8px 0; min-height:40px; } .hd ol, .hd ul { font-family:var(--sans); margin:0 0 8px; padding-left:22px; } .bt .hd ol li, .hd ul li { margin:0 0 6px; } .hd p { margin:0 0 8px; white-space:pre-line; } .sodo figure { margin:0 0 14px; } .sodo img { display:block; width:100%; max-width:480px; height:auto; border:1px solid var(--line, #D9DCD6); } .sodo figcaption { font-size:.88rem; color:var(--ink-soft); margin-top:6px; } .sodo .hn { font-weight:700; margin:12px 0 6px; } .hd .hn { font-weight:700; margin-top:12px; } .hd .mau { border:1px dashed currentColor; border-radius:8px; padding:10px 12px; line-height:1.8; } .kt { display:flex; gap:10px; align-items:flex-start; padding:8px 0; min-height:40px; } .kt input { width:20px; height:20px; flex:none; margin-top:2px; }
+  .hd { margin:8px 0 12px; font-family:var(--sans); font-size:.95rem; } .hd summary { cursor:pointer; font-weight:600; color:var(--right); padding:8px 0; min-height:40px; } .hd ol, .hd ul { font-family:var(--sans); margin:0 0 8px; padding-left:22px; } .bt .hd ol li, .hd ul li { margin:0 0 6px; } .hd p { margin:0 0 8px; white-space:pre-line; } .sodo figure { margin:0 0 14px; } .sodo img { display:block; width:100%; max-width:480px; height:auto; border:1px solid var(--line, #D9DCD6); } .sodo figcaption { font-size:.88rem; color:var(--ink-soft); margin-top:6px; } .ttb .hd { background:var(--card); padding:4px 16px; margin:0 0 6px; } .ttb .hd ol li { margin:0 0 7px; line-height:1.5; } .cc { color:var(--ink-soft); font-size:.88rem; line-height:1.45; } .sodo .hn { font-weight:700; margin:12px 0 6px; } .hd .hn { font-weight:700; margin-top:12px; } .hd .mau { border:1px dashed currentColor; border-radius:8px; padding:10px 12px; line-height:1.8; } .kt { display:flex; gap:10px; align-items:flex-start; padding:8px 0; min-height:40px; } .kt input { width:20px; height:20px; flex:none; margin-top:2px; }
   .tim { width:100%; box-sizing:border-box; font:inherit; font-size:16px; padding:14px; border:2px solid var(--ink); border-radius:0; background:#fff; color:inherit; margin:0 0 12px; } .cs { text-align:left; margin:18px 0; } .cs summary { cursor:pointer; font-weight:600; padding:10px 0; min-height:40px; } .cs .cau { background:#fff; padding:14px 16px; margin:0 0 10px; border-left:5px solid var(--accent); } .cs p { margin:6px 0 0; } .cs .dung { color:var(--right); font-weight:600; }
   .tt details { margin-top:10px; } .tt summary { cursor:pointer; font-weight:600; font-size:.92rem; padding:8px 0; min-height:40px; } .tt dt { font-weight:600; margin-top:8px; } .tt dd { margin:2px 0 0; font-family:var(--serif); line-height:1.55; } .tt dl { margin:10px 0 0; }
   .step .bt h4 { margin-top:14px; } .step .bt h4:first-child { margin-top:0; } .bt ol { margin:0; padding-left:22px; font-family:var(--serif); line-height:1.55; } .bt ol li { margin:0 0 8px; } .step .bt .ten { font-family:var(--sans); font-weight:700; font-size:1.05rem; margin:0 0 10px; }
@@ -275,6 +275,7 @@ async function viewHoc() {
       ${chips}
       ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi${soTiet(currentCourse) || ' học'}</small></button>` : ''}
       ${(DATA.tuan[currentCourse] || {}).chuoi_bt ? `<button class="row" style="--c:var(--accent)" data-n="cong-ty">${(xs => `${esc(DATA.tuan[currentCourse].chuoi_bt.ten)}, chuỗi ${xs.length} bài tập<small>Bài tập cá nhân hệ số 2, từ tuần ${xs[0].so} đến tuần ${xs.at(-1).so}</small>`)(ws.filter(w => w.bt))}</button>` : ''}
+ ${ws.some(w => w.thuyet_trinh) ? `<button class="row" style="--c:var(--accent)" data-n="thuyet-trinh">Soạn bài thuyết trình nhóm<small>Tám bước, khung slide mẫu, bảng kiểm và lịch của từng nhóm</small></button>` : ''}
       ${ws.length ? `<div class="seg" role="group" aria-label="Cách xem"><button data-k="tuan" aria-pressed="${!!theoTuan}">Theo tuần</button><button data-k="bai" aria-pressed="${!theoTuan}">Theo ${currentCourse === 'qtkd' ? 'chương' : 'bài'}</button></div>` : ''}
       ${theoTuan ? ws.map(w => { const cur = w.tu && now >= w.tu && now <= w.den, d = (p.tuan || {})[maTuan(currentCourse, w.so)];
         return `<button class="row ${cur ? 'now' : ''}" style="--c:${d ? 'var(--right)' : esc((DATA.courses.find(x => x.id === currentCourse) || {}).color || '#1E7C74')}" data-w="${maTuan(currentCourse, w.so)}"><span class="wk"><span>Tuần ${w.so}${cur ? ', tuần này' : ''}</span>${w.tu ? `<span>${dm(w.tu)} – ${dm(w.den)}</span>` : ''}</span>${esc(w.tieu_de)}<small>${esc(w.bai)}${w.nhom ? `. Nhóm ${w.nhom} thuyết trình` : ''}${d ? '. Đã xong' : ''}</small></button>`; }).join('') : cacBai(currentCourse).map(l => { if (l.nc) { const d = l.nc.filter(x => (p.cd || {})[x.id]).length;
@@ -282,7 +283,7 @@ async function viewHoc() {
         const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
         return `${dauPhan(currentCourse, l.code)}<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${ss.length ? `${ss.map(s => esc(s.code)).join(' · ')}. Đã học ${d} trên ${ss.length} mục` : 'Nội dung đang được cập nhật'}</small>${ss.length ? `<div class="meter"><i style="width:${(d / ss.length) * 100}%"></i></div>` : ''}</button>`; }).join('') || '<p class="lead">Môn này chưa có bài.</p>'}`;
     bindChips(render);
-    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.n ? (b.dataset.n === 'cong-ty' ? `#/cong-ty/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
+    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.n ? (b.dataset.n === 'cong-ty' || b.dataset.n === 'thuyet-trinh' ? `#/${b.dataset.n}/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
     document.querySelectorAll('.seg button').forEach(b => b.onclick = () => { kieuXem = b.dataset.k; try { localStorage.setItem('kieuxem', kieuXem); } catch {} render(); });
     document.getElementById('motim').onclick = () => { location.hash = '#/tim'; };
     if (deferredInstall) showInstall();
@@ -323,6 +324,29 @@ async function viewChuoi(ma) {
   $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
 }
 
+// HỌC: hướng dẫn soạn bài thuyết trình nhóm, dùng chung cho các môn có lịch thuyết trình
+let TTRINH = null;
+const layTT = async () => { if (!TTRINH) { const r = await fetch('thuyet-trinh.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('Không tải được hướng dẫn thuyết trình'); TTRINH = await r.json(); } return TTRINH; };
+async function viewThuyetTrinh(ma) {
+  tab('hoc'); progress(0, null); header('Soạn bài thuyết trình', { label: 'Học', to: '#/' });
+  let d; try { await data(); d = await layTT(); } catch (e) { return showError(e); }
+  const mon = ma && weeksOf(ma).length ? ma : currentCourse, c = DATA.courses.find(x => x.id === mon) || {}, nhom = weeksOf(mon).filter(w => w.thuyet_trinh);
+  if (ma && weeksOf(ma).length) { currentCourse = mon; try { localStorage.setItem('mon', mon); } catch {} }
+  const li = xs => xs.map(x => `<li>${esc(x)}</li>`).join('');
+  $view.innerHTML = `<h1>Soạn bài thuyết trình nhóm</h1><p class="lead">${esc(d.mo)}</p>
+    <div class="les"><h2 class="ph">Năm điều cần nhớ</h2><ul>${li(d.nho)}</ul></div>
+    <h1>Lịch làm việc của nhóm</h1><ol class="rules">${d.lich.map(([a, b]) => `<li><b>${esc(a)}</b><small>${esc(b)}</small></li>`).join('')}</ol>
+    <h1>Tám bước, cầm tay chỉ việc</h1><p class="lead">${esc(d.vi_du)}</p>
+    <div class="ttb">${d.buoc.map((b, i) => `<details class="hd"${i ? '' : ' open'}><summary>Bước ${i + 1}. ${esc(b.ten)}</summary><ol>${li(b.lam)}</ol>${i === 4 ? `<div class="sodo">${d.hinh.map(x => `<figure><img src="${esc(x.src)}" alt="${esc(x.alt)}" width="400" height="225" loading="lazy"><figcaption>${esc(x.chu)}</figcaption></figure>`).join('')}</div>` : ''}<p class="hn">Chép mẫu này rồi điền</p><p class="mau">${esc(b.mau)}</p><p class="hn">Ví dụ</p><p>${esc(b.vd)}</p><p class="cc">Căn cứ. ${esc(b.can_cu)}.</p></details>`).join('')}</div>
+    <h1>Khung slide mẫu</h1><p class="lead">${esc(d.khung_ghi)}</p><ol class="rules">${d.khung.map(([a, b, k]) => `<li><b>${esc(a)}. ${esc(b)}</b><span class="pt">${k === '0' ? '' : `${esc(k)} phút`}</span></li>`).join('')}</ol>
+    <h1>Tự soát theo năm tiêu chí</h1><p class="lead">${esc(d.tieu_chi_ghi)}</p><ol class="rules">${d.tieu_chi.map(([a, b, k]) => `<li><b>${esc(a)}</b><small>Đạt khi ${esc(b[0].toLowerCase() + b.slice(1))}.</small><small>Chưa đạt khi ${esc(k[0].toLowerCase() + k.slice(1))}.</small></li>`).join('')}</ol>
+    <h1>Bảng kiểm trước khi trình bày</h1><div class="les">${d.kiem.map(k => `<label class="kt"><input type="checkbox"> <span>${esc(k)}</span></label>`).join('')}</div>
+    ${nhom.length ? `<h1>Lịch thuyết trình, ${esc(c.title)}</h1>${nhom.map(w => `<button class="row" style="--c:${esc(c.color || '#1E7C74')}" data-go="#/tuan/${maTuan(mon, w.so)}"><span class="wk"><span>Nhóm ${w.nhom}</span><span>Tuần ${w.so}</span></span>${esc(w.thuyet_trinh)}</button>`).join('')}` : ''}
+    <h1>Nguồn tham khảo</h1><div class="les"><ul>${d.nguon.map(([a, b]) => `<li>${esc(a)} <a href="${esc(b)}" target="_blank" rel="noopener" style="overflow-wrap:anywhere">${esc(b)}</a></li>`).join('')}</ul><p class="cc">${esc(d.nguon_ghi)}</p></div>`;
+  window.scrollTo(0, 0);
+  $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
+}
+
 // HỌC: trang một tuần, theo trình tự buổi học của môn (TIET)
 async function viewTuan(ma) {
   tab('hoc'); progress(0, null);
@@ -339,18 +363,19 @@ async function viewTuan(ma) {
   const nopBai = () => chuoi.form ? `<a class="btn small" style="text-decoration:none" href="${esc(chuoi.form)}" target="_blank" rel="noopener">Nộp bài qua Google Form</a>` : '';
   const hd = w.bt && w.bt.hd;
   const baiTap = w.bt ? `<div class="bt"><p class="ten">Bài tập ${w.bt.so}. ${esc(w.bt.ten)}</p><h4>Kiến thức vận dụng</h4><p>${esc(w.bt.kien_thuc)}</p><h4>Việc cần làm</h4>${hd ? `<details class="hd"><summary>Đọc trước khi làm, ${esc(hd.tg)}</summary><p class="hn">Hiểu nhanh</p>${li(hd.hieu)}<p class="hn">Cách làm mọi bài</p><ol>${chuoi.hd.sau_buoc.map(x => `<li>${esc(x)}</li>`).join('')}</ol><p class="hn">Công ty dùng làm ví dụ</p><p>${esc(chuoi.hd.cong_ty_mau)}</p>${li(chuoi.hd.luu_y)}</details>` : ''}<ol class="viec">${w.bt.viec.map((x, i) => `<li>${esc(x)}${hd ? `<details class="hd"><summary>Hướng dẫn từng bước</summary><ol>${hd.buoc[i].lam.map(k => `<li>${esc(k)}</li>`).join('')}</ol><p class="hn">Chép mẫu này rồi điền</p><p class="mau">${esc(hd.buoc[i].mau)}</p><p class="hn">Ví dụ</p><p>${esc(hd.buoc[i].vd)}</p></details>` : ''}</li>`).join('')}</ol><h4>Sản phẩm nộp</h4><p>${esc(w.bt.san_pham)}</p>${hd && hd.so_do ? `<div class="sodo"><h4>${esc(hd.so_do.ten)}</h4>${hd.so_do.hinh.map(x => `<figure><img src="${esc(x.src)}" alt="${esc(x.alt)}" width="400" height="372" loading="lazy"><figcaption>${esc(x.chu)}</figcaption></figure>`).join('')}<p class="hn">Cách vẽ</p><ol>${hd.so_do.buoc.map(k => `<li>${esc(k)}</li>`).join('')}</ol></div>` : ''}${hd ? `<details class="hd"><summary>Trình bày lên giấy và tự kiểm tra</summary><p class="hn">Trình bày</p>${li(hd.trinh_bay)}<p class="hn">Lỗi hay gặp</p>${li(hd.loi)}<p class="hn">Tự kiểm tra trước khi nộp</p>${hd.kiem.map(k => `<label class="kt"><input type="checkbox"> <span>${esc(k)}</span></label>`).join('')}</details>` : ''}<p class="meta">Làm trên giấy cá nhân, chụp ảnh rồi nộp qua Google Form.${chuoi.form ? '' : ' Giảng viên gửi đường dẫn trong giờ học.'}</p><div class="tools">${nopBai()}<button class="btn ghost small" data-go="#/cong-ty/${mon}">Xem cả chuỗi ${ws.filter(k => k.bt).length} bài</button></div></div>` : '';
+  const nutTT = `<div class="tools"><button class="btn ghost small" data-go="#/thuyet-trinh/${mon}">Hướng dẫn soạn bài thuyết trình</button></div>`;
   const step = (n, t, body) => `<li class="step"><h3><span class="n">${n}</span><span>${t}</span></h3>${body}</li>`;
   const soBai = l => esc(l.title.split('.')[0]);
   const cd = cds(x => x.mon === mon && x.tuan === w.so);
   const moi = !!DATA.tuan[mon].buoi_hoc, nua = Math.ceil(w.bai_moi.length / 2); // môn có buoi_hoc: bài mới chia hai phần, trắc nghiệm ở tiết 4–5
   const post = [];
-  if (!moi && w.thuyet_trinh) post.push([`Nhóm ${w.nhom} thuyết trình`, `<p class="topic">${esc(w.thuyet_trinh)}</p><p class="meta">Chủ đề gợi ý. Cả lớp đặt câu hỏi và góp ý sau phần trình bày.</p>`]);
+  if (!moi && w.thuyet_trinh) post.push([`Nhóm ${w.nhom} thuyết trình`, `<p class="topic">${esc(w.thuyet_trinh)}</p><p class="meta">Chủ đề gợi ý. Cả lớp đặt câu hỏi và góp ý sau phần trình bày.</p>${nutTT}`]);
   const sau = ws.find(x => x.so === w.so + 1);
-  if (!moi) post.push([w.so === 1 ? 'Chia nhóm và bài tập nhóm' : 'Bài tập nhóm', `<p>${esc(w.bai_tap_nhom)}</p>${sau && sau.nhom ? `<p class="meta">Tuần sau Nhóm ${sau.nhom} thuyết trình: ${esc(sau.thuyet_trinh)}.</p>` : ''}`]);
+  if (!moi) post.push([w.so === 1 ? 'Chia nhóm và bài tập nhóm' : 'Bài tập nhóm', `<p>${esc(w.bai_tap_nhom)}</p>${sau && sau.nhom ? `<p class="meta">Tuần sau Nhóm ${sau.nhom} thuyết trình: ${esc(sau.thuyet_trinh)}.</p>${w.thuyet_trinh ? '' : nutTT}` : ''}`]);
   if (!moi) post.push(['Điểm danh', `<p>Giảng viên điểm danh trong tiết ${T.sau}.</p>`]);
   const TEST = `<p>Bài test ${esc(w.test.ma)}, ${w.test.so_cau ? `${w.test.so_cau} câu trắc nghiệm, ` : ''}lấy điểm hệ số 1.</p>${w.test.link ? `<div class="tools"><a class="btn small" style="text-decoration:none" href="${esc(w.test.link)}" target="_blank" rel="noopener">Mở bài test ${esc(w.test.ma)}</a></div>` : '<p class="meta">Giảng viên gửi đường dẫn của từng lớp trong giờ học.</p>'}<p class="meta">Ghi đúng 8 chữ số MSSV, cách ra, rồi họ tên có dấu.</p>`;
   if (moi) {
-    post.push([w.thuyet_trinh ? `Nhóm ${w.nhom} thuyết trình, điểm hệ số 2` : w.so === 1 ? 'Chia nhóm và bài tập nhóm' : 'Bài tập nhóm', `${w.thuyet_trinh ? `<p class="topic">${esc(w.thuyet_trinh)}</p><p class="meta">Chủ đề gợi ý. Cả lớp đặt câu hỏi và góp ý sau phần trình bày.</p><p style="margin-top:10px">Bài tập nhóm. ${esc(w.bai_tap_nhom)}</p>` : `<p>${esc(w.bai_tap_nhom)}</p>`}${sau && sau.nhom ? `<p class="meta">Tuần sau Nhóm ${sau.nhom} thuyết trình: ${esc(sau.thuyet_trinh)}.</p>` : ''}`]);
+    post.push([w.thuyet_trinh ? `Nhóm ${w.nhom} thuyết trình, điểm hệ số 2` : w.so === 1 ? 'Chia nhóm và bài tập nhóm' : 'Bài tập nhóm', `${w.thuyet_trinh ? `<p class="topic">${esc(w.thuyet_trinh)}</p><p class="meta">Chủ đề gợi ý. Cả lớp đặt câu hỏi và góp ý sau phần trình bày.</p>${nutTT}<p style="margin-top:10px">Bài tập nhóm. ${esc(w.bai_tap_nhom)}</p>` : `<p>${esc(w.bai_tap_nhom)}</p>`}${sau && sau.nhom ? `<p class="meta">Tuần sau Nhóm ${sau.nhom} thuyết trình: ${esc(sau.thuyet_trinh)}.</p>${w.thuyet_trinh ? '' : nutTT}` : ''}`]);
     post.push([w.so === ws.length ? 'Hệ thống hóa kiến thức, phần 2' : 'Giới thiệu nội dung, phần 2', li(w.bai_moi.slice(nua))]);
     post.push(['Làm bài trắc nghiệm, điểm hệ số 1', TEST]);
   }
@@ -583,18 +608,19 @@ function khoTim() {
   DATA.sections.forEach(s => bai[s.lesson_id] && them('Mục', `${s.code}. ${s.title}`, '', `#/bai/${s.lesson_id}`, bai[s.lesson_id].course_id, (s.key_points || []).join(' ')));
   DATA.cards.forEach(c => bai[c.lesson_id] && them('Thuật ngữ', c.term, c.definition, `#/bai/${c.lesson_id}`, bai[c.lesson_id].course_id));
   Object.values(DATA.tuan).forEach(t => (t.tuan || []).forEach(w => them(w.bt ? `Tuần ${w.so}, Bài tập ${w.bt.so}` : `Tuần ${w.so}`, w.bt ? `${w.tieu_de}. ${w.bt.ten}` : w.tieu_de, '', `#/tuan/${maTuan(t.course_id, w.so)}`, t.course_id, [...(w.bai_moi || []), w.van_dung, w.thuyet_trinh, ...(w.bt ? w.bt.viec : [])].join(' '))));
+  if (TTRINH) TTRINH.buoc.forEach((b, i) => them('Soạn bài thuyết trình', `Bước ${i + 1}. ${b.ten}`, '', '#/thuyet-trinh', '', b.lam.join(' ')));
   cds(() => true).forEach(x => them('Chuyên đề nâng cao', x.ten, x.hoi, `#/cd/${x.id}`, x.mon));
   return KHO = xs;
 }
 async function viewTim() {
   tab('hoc'); header('Tìm kiếm', { label: 'Học', to: '#/' }); progress(0, null);
-  try { await data(); } catch (e) { return showError(e); }
+  try { await data(); await layTT().catch(() => null); } catch (e) { return showError(e); }
   $view.innerHTML = `<h1>Tìm trong tất cả các môn</h1><p class="lead">Gõ tên bài, khái niệm hoặc bài tập. Không cần gõ dấu.</p><input class="tim" id="tim" type="search" placeholder="Ví dụ, giá trị thặng dư" aria-label="Từ khóa cần tìm" autocomplete="off" enterkeyhint="search"><div id="kq" aria-live="polite"></div>`;
   const o = document.getElementById('tim'), kq = document.getElementById('kq'); o.value = tuKhoa;
   const ve = () => {
     tuKhoa = o.value; const ws = bo(tuKhoa).split(/\s+/).filter(Boolean), ca = ws.join(' '); if (ca.length < 2) { kq.innerHTML = ''; return; }
     const xs = khoTim().map(x => ({ x, d: x.t.includes(ca) ? 3 : x.n.includes(ca) ? 2 : ws.every(w => x.t.includes(w)) ? 1.5 : ws.every(w => `${x.t} ${x.n}`.includes(w)) ? 1 : 0 })).filter(k => k.d).sort((a, b) => b.d - a.d), top = xs.slice(0, 40);
-    kq.innerHTML = top.length ? `<p class="lead">${xs.length > 40 ? `Có ${xs.length} kết quả, đang hiện 40 kết quả gần nhất` : `${xs.length} kết quả`}</p>${top.map(({ x }) => `<button class="row" style="--c:${esc(x.c.color || '#16213A')}" data-go="${esc(x.go)}"><span class="wk"><span>${esc(x.loai)}</span><span>${esc(x.c.title)}</span></span>${esc(x.ten)}${x.phu ? `<small>${esc(x.phu.length > 140 ? `${x.phu.slice(0, 140)}…` : x.phu)}</small>` : ''}</button>`).join('')}` : '<p class="lead">Không tìm thấy. Thử từ ngắn hơn hoặc từ khác.</p>';
+    kq.innerHTML = top.length ? `<p class="lead">${xs.length > 40 ? `Có ${xs.length} kết quả, đang hiện 40 kết quả gần nhất` : `${xs.length} kết quả`}</p>${top.map(({ x }) => `<button class="row" style="--c:${esc(x.c.color || '#16213A')}" data-go="${esc(x.go)}"><span class="wk"><span>${esc(x.loai)}</span><span>${esc(x.c.title || 'Dùng chung')}</span></span>${esc(x.ten)}${x.phu ? `<small>${esc(x.phu.length > 140 ? `${x.phu.slice(0, 140)}…` : x.phu)}</small>` : ''}</button>`).join('')}` : '<p class="lead">Không tìm thấy. Thử từ ngắn hơn hoặc từ khác.</p>';
     kq.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
   };
   o.oninput = ve; ve(); if (!tuKhoa) o.focus();
@@ -677,6 +703,7 @@ function route() {
   if (h.startsWith('#/the')) return viewTheList();
   if (h.startsWith('#/tien-do')) return viewTienDo();
   if ((m = h.match(/^#\/noi-quy\/([a-z]+)/))) return viewNoiQuy(m[1]);
+  if (h.startsWith('#/thuyet-trinh')) return viewThuyetTrinh((h.match(/^#\/thuyet-trinh\/(\w+)/) || [])[1]);
   if (h.startsWith('#/cong-ty')) return viewChuoi((h.match(/^#\/cong-ty\/(\w+)/) || [])[1]);
   return viewHoc();
 }

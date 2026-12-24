@@ -1,0 +1,287 @@
+{
+ "mo": "Tám bước để nhóm em đi từ đề tài đến buổi trình bày. Làm lần lượt, bước nào cũng có mẫu câu và ví dụ.",
+ "nho": [
+  "Một bài nói trả lời một câu hỏi, có một thông điệp chính.",
+  "Một slide một ý, nói trong khoảng một phút.",
+  "Tiêu đề slide là một câu nói ra kết luận, không phải tên mục.",
+  "Mọi số liệu, hình ảnh, câu trích đều có nguồn ngay trên slide.",
+  "Người nói nhìn người nghe, không đọc slide."
+ ],
+ "lich": [
+  [
+   "Trước 14 ngày",
+   "Nhận đề tài, viết câu hỏi, chia việc (bước 1, 2)"
+  ],
+  [
+   "Trước 10 ngày",
+   "Tìm và ghi nguồn (bước 3)"
+  ],
+  [
+   "Trước 7 ngày",
+   "Chốt thông điệp và dàn ý trên giấy (bước 4)"
+  ],
+  [
+   "Trước 4 ngày",
+   "Làm xong slide và trích dẫn (bước 5, 6)"
+  ],
+  [
+   "Trước 2 ngày",
+   "Tập nói cả nhóm ít nhất hai lần, có bấm giờ (bước 7)"
+  ],
+  [
+   "Trước 1 ngày",
+   "Lưu bản dự phòng, soát bảng kiểm (bước 8)"
+  ]
+ ],
+ "vi_du": "Ví dụ xuyên suốt là đề tài của Nhóm 1, môn Giáo dục chính trị, Quy luật lượng – chất trong học nghề và phát triển doanh nghiệp. Nhóm em thay bằng đề tài của mình.",
+ "buoc": [
+  {
+   "ten": "Biến đề tài thành một câu hỏi",
+   "lam": [
+    "Đọc đề tài, gạch chân khái niệm của môn học và chỗ vận dụng.",
+    "Viết ba câu hỏi bắt đầu bằng Vì sao, Như thế nào hoặc Đến mức nào.",
+    "Chọn câu trả lời được bằng giáo trình và một ví dụ thật. Bỏ câu chỉ trả lời có hoặc không.",
+    "Viết một dòng người nghe là ai và họ đã biết gì."
+   ],
+   "mau": "Đề tài ……\nKhái niệm chính ……\nCâu hỏi của nhóm là vì sao ……?\nNgười nghe là ……, đã biết ……, chưa biết ……",
+   "vd": "Đề tài Quy luật lượng – chất trong học nghề.\nKhái niệm chính là lượng, chất, điểm nút, bước nhảy.\nCâu hỏi của nhóm là vì sao luyện nghề mỗi ngày mà nhiều tháng sau mới thấy giỏi hẳn lên?\nNgười nghe là các bạn cùng lớp, đã học tên quy luật, chưa biết dùng nó để xem việc học của mình.",
+   "can_cu": "Bourne (2007), quy tắc 1, nói cho đúng người nghe"
+  },
+  {
+   "ten": "Chia việc và ghi lại",
+   "lam": [
+    "Cử một nhóm trưởng giữ tiến độ.",
+    "Chia theo phần nội dung, không chia theo kiểu một người làm hết slide.",
+    "Mỗi người tìm nguồn, làm slide và nói phần của mình.",
+    "Ghi bảng phân công, để ở slide cuối."
+   ],
+   "mau": "Họ tên ……, phụ trách phần ……, slide số ……, nói …… phút, hạn xong ngày ……",
+   "vd": "Bạn A phụ trách khái niệm, slide 4 và 5, nói 2 phút, xong trước ngày trình bày 4 ngày.",
+   "can_cu": "Bộ tiêu chí AAC&U khuyên đánh giá riêng từng người nói trong bài của nhóm"
+  },
+  {
+   "ten": "Tìm nguồn và kiểm nguồn",
+   "lam": [
+    "Bắt đầu từ giáo trình. Ghi số trang của khái niệm.",
+    "Tìm thêm ít nhất hai nguồn ngoài giáo trình. Ưu tiên bài báo khoa học, cơ quan thống kê, trang có đuôi gov.vn, tổ chức quốc tế.",
+    "Hỏi bốn câu với mỗi nguồn. Ai viết? Viết năm nào? Số liệu lấy từ đâu? Có nguồn khác nói giống vậy không?",
+    "Ghi ngay vào phiếu nguồn, đừng để đến lúc làm slide.",
+    "Có dùng công cụ AI thì chỉ để gợi ý. Mở nguồn gốc ra đọc rồi mới dùng, vì AI có thể bịa tên sách và số liệu."
+   ],
+   "mau": "Tác giả ……\nNăm ……\nTên bài hoặc tên sách ……\nTrang hoặc đường dẫn ……\nÝ nhóm dùng ……\nDùng ở slide ……",
+   "vd": "Tác giả là Tổng cục Giáo dục nghề nghiệp.\nNăm 2020.\nTên là Tài liệu dạy học môn Giáo dục chính trị, trình độ cao đẳng.\nTrang …… (nhóm mở sách ghi đúng trang).\nÝ dùng là quy luật lượng và chất chỉ ra cách thức của sự phát triển.\nDùng ở slide 4.",
+   "can_cu": "AAC&U, tiêu chí tư liệu hỗ trợ phải phù hợp và đáng tin"
+  },
+  {
+   "ten": "Chốt thông điệp, rồi mới lập dàn ý",
+   "lam": [
+    "Trả lời câu hỏi của nhóm trong một câu. Đó là thông điệp chính.",
+    "Viết ba ý người nghe cần nhớ sau một tuần.",
+    "Xếp bài theo mở, thân, kết. Mở nêu câu hỏi, thân đưa bằng chứng, kết nhắc lại câu trả lời.",
+    "Viết dàn ý ra giấy, mỗi slide một dòng, mỗi dòng là một câu trọn ý.",
+    "Đọc riêng các dòng đó từ trên xuống. Nghe thành câu chuyện thì dàn ý đã ổn."
+   ],
+   "mau": "Thông điệp chính là ……\nBa ý cần nhớ là ……, ……, ……\nSlide 1 nói rằng ……\nSlide 2 nói rằng ……",
+   "vd": "Thông điệp chính là tay nghề chỉ lên bậc mới khi em luyện đủ lượng và dám nhận việc khó hơn đúng lúc.\nBa ý cần nhớ là phải tích lũy đủ, có điểm nút, không đốt cháy giai đoạn.",
+   "can_cu": "Bourne (2007), quy tắc 4 và 5. AAC&U, tiêu chí bố cục và thông điệp trung tâm"
+  },
+  {
+   "ten": "Làm slide theo cách nêu kết luận rồi đưa bằng chứng",
+   "lam": [
+    "Viết tiêu đề là một câu có chủ ngữ, vị ngữ, nói ra kết luận của slide. Dài tối đa hai dòng.",
+    "Bên dưới đặt một bằng chứng nhìn thấy được, như sơ đồ, biểu đồ, ảnh, bảng nhỏ.",
+    "Chữ trên slide chỉ là từ khóa. Giữ không quá sáu thành phần trên một slide.",
+    "Dùng một phông chữ không chân. Tiêu đề từ cỡ 32, nội dung từ cỡ 24 trở lên.",
+    "Chữ đậm trên nền sáng hoặc ngược lại. Không dùng riêng màu đỏ và xanh lá để phân biệt.",
+    "Biểu đồ phải có tên, đơn vị, năm và nguồn. Trục số của biểu đồ cột bắt đầu từ 0.",
+    "Bỏ hiệu ứng bay, xoay và hình trang trí không liên quan."
+   ],
+   "mau": "Tiêu đề (một câu kết luận) ……\nBằng chứng (hình, bảng, số) ……\nTừ khóa ……\nNguồn ……",
+   "vd": "Tiêu đề chưa đạt là Quy luật lượng – chất.\nTiêu đề đạt là Tay nghề chỉ lên bậc khi luyện tập vượt điểm nút.\nBằng chứng là hình bậc thang do nhóm tự vẽ.\nTừ khóa là lượng, điểm nút, bước nhảy.",
+   "can_cu": "Naegle (2021), quy tắc 1 đến 7. Nghiên cứu của Garner và Alley về slide kết luận và bằng chứng. WCAG 2.2 về độ tương phản. Cỡ chữ 24 và 32 là mức gợi ý cho phòng học, không lấy từ các nguồn trên"
+  },
+  {
+   "ten": "Trích dẫn đúng chuẩn APA 7",
+   "lam": [
+    "Ý hoặc số liệu lấy từ đâu thì ghi (Tác giả, năm) ngay trên slide đó.",
+    "Chép nguyên văn thì để trong ngoặc kép và thêm số trang.",
+    "Hình lấy về thì ghi nguồn ngay dưới hình. Hình nhóm tự vẽ thì ghi Nhóm tự vẽ.",
+    "Slide cuối là Tài liệu tham khảo, xếp theo thứ tự chữ cái. Có trên slide thì phải có trong danh sách, và ngược lại.",
+    "Có dùng AI thì ghi rõ dùng công cụ nào, cho việc gì."
+   ],
+   "mau": "Trên slide (Tác giả, năm)\nCâu chép nguyên văn “……” (Tác giả, năm, tr. ……)\nSách. Tác giả. (Năm). Tên sách. Nhà xuất bản.\nBài báo. Tác giả. (Năm). Tên bài. Tên tạp chí, tập(số), trang. Đường dẫn DOI\nTrang web. Tác giả. (Năm, ngày tháng). Tên bài. Tên trang web. Đường dẫn",
+   "vd": "Trên slide ghi (Tổng cục Giáo dục nghề nghiệp, 2020).\nTrong danh sách ghi Tổng cục Giáo dục nghề nghiệp. (2020). Tài liệu dạy học môn Giáo dục chính trị, trình độ cao đẳng.\nBài báo ghi Naegle, K. M. (2021). Ten simple rules for effective presentation slides. PLOS Computational Biology, 17(12), e1009554. https://doi.org/10.1371/journal.pcbi.1009554",
+   "can_cu": "APA Style, ấn bản 7. Tên sách, tên tạp chí, tên trang web được in nghiêng"
+  },
+  {
+   "ten": "Tập nói và bấm giờ",
+   "lam": [
+    "Viết ý chính ra thẻ nhỏ, không viết nguyên văn để đọc.",
+    "Mỗi người tập một mình một lần, rồi cả nhóm tập chung ít nhất hai lần, có bấm giờ.",
+    "Slide nào nói quá một phút thì tách đôi hoặc cắt bớt.",
+    "Quay video một lần. Xem lại mắt nhìn đâu, có nói à, ờ, thì, là nhiều không.",
+    "Tập câu chuyển giữa hai người nói.",
+    "Cho một bạn ngoài nhóm nghe thử, hỏi bạn đó nhớ được gì. Bạn không nói ra được thông điệp thì sửa bài."
+   ],
+   "mau": "Mở đầu. Chào thầy và các bạn. Có bao giờ bạn tự hỏi ……?\nChuyển người. Bạn …… vừa cho thấy ……, bây giờ em nói tiếp về ……\nKết. Nếu chỉ nhớ một điều, xin các bạn nhớ rằng ……",
+   "vd": "Mở đầu. Chào thầy và các bạn. Có bao giờ bạn luyện mãi mà thấy mình dậm chân tại chỗ không?\nKết. Nếu chỉ nhớ một điều, xin các bạn nhớ rằng đủ lượng thì chất mới đổi.",
+   "can_cu": "Bourne (2007), quy tắc 7 và 9. Naegle (2021), quy tắc 9"
+  },
+  {
+   "ten": "Trình bày, trả lời câu hỏi và nộp bài",
+   "lam": [
+    "Lưu hai bản, một bản gốc và một bản PDF. Để một bản trên mạng, một bản trong USB.",
+    "Đến sớm, mở thử slide trên máy của lớp.",
+    "Đứng quay về phía lớp, nói chậm, dừng một nhịp sau ý quan trọng.",
+    "Khi có câu hỏi thì nghe hết, nhắc lại câu hỏi, rồi trả lời ngắn.",
+    "Không biết thì nói thật là nhóm chưa có đủ căn cứ và sẽ tìm thêm. Không đoán.",
+    "Ghi lại góp ý của lớp, sửa slide rồi nộp theo hướng dẫn của giảng viên."
+   ],
+   "mau": "Cảm ơn bạn. Bạn hỏi ……, đúng không? Theo ……, nhóm em cho rằng ……\nPhần này nhóm em chưa có đủ căn cứ. Nhóm sẽ tìm thêm và trả lời bạn vào ……",
+   "vd": "Cảm ơn bạn. Bạn hỏi điểm nút của người học nghề là bao nhiêu giờ, đúng không? Nhóm em chưa tìm được con số có nguồn tin cậy, nên chỉ nói được dấu hiệu là em làm được việc khó hơn mà không cần người kèm.",
+   "can_cu": "Naegle (2021), quy tắc 10. AAC&U, tiêu chí cách trình bày"
+  }
+ ],
+ "hinh": [
+  {
+   "src": "img/tt-slide-chua-dat.svg",
+   "alt": "Slide chưa đạt. Tiêu đề chỉ là Quy luật lượng chất, bên dưới là bảy dòng chữ dài, không có hình và không có nguồn",
+   "chu": "Hình 1. Chưa đạt. Tiêu đề là tên mục, chữ kín slide, không có nguồn"
+  },
+  {
+   "src": "img/tt-slide-dat.svg",
+   "alt": "Slide đạt. Tiêu đề là câu Tay nghề chỉ lên bậc khi luyện tập vượt điểm nút, bên dưới là hình bậc thang có ghi lượng, điểm nút, bước nhảy và nguồn",
+   "chu": "Hình 2. Đạt. Tiêu đề là kết luận, một hình minh họa, có nguồn"
+  }
+ ],
+ "khung_ghi": "Khung này cho bài nói khoảng 10 phút. Thời lượng thật do giảng viên quy định. Dài hơn thì thêm slide bằng chứng, mỗi phút thêm một slide.",
+ "khung": [
+  [
+   "1",
+   "Tên bài, tên nhóm, lớp",
+   "0,5"
+  ],
+  [
+   "2",
+   "Câu hỏi của nhóm và vì sao đáng hỏi",
+   "1"
+  ],
+  [
+   "3",
+   "Câu trả lời ngắn và các phần sẽ nói",
+   "1"
+  ],
+  [
+   "4",
+   "Khái niệm chính theo giáo trình",
+   "1"
+  ],
+  [
+   "5",
+   "Các khái niệm liên hệ với nhau thế nào, bằng sơ đồ",
+   "1"
+  ],
+  [
+   "6",
+   "Bằng chứng thứ nhất",
+   "1"
+  ],
+  [
+   "7",
+   "Bằng chứng thứ hai",
+   "1"
+  ],
+  [
+   "8",
+   "Ý kiến khác hoặc giới hạn của bài",
+   "1"
+  ],
+  [
+   "9",
+   "Vận dụng vào nghề của nhóm",
+   "1"
+  ],
+  [
+   "10",
+   "Kết luận, ba ý cần nhớ",
+   "1"
+  ],
+  [
+   "11",
+   "Một câu hỏi mời lớp thảo luận",
+   "0,5"
+  ],
+  [
+   "12",
+   "Tài liệu tham khảo và bảng phân công, chiếu lúc hỏi đáp",
+   "0"
+  ]
+ ],
+ "tieu_chi_ghi": "Năm tiêu chí theo bộ Oral Communication VALUE của AAC&U, diễn đạt lại cho dễ hiểu. Dùng để nhóm tự soát và góp ý cho nhau. Điểm chính thức do giảng viên chấm.",
+ "tieu_chi": [
+  [
+   "Thông điệp trung tâm",
+   "Nghe xong, bạn ngoài nhóm nói lại được điều chính trong một câu",
+   "Kể nhiều ý mà không rõ nhóm muốn kết luận gì"
+  ],
+  [
+   "Bố cục",
+   "Có mở, thân, kết và câu chuyển giữa các phần",
+   "Vào thẳng khái niệm, hết slide thì dừng"
+  ],
+  [
+   "Tư liệu hỗ trợ",
+   "Có ví dụ, số liệu hoặc trích dẫn từ nguồn tin cậy, gắn đúng ý đang nói",
+   "Số liệu không nguồn, ví dụ không liên quan"
+  ],
+  [
+   "Ngôn ngữ",
+   "Dùng đúng thuật ngữ, giải thích bằng lời dễ hiểu",
+   "Đọc nguyên văn giáo trình, dùng từ mà chính mình không giải thích được"
+  ],
+  [
+   "Cách trình bày",
+   "Nhìn người nghe, giọng rõ, có lên xuống",
+   "Quay lưng về lớp, đọc slide"
+  ]
+ ],
+ "kiem": [
+  "Có một câu hỏi và một câu trả lời",
+  "Mỗi slide một ý, tiêu đề là một câu kết luận",
+  "Khái niệm đúng giáo trình, có số trang",
+  "Có ít nhất hai nguồn ngoài giáo trình",
+  "Số liệu, hình và câu trích đều có nguồn trên slide",
+  "Danh sách tài liệu khớp với nguồn trên slide",
+  "Có một slide nêu ý kiến khác hoặc giới hạn",
+  "Đã tập chung hai lần và đúng giờ",
+  "Có bản PDF dự phòng",
+  "Slide cuối có bảng phân công"
+ ],
+ "nguon": [
+  [
+   "Bourne, P. E. (2007). Ten simple rules for making good oral presentations. PLOS Computational Biology, 3(4), e77.",
+   "https://doi.org/10.1371/journal.pcbi.0030077"
+  ],
+  [
+   "Naegle, K. M. (2021). Ten simple rules for effective presentation slides. PLOS Computational Biology, 17(12), e1009554.",
+   "https://doi.org/10.1371/journal.pcbi.1009554"
+  ],
+  [
+   "Penn State University. Research on slide design, the assertion-evidence approach (Garner, Alley và cộng sự).",
+   "https://writing.engr.psu.edu/research.html"
+  ],
+  [
+   "Association of American Colleges and Universities. Oral Communication VALUE Rubric.",
+   "https://www.brooklyn.cuny.edu/web/off_assessment/AACU_Oral_Communication_VALUE_Rubric.pdf"
+  ],
+  [
+   "American Psychological Association. APA Style, ấn bản 7, ví dụ tài liệu tham khảo.",
+   "https://apastyle.apa.org/style-grammar-guidelines/references/examples"
+  ],
+  [
+   "W3C. Web Content Accessibility Guidelines 2.2, độ tương phản tối thiểu.",
+   "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+  ]
+ ],
+ "nguon_ghi": "Các tài liệu này là hướng dẫn được dùng rộng rãi trong giới học thuật, không phải một tiêu chuẩn bắt buộc. Ví dụ, lịch làm việc và khung phút là phần biên soạn thêm cho lớp học."
+}
