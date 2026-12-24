@@ -98,7 +98,23 @@
     "1 điểm"
    ]
   ],
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSfBs2zuuDnLq0aqLZU3ndv_EygkCWTrevslCXJSZGLeDv3gMA/viewform"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSfBs2zuuDnLq0aqLZU3ndv_EygkCWTrevslCXJSZGLeDv3gMA/viewform",
+  "hd": {
+   "cong_ty_mau": "Tiệm bánh mì Nắng Sớm, công ty giả lập dùng làm ví dụ trong cả 13 bài. Vốn giả định 80 triệu đồng, bốn vị trí gồm quản lý, thợ làm bánh, nhân viên bán hàng, kế toán kiêm mua hàng.",
+   "sau_buoc": [
+    "Lấy một tờ giấy A4. Dòng đầu ghi MSSV, họ tên, lớp. Dòng hai ghi số bài tập và tên công ty của em.",
+    "Từ Bài tập 2, mở lại bài trước, đọc trong 3 phút để nhớ sản phẩm, số người, số vốn. Bài mới dùng đúng các thông tin đó.",
+    "Đọc phần Hiểu nhanh để nắm ý của bài học bằng lời đơn giản.",
+    "Làm lần lượt từng việc. Mỗi việc đọc các bước, xem ví dụ, rồi chép mẫu câu ra giấy và điền phần của công ty em.",
+    "Đánh số 1, 2, 3, 4 đúng theo số của việc. Viết xong một việc thì chừa một dòng trống.",
+    "Dò lại bằng phần Tự kiểm tra, chụp thẳng, đủ sáng, đủ trang rồi nộp qua Google Form."
+   ],
+   "luu_y": [
+    "Ví dụ chỉ để em hiểu cách làm. Công ty của em khác ngành thì câu trả lời phải khác.",
+    "Số tự nghĩ ra thì ghi chữ giả định bên cạnh. Thông tin có thật thì ghi nguồn gồm tên trang, đường dẫn và ngày xem.",
+    "Bí ở đâu thì viết điều em đang nghĩ kèm dấu hỏi rồi hỏi thầy trong giờ. Đừng bỏ trắng."
+   ]
+  }
  },
  "nguon_tom_tat": "Tài liệu dạy học môn Giáo dục chính trị, trình độ cao đẳng (Tổng cục Giáo dục nghề nghiệp, 2020)",
  "tuan": [
@@ -214,7 +230,69 @@
      "Nêu ba điều kiện khách quan khiến công ty của em có thể ra đời lúc này (nhu cầu thị trường, công nghệ, nguồn lao động, chính sách) và hai năng lực chủ quan của người sáng lập.",
      "Chủ nghĩa Mác kế thừa có chọn lọc các học thuyết đi trước. Theo tinh thần đó, em học điều gì và không làm theo điều gì từ công ty tham khảo? Vì sao?"
     ],
-    "san_pham": "Hồ sơ thành lập công ty, 1 đến 2 trang giấy, có sơ đồ bộ máy với ít nhất bốn vị trí việc làm và số vốn giả định."
+    "san_pham": "Hồ sơ thành lập công ty, 1 đến 2 trang giấy, có sơ đồ bộ máy với ít nhất bốn vị trí việc làm và số vốn giả định.",
+    "hd": {
+     "tg": "45 đến 60 phút",
+     "hieu": [
+      "Điều kiện khách quan là những thứ có sẵn bên ngoài, em muốn hay không nó vẫn vậy. Ví dụ khách đang có nhu cầu, công nghệ đã có.",
+      "Nhân tố chủ quan là thứ nằm ở con người, như tài năng, sự quyết tâm.",
+      "Kế thừa có chọn lọc là học cái hay, bỏ cái không hợp, rồi thêm cái mới."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Viết tên ngành em học. Bên dưới viết ba thứ người ta trả tiền cho ngành đó.",
+        "Khoanh một thứ em hiểu rõ nhất. Đó là sản phẩm của công ty.",
+        "Nghĩ một cái tên ngắn, dễ đọc. Gõ tên đó lên mạng, nếu đã có công ty dùng thì đổi tên khác."
+       ],
+       "mau": "Công ty của em tên là ……, bán ……, cho khách là …… Đây là công ty giả lập.",
+       "vd": "Công ty của em tên là Tiệm bánh mì Nắng Sớm, bán bánh mì ăn sáng, cho khách là sinh viên và người đi làm. Đây là công ty giả lập."
+      },
+      {
+       "lam": [
+        "Lên mạng gõ tên sản phẩm kèm chữ công ty.",
+        "Chọn một công ty có trang web chính thức hoặc có báo viết.",
+        "Chép ra bốn dòng gồm tên, bán gì, ở đâu, nguồn."
+       ],
+       "mau": "Công ty tham khảo là …… Sản phẩm chính là …… Hoạt động ở …… Nguồn là trang ……, xem ngày ……",
+       "vd": "Em chọn một chuỗi bánh mì có trang web riêng, chép đủ bốn dòng và ghi ngày em mở trang đó."
+      },
+      {
+       "lam": [
+        "Kẻ hai cột. Cột trái ghi Bên ngoài có sẵn, cột phải ghi Người sáng lập có gì.",
+        "Cột trái trả lời ba câu. Ai đang cần? Công nghệ nào giúp mình? Tìm người làm có dễ không, hoặc chính sách nào ủng hộ?",
+        "Cột phải ghi hai điều em làm được, mỗi điều kèm một bằng chứng."
+       ],
+       "mau": "Công ty ra đời được lúc này vì …… (khách quan 1), …… (khách quan 2), …… (khách quan 3). Người sáng lập có …… và ……",
+       "vd": "Khách quan có ba điều là gần trường đông sinh viên cần ăn sáng nhanh, có ứng dụng đặt món, dễ thuê người làm bán thời gian. Chủ quan có hai điều là biết làm bánh vì đã phụ bếp một năm, và chịu dậy sớm."
+      },
+      {
+       "lam": [
+        "Đọc lại công ty tham khảo ở việc 2.",
+        "Ghi một điều em thấy hay và muốn học. Viết tiếp chữ vì.",
+        "Ghi một điều em không làm theo. Viết tiếp chữ vì."
+       ],
+       "mau": "Em học …… vì …… Em không làm theo …… vì ……",
+       "vd": "Em học cách ghi rõ nguồn nguyên liệu vì khách tin hơn. Em không mở nhiều cửa hàng cùng lúc vì vốn của em chỉ có 80 triệu đồng giả định."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 ghi việc 1 và việc 2.",
+      "Trang 2 ghi việc 3 và việc 4.",
+      "Cuối trang vẽ sơ đồ bộ máy. Một ô người quản lý ở trên, ba ô vị trí khác ở dưới, nối bằng đường thẳng. Bên cạnh ghi số vốn giả định."
+     ],
+     "loi": [
+      "Ghi ý thích của mình vào cột khách quan. Em thích làm bánh là chủ quan, sinh viên cần ăn sáng mới là khách quan.",
+      "Chọn ngành không liên quan đến ngành học.",
+      "Quên ghi nguồn của công ty có thật."
+     ],
+     "kiem": [
+      "Có tên công ty và chữ giả lập",
+      "Đủ ba điều kiện khách quan và hai năng lực",
+      "Có câu trả lời vì sao ở việc 4",
+      "Sơ đồ có ít nhất bốn vị trí và có số vốn"
+     ]
+    }
    }
   },
   {
@@ -281,7 +359,69 @@
      "Nêu một thay đổi về lượng cần tích lũy và dấu hiệu cho thấy công ty đã chuyển sang chất mới.",
      "Đề xuất một cách thử nghiệm nhỏ để kiểm tra ý tưởng trong thực tiễn trước khi làm lớn."
     ],
-    "san_pham": "Phiếu chẩn đoán 1 trang, có bảng hai cột ghi mong muốn và thực tế."
+    "san_pham": "Phiếu chẩn đoán 1 trang, có bảng hai cột ghi mong muốn và thực tế.",
+    "hd": {
+     "tg": "45 phút",
+     "hieu": [
+      "Vật chất quyết định ý thức, nên mục tiêu phải dựa vào điều đang có thật. Muốn mà không có điều kiện là chủ quan.",
+      "Mâu thuẫn là hai mặt vừa cần nhau vừa cản nhau. Giải quyết được thì công ty phát triển.",
+      "Lượng tích lũy từng chút, đủ mức thì chuyển thành chất mới, giống như học từng ngày rồi lên lớp."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Viết mục tiêu có con số và có hạn sáu tháng.",
+        "Kẻ bảng hai cột Mong muốn và Thực tế, bốn dòng vốn, người, máy móc, khách hàng.",
+        "Dòng nào Thực tế không đủ thì đánh dấu X. Có dấu X thì hạ con số hoặc thêm cách bù, rồi viết lại mục tiêu."
+       ],
+       "mau": "Mục tiêu ban đầu là …… Điều kiện còn thiếu là …… Mục tiêu sửa lại là ……",
+       "vd": "Ban đầu muốn bán 500 ổ mỗi ngày. Thực tế một thợ chỉ làm được khoảng 100 ổ (giả định). Sửa lại thành 150 ổ mỗi ngày sau sáu tháng, khi có thêm một người phụ."
+      },
+      {
+       "lam": [
+        "Tìm hai thứ công ty đều muốn nhưng khó có cùng lúc.",
+        "Trả lời hai câu. Vì sao chúng cần nhau? Vì sao chúng cản nhau?",
+        "Đề xuất một cách làm để hai mặt cùng tốt hơn, không bỏ hẳn mặt nào."
+       ],
+       "mau": "Mâu thuẫn giữa …… và …… Hai mặt cần nhau vì …… Hai mặt cản nhau vì …… Em giải quyết bằng ……",
+       "vd": "Bánh ngon cần nguyên liệu tốt, nguyên liệu tốt làm giá cao, giá cao thì khó bán. Nhưng bánh dở thì rẻ cũng ít người mua lại. Em giữ nhân ngon, giảm số loại bánh từ mười xuống bốn để đỡ bỏ phí."
+      },
+      {
+       "lam": [
+        "Chọn một thứ đếm được và tăng dần mỗi ngày. Đó là lượng.",
+        "Tự hỏi đến mức nào thì công ty khác hẳn trước. Đó là chất mới.",
+        "Ghi một dấu hiệu nhìn thấy được."
+       ],
+       "mau": "Lượng cần tích lũy là …… Khi đạt mức …… thì công ty chuyển từ …… sang …… Dấu hiệu là ……",
+       "vd": "Lượng là số khách quen, từ 10 lên 100 người. Khi có khoảng 100 khách quen, tiệm chuyển từ bán cầu may sang bán theo đơn đặt trước. Dấu hiệu là mỗi tối đã biết sáng mai cần bao nhiêu ổ."
+      },
+      {
+       "lam": [
+        "Chọn một ý tưởng em chưa chắc đúng.",
+        "Thử nhỏ trong vài ngày, với ít khách, ít tiền.",
+        "Ghi trước con số nào thì làm tiếp, con số nào thì dừng."
+       ],
+       "mau": "Em thử …… trong …… ngày với …… khách. Nếu …… thì làm tiếp, nếu …… thì dừng.",
+       "vd": "Em thử bánh mì chay trong ba ngày, mỗi ngày 20 ổ. Bán hết từ 15 ổ trở lên thì đưa vào thực đơn, dưới 10 ổ thì dừng, ở giữa thì thử thêm ba ngày."
+      }
+     ],
+     "trinh_bay": [
+      "Đầu trang ghi mục tiêu ban đầu.",
+      "Giữa trang là bảng Mong muốn và Thực tế, rồi ghi mục tiêu đã sửa.",
+      "Nửa dưới ghi việc 2, 3, 4, mỗi việc ba đến bốn dòng."
+     ],
+     "loi": [
+      "Mục tiêu không có số, ví dụ bán thật nhiều.",
+      "Coi mâu thuẫn là cãi nhau giữa hai người. Ở đây là hai mặt của cùng một việc.",
+      "Nêu chất mới nhưng không có dấu hiệu nhìn thấy được."
+     ],
+     "kiem": [
+      "Mục tiêu có con số và thời hạn",
+      "Bảng đủ bốn dòng điều kiện",
+      "Có cả hai ý cần nhau và cản nhau",
+      "Cách thử có mức để làm tiếp hoặc dừng"
+     ]
+    }
    }
   },
   {
@@ -348,7 +488,70 @@
      "Tự đặt số liệu cho một tháng gồm tư bản bất biến c, tư bản khả biến v và giá trị mới do người lao động tạo ra. Tính giá trị thặng dư m, tỷ suất giá trị thặng dư m' và giá trị của hàng hóa.",
      "Công ty dành phần giá trị tăng thêm cho những việc gì để vừa phát triển vừa bảo đảm quyền lợi người lao động?"
     ],
-    "san_pham": "Bài tính trình bày đủ công thức, thay số, kết quả và một đoạn nhận xét 5 đến 7 câu."
+    "san_pham": "Bài tính trình bày đủ công thức, thay số, kết quả và một đoạn nhận xét 5 đến 7 câu.",
+    "hd": {
+     "tg": "60 phút, có máy tính bỏ túi",
+     "hieu": [
+      "Giá trị hàng hóa tính theo thời gian trung bình của cả ngành, không theo thời gian riêng của em. Làm chậm hơn thì phần chậm đó thị trường không trả tiền.",
+      "Ký hiệu c là tiền nguyên liệu, điện, hao mòn máy. Ký hiệu v là tiền công. Ký hiệu m là phần giá trị dôi ra do người lao động tạo thêm.",
+      "Ba công thức cần nhớ là m = giá trị mới − v, m' = m : v × 100%, giá trị hàng hóa = c + v + m."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Chọn đúng một sản phẩm.",
+        "Tưởng tượng làm từ đầu đến cuối, cộng số phút từng bước. Đó là thời gian của em.",
+        "Đặt thời gian trung bình của ngành, ghi giả định và một lý do."
+       ],
+       "mau": "Làm một …… ở công ty em mất …… phút. Trung bình ngành là …… phút (giả định), vì ……",
+       "vd": "Làm một ổ bánh mì ở Nắng Sớm mất 6 phút. Trung bình ngành là 5 phút (giả định), vì các tiệm lớn có sẵn máy cắt và nhân làm trước."
+      },
+      {
+       "lam": [
+        "So hai con số ở việc 1.",
+        "Trả lời câu hỏi. Làm chậm hơn thì phần thời gian dôi ra có bán được tiền không?",
+        "Ghi hai cách làm nhanh hơn mà không bắt người ta làm thêm giờ."
+       ],
+       "mau": "Công ty em chậm hơn …… phút, nên khi bán theo giá chung thì …… Hai cách tăng năng suất là …… và ……",
+       "vd": "Tiệm chậm hơn 1 phút mỗi ổ, bán bằng giá chung nên lời ít hơn tiệm khác. Hai cách là chuẩn bị nhân từ tối hôm trước và xếp lại bàn để người làm bớt đi lại."
+      },
+      {
+       "lam": [
+        "Liệt kê tiền nguyên liệu, điện, hao mòn máy. Cộng lại được c.",
+        "Cộng tiền công cả tháng được v.",
+        "Đặt giá trị mới lớn hơn v. Lấy giá trị mới trừ v được m.",
+        "Thay số vào từng công thức, viết đủ ba dòng công thức, thay số, kết quả."
+       ],
+       "mau": "c = ……, v = ……, giá trị mới = …… Vậy m = …… − …… = …… m' = …… : …… × 100% = …… Giá trị hàng hóa = …… + …… + …… = ……",
+       "vd": "Số giả định, đơn vị triệu đồng. c = 30, v = 20, giá trị mới = 36. m = 36 − 20 = 16. m' = 16 : 20 × 100% = 80%. Giá trị hàng hóa = 30 + 20 + 16 = 66."
+      },
+      {
+       "lam": [
+        "Lấy số m vừa tính được.",
+        "Chia thành ba hoặc bốn phần, phần nào cũng có mục đích. Ít nhất một phần dành cho người lao động.",
+        "Cộng lại xem có đúng bằng m không."
+       ],
+       "mau": "Trong m = ……, công ty dành …… cho ……, …… cho ……, …… cho người lao động, vì ……",
+       "vd": "Trong 16 triệu, tiệm dành 8 triệu mua máy cắt bánh, 5 triệu thưởng và khám sức khỏe, 3 triệu dự phòng. Cộng lại đủ 16 triệu."
+      }
+     ],
+     "trinh_bay": [
+      "Phần trên ghi việc 1 và 2.",
+      "Phần giữa kẻ khung cho bài tính, viết từng dòng, không viết tắt kết quả.",
+      "Phần cuối là đoạn nhận xét 5 đến 7 câu, trả lời việc 4."
+     ],
+     "loi": [
+      "Lấy giá trị mới cộng thêm v. Giá trị mới đã gồm cả v và m rồi.",
+      "Tính m' bằng cách chia cho c + v. Phải chia cho v.",
+      "Quên đơn vị, ví dụ triệu đồng."
+     ],
+     "kiem": [
+      "Mỗi phép tính có công thức, thay số, kết quả",
+      "c + v + m cộng lại đúng",
+      "Các phần chia ở việc 4 cộng lại bằng m",
+      "Có chữ giả định cạnh số tự đặt"
+     ]
+    }
    }
   },
   {
@@ -412,7 +615,68 @@
      "Khi công ty dùng thêm máy móc hoặc phần mềm, việc nào mất đi, việc nào xuất hiện? Công ty đào tạo lại người lao động thế nào?",
      "Nêu ba quyền lợi công ty phải bảo đảm và ba trách nhiệm của người lao động."
     ],
-    "san_pham": "Bảng nhân sự và bản cam kết hai chiều giữa công ty với người lao động, 1 trang."
+    "san_pham": "Bảng nhân sự và bản cam kết hai chiều giữa công ty với người lao động, 1 trang.",
+    "hd": {
+     "tg": "45 phút",
+     "hieu": [
+      "Giai cấp công nhân ngày nay gồm cả người làm việc chân tay và trí óc, làm công hưởng lương trong sản xuất, dịch vụ công nghiệp hoặc có tính chất công nghiệp.",
+      "Muốn xét một người, hỏi hai câu. Người đó có làm công ăn lương không? Việc đó có tính chất công nghiệp không?"
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Mở lại sơ đồ bộ máy ở Bài tập 1.",
+        "Kẻ bảng năm cột gồm vị trí, số người, việc chính, chân tay hay trí óc, trình độ.",
+        "Mỗi vị trí một dòng. Việc nào có cả hai thì ghi phần nào nhiều hơn."
+       ],
+       "mau": "Vị trí …… có …… người, việc chính là ……, chủ yếu lao động ……, cần trình độ ……",
+       "vd": "Vị trí thợ làm bánh có 1 người, việc chính là nướng bánh và làm nhân, chủ yếu lao động chân tay, cần chứng chỉ nghề bếp."
+      },
+      {
+       "lam": [
+        "Với từng dòng, hỏi hai câu ở phần Hiểu nhanh.",
+        "Đánh dấu có hoặc không vào cuối dòng.",
+        "Viết một câu giải thích cho một người thuộc và một người không thuộc. Trường hợp còn phân vân thì nói rõ vì sao."
+       ],
+       "mau": "…… thuộc giai cấp công nhân vì …… …… không thuộc vì ……",
+       "vd": "Nếu tiệm phát triển thành xưởng bánh, thợ đứng dây chuyền thuộc giai cấp công nhân vì làm công hưởng lương trong sản xuất có tính chất công nghiệp. Chủ tiệm không thuộc vì là người bỏ vốn thuê người, không làm công hưởng lương. Tiệm nhỏ bán lẻ là trường hợp còn phải bàn."
+      },
+      {
+       "lam": [
+        "Chọn một máy hoặc phần mềm công ty có thể mua.",
+        "Ghi một việc máy làm thay và một việc mới xuất hiện.",
+        "Viết kế hoạch dạy lại gồm học gì, ai dạy, bao lâu."
+       ],
+       "mau": "Khi dùng ……, việc …… giảm đi, việc …… xuất hiện. Công ty dạy lại …… trong ……",
+       "vd": "Khi dùng phần mềm bán hàng, việc cộng tiền bằng tay giảm đi, việc xem số liệu bán chạy xuất hiện. Kế toán hướng dẫn nhân viên bán hàng trong ba buổi, mỗi buổi một giờ, tính vào giờ làm."
+      },
+      {
+       "lam": [
+        "Kẻ hai cột Công ty cam kết và Người lao động cam kết.",
+        "Mỗi cột ba dòng, viết việc cụ thể, có con số hoặc thời hạn khi được.",
+        "Vẽ chỗ ký của hai bên ở cuối."
+       ],
+       "mau": "Công ty cam kết …… Người lao động cam kết ……",
+       "vd": "Công ty trả lương đúng ngày 5 hằng tháng. Người lao động đến trước giờ mở cửa 15 phút và đeo găng khi làm bánh."
+      }
+     ],
+     "trinh_bay": [
+      "Nửa trên là bảng nhân sự.",
+      "Giữa trang là câu trả lời việc 2 và 3.",
+      "Nửa dưới là bản cam kết hai cột, có chỗ ký."
+     ],
+     "loi": [
+      "Nghĩ công nhân chỉ là người làm tay chân.",
+      "Xếp cả chủ công ty vào giai cấp công nhân mà không giải thích.",
+      "Cam kết chung chung như đối xử tốt."
+     ],
+     "kiem": [
+      "Bảng đủ năm cột, khớp với Bài tập 1",
+      "Có giải thích vì sao thuộc hoặc không thuộc",
+      "Có kế hoạch dạy lại",
+      "Đủ ba quyền lợi và ba trách nhiệm"
+     ]
+    }
    }
   },
   {
@@ -483,7 +747,68 @@
      "Người đứng đầu công ty nêu gương bằng hai việc gì trong tháng đầu tiên?",
      "Chỉ ra một giới hạn khi vận dụng tư tưởng Hồ Chí Minh vào công ty. Ví dụ, vì sao không dùng hình ảnh, lời nói của Người để quảng cáo?"
     ],
-    "san_pham": "Bộ quy tắc 1 trang, trình bày để có thể treo ở nơi làm việc."
+    "san_pham": "Bộ quy tắc 1 trang, trình bày để có thể treo ở nơi làm việc.",
+    "hd": {
+     "tg": "45 phút",
+     "hieu": [
+      "Cần là siêng năng, làm việc có kế hoạch. Kiệm là không lãng phí của cải, thời gian.",
+      "Liêm là trong sạch, không tham. Chính là thẳng thắn, đúng đắn.",
+      "Chí công vô tư là đặt việc chung lên trước lợi ích riêng."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Kẻ bảng năm dòng gồm cần, kiệm, liêm, chính, chí công vô tư.",
+        "Mỗi dòng hỏi một câu. Ở công ty mình, người làm được điều này thì đang làm gì?",
+        "Viết bằng động từ, sao cho người đứng nhìn biết ngay là có làm hay không."
+       ],
+       "mau": "…… nghĩa là ở công ty em, mọi người ……",
+       "vd": "Cần là chuẩn bị xong nguyên liệu trước 5 giờ 30. Kiệm là tắt lò khi không nướng. Liêm là ghi sổ mọi khoản tiền thu. Chính là báo ngay khi làm sai đơn. Chí công vô tư là chia ca theo lịch, không ưu tiên người quen."
+      },
+      {
+       "lam": [
+        "Gạch dưới điều sai trong tình huống. Khách trả thừa mà mình im lặng.",
+        "Chọn quy tắc ở việc 1 dùng được cho tình huống này.",
+        "Viết ba bước em làm, theo thứ tự trước sau. Nhớ cả cách nói với người quản lý."
+       ],
+       "mau": "Em quyết định …… vì quy tắc …… Trước tiên em ……, sau đó ……, cuối cùng ……",
+       "vd": "Em báo khách và trả lại tiền vì quy tắc liêm và chính. Trước tiên em kiểm tra lại số tiền trong sổ, sau đó nói với quản lý rằng giữ lại là sai và dễ mất uy tín, cuối cùng liên hệ khách, chuyển trả và lưu biên nhận."
+      },
+      {
+       "lam": [
+        "Hỏi câu này. Nhân viên nhìn vào người đứng đầu sẽ thấy gì đầu tiên?",
+        "Chọn hai việc làm được trong 30 ngày.",
+        "Ghi ngày hoặc số lần để kiểm tra được."
+       ],
+       "mau": "Trong tháng đầu, người đứng đầu …… và ……",
+       "vd": "Trong tháng đầu, người quản lý có mặt lúc 5 giờ 15 mỗi ngày mở cửa, và công khai sổ thu chi vào thứ bảy hằng tuần."
+      },
+      {
+       "lam": [
+        "Nhớ rằng Người viết và làm cho dân tộc, cho nhân dân, không phải để bán hàng.",
+        "Chỉ ra một điều không nên làm và viết vì sao.",
+        "Ghi thêm điều nên làm thay thế."
+       ],
+       "mau": "Công ty không …… vì …… Thay vào đó, công ty ……",
+       "vd": "Công ty không in hình ảnh, lời nói của Người lên bao bì để bán hàng, vì làm vậy là dùng sự kính trọng của nhân dân cho mục đích lợi nhuận. Thay vào đó, công ty làm đúng các quy tắc mình đã viết."
+      }
+     ],
+     "trinh_bay": [
+      "Trang trước là bộ năm quy tắc, chữ to, kẻ khung, như tờ giấy có thể treo.",
+      "Trang sau ghi việc 2, 3, 4."
+     ],
+     "loi": [
+      "Quy tắc chỉ là khẩu hiệu, ví dụ luôn cố gắng hết mình.",
+      "Lẫn liêm với kiệm. Kiệm là không phí, liêm là không tham.",
+      "Trích lời của Người mà không ghi nguồn. Không nhớ chính xác thì diễn đạt bằng lời của em."
+     ],
+     "kiem": [
+      "Đủ năm quy tắc, mỗi quy tắc có động từ",
+      "Tình huống có ba bước và nêu tên quy tắc",
+      "Hai việc nêu gương có thời gian",
+      "Có một giới hạn và lý do"
+     ]
+    }
    }
   },
   {
@@ -548,7 +873,78 @@
      "Từ bài học chuẩn bị lực lượng trước Cách mạng Tháng Tám, công ty cần chuẩn bị sẵn những gì để đón cơ hội tiếp theo?",
      "Nêu một điểm khác nhau căn bản giữa lịch sử cách mạng và chuyện kinh doanh, để phép liên hệ không khiên cưỡng."
     ],
-    "san_pham": "Kế hoạch phục hồi 90 ngày, chia ba mốc 30, 60, 90 ngày."
+    "san_pham": "Kế hoạch phục hồi 90 ngày, chia ba mốc 30, 60, 90 ngày.",
+    "hd": {
+     "tg": "60 phút",
+     "hieu": [
+      "Đại hội VI năm 1986 nhìn thẳng vào sự thật, thừa nhận khuyết điểm rồi quyết tâm đổi mới.",
+      "Cách mạng Tháng Tám thành công nhờ chuẩn bị lực lượng từ trước và chớp đúng thời cơ.",
+      "Bài học rút ra là muốn vượt khó thì nói thật, sửa cách làm và chuẩn bị sẵn."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Viết doanh thu cũ và doanh thu mới, bằng một nửa.",
+        "Kẻ hai cột Do bên ngoài và Do công ty mình.",
+        "Ghi ít nhất hai nguyên nhân ở cột Do công ty mình."
+       ],
+       "mau": "Doanh thu giảm từ …… còn …… (giả định). Nguyên nhân khách quan là …… Nguyên nhân chủ quan là …… và ……",
+       "vd": "Doanh thu giảm từ 60 còn 30 triệu mỗi tháng (giả định). Khách quan là sinh viên nghỉ hè. Chủ quan là không đổi món suốt một năm và để khách chờ quá lâu."
+      },
+      {
+       "lam": [
+        "Nhìn vào cột Do công ty mình.",
+        "Chọn điều khó nói nhất.",
+        "Viết thẳng, dùng chữ chúng tôi đã, không đổ lỗi cho khách."
+       ],
+       "mau": "Chúng tôi đã sai khi …… Hậu quả là ……",
+       "vd": "Chúng tôi đã sai khi nghe khách phàn nàn chờ lâu mà không ghi lại. Hậu quả là khách quen bỏ đi mà mình không biết."
+      },
+      {
+       "lam": [
+        "Chọn một thứ cần đổi, về cách quản lý hoặc cách trả công.",
+        "Kẻ hai cột Giữ nguyên và Thay đổi.",
+        "Ghi lý do cho mỗi cột."
+       ],
+       "mau": "Giữ nguyên …… vì …… Thay đổi …… từ …… sang …… vì ……",
+       "vd": "Giữ nguyên chất lượng nhân bánh vì khách quen đến vì nó. Thay đổi cách trả công, từ lương cố định sang lương cố định cộng thưởng khi giao đúng giờ, vì giao chậm là lỗi lớn nhất."
+      },
+      {
+       "lam": [
+        "Đoán cơ hội sắp tới là gì và khi nào đến.",
+        "Liệt kê ba thứ phải có sẵn trước ngày đó, về người, tiền, hàng.",
+        "Ghi dấu hiệu cho biết thời cơ đã tới."
+       ],
+       "mau": "Cơ hội tới là …… Trước đó công ty chuẩn bị …… Khi thấy …… thì bắt đầu.",
+       "vd": "Cơ hội là đầu năm học mới. Trước đó tiệm tuyển thêm một người, để dành 10 triệu, thử xong hai món mới. Khi trường công bố lịch nhập học thì in tờ giới thiệu."
+      },
+      {
+       "lam": [
+        "Hỏi hai câu. Cách mạng nhằm mục đích gì? Công ty nhằm mục đích gì?",
+        "Viết một điểm khác nhau.",
+        "Kết luận chỉ học cách làm, không so sánh ngang nhau."
+       ],
+       "mau": "Cách mạng nhằm ……, còn công ty nhằm …… Vì vậy em chỉ học ở lịch sử ……",
+       "vd": "Cách mạng nhằm giành độc lập cho dân tộc và có cả sự hy sinh, còn công ty nhằm phục vụ khách và có lời. Vì vậy em chỉ học tinh thần chuẩn bị và nói thật."
+      }
+     ],
+     "trinh_bay": [
+      "Mặt trước trả lời năm việc, mỗi việc ba đến năm dòng.",
+      "Mặt sau kẻ kế hoạch 90 ngày gồm bốn cột là mốc, việc làm, người phụ trách, con số cần đạt.",
+      "Dòng 30 ngày ghi việc cần dừng lỗ. Dòng 60 ngày ghi việc thay đổi. Dòng 90 ngày ghi việc phát triển lại."
+     ],
+     "loi": [
+      "Đổ hết cho hoàn cảnh bên ngoài.",
+      "Kế hoạch 90 ngày không có người phụ trách.",
+      "Gọi đối thủ kinh doanh là kẻ thù."
+     ],
+     "kiem": [
+      "Có ít nhất hai nguyên nhân chủ quan",
+      "Có một câu nhận lỗi thẳng thắn",
+      "Rõ điều giữ và điều đổi",
+      "Kế hoạch đủ ba mốc 30, 60, 90 ngày"
+     ]
+    }
    }
   },
   {
@@ -611,7 +1007,69 @@
      "Chọn một phương hướng trong tám phương hướng mà công ty gắn bó nhất. Giải thích.",
      "Nêu một xung đột có thể xảy ra giữa lợi nhuận và lợi ích chung (môi trường, người lao động, khách hàng) và cách công ty giải quyết."
     ],
-    "san_pham": "Bản tầm nhìn 1 trang kèm bảng ba cột gồm đặc trưng, việc làm của công ty, cách đo kết quả."
+    "san_pham": "Bản tầm nhìn 1 trang kèm bảng ba cột gồm đặc trưng, việc làm của công ty, cách đo kết quả.",
+    "hd": {
+     "tg": "45 đến 60 phút",
+     "hieu": [
+      "Đặc trưng là xã hội ta muốn xây dựng trông như thế nào. Phương hướng là đi đường nào để tới đó.",
+      "Tám đặc trưng nói gọn là một, dân giàu, nước mạnh, dân chủ, công bằng, văn minh. Hai, nhân dân làm chủ. Ba, kinh tế phát triển cao. Bốn, văn hóa tiên tiến, đậm đà bản sắc dân tộc. Năm, con người ấm no, tự do, hạnh phúc. Sáu, các dân tộc bình đẳng, đoàn kết. Bảy, Nhà nước pháp quyền xã hội chủ nghĩa. Tám, hữu nghị, hợp tác với các nước.",
+      "Tám phương hướng nói gọn là một, công nghiệp hóa, hiện đại hóa. Hai, kinh tế thị trường định hướng xã hội chủ nghĩa. Ba, văn hóa, con người. Bốn, quốc phòng, an ninh. Năm, đối ngoại và hội nhập. Sáu, nền dân chủ và đại đoàn kết. Bảy, Nhà nước pháp quyền. Tám, xây dựng Đảng."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Câu 1 ghi công ty sẽ trở thành gì.",
+        "Câu 2 ghi phục vụ ai, tốt hơn bây giờ ở điểm nào.",
+        "Câu 3 ghi giúp ích gì cho xã hội."
+       ],
+       "mau": "Đến năm 2035, công ty …… Công ty phục vụ …… Công ty góp phần ……",
+       "vd": "Đến năm 2035, Nắng Sớm có năm tiệm gần các trường học. Tiệm phục vụ bữa sáng sạch, giá vừa túi tiền cho sinh viên. Tiệm góp phần tạo việc làm bán thời gian cho người trẻ."
+      },
+      {
+       "lam": [
+        "Đọc tám đặc trưng, đánh dấu hai điều gần với việc hằng ngày của công ty.",
+        "Với mỗi điều, ghi một việc công ty làm được thật.",
+        "Ghi cách đếm để biết đã làm."
+       ],
+       "mau": "Đặc trưng …… Công ty làm …… Đo bằng ……",
+       "vd": "Đặc trưng con người ấm no, tự do, hạnh phúc. Tiệm trả lương đúng hạn và cho sinh viên chọn ca theo lịch học. Đo bằng số tháng trả lương đúng ngày và số người nghỉ việc trong năm."
+      },
+      {
+       "lam": [
+        "Đọc tám phương hướng.",
+        "Chọn một điều mà nếu nhà nước làm tốt thì công ty em được lợi, và công ty em cũng góp sức được.",
+        "Viết cả hai chiều."
+       ],
+       "mau": "Công ty gắn nhất với phương hướng …… Phương hướng này giúp công ty …… Ngược lại, công ty góp ……",
+       "vd": "Tiệm gắn nhất với phát triển kinh tế thị trường định hướng xã hội chủ nghĩa. Phương hướng này giúp tiệm nhỏ được tự do kinh doanh và cạnh tranh đúng luật. Ngược lại, tiệm tạo việc làm và nộp thuế."
+      },
+      {
+       "lam": [
+        "Tìm một việc nếu làm thì lời hơn nhưng có người bị thiệt.",
+        "Ghi ai được, ai thiệt.",
+        "Ghi cách công ty chọn và cái giá phải trả."
+       ],
+       "mau": "Nếu …… thì công ty lời thêm nhưng …… bị thiệt. Công ty chọn …… dù phải ……",
+       "vd": "Dùng hộp xốp thì rẻ hơn nhưng hại môi trường. Tiệm dùng giấy gói dù mỗi ổ tốn thêm 300 đồng (giả định), và tặng thêm tem tích điểm cho khách mang hộp riêng."
+      }
+     ],
+     "trinh_bay": [
+      "Trên cùng là ba câu tầm nhìn.",
+      "Giữa trang là bảng ba cột gồm đặc trưng, việc làm của công ty, cách đo kết quả.",
+      "Dưới cùng là việc 3 và việc 4."
+     ],
+     "loi": [
+      "Lẫn đặc trưng với phương hướng.",
+      "Chép lại câu chữ trong giáo trình mà không nối với công ty.",
+      "Nói công ty không có xung đột nào."
+     ],
+     "kiem": [
+      "Tầm nhìn đúng ba câu, có năm 2035",
+      "Bảng có hai dòng, đủ ba cột",
+      "Phương hướng có giải thích hai chiều",
+      "Xung đột nêu rõ ai được, ai thiệt"
+     ]
+    }
    }
   },
   {
@@ -674,7 +1132,69 @@
      "Nêu hai việc công ty làm để phát triển con người, tức là người lao động của mình.",
      "Nếu chỉ đủ tiền thực hiện hai trong ba mục tiêu, em chọn gì trước? Lập luận."
     ],
-    "san_pham": "Kế hoạch một năm, 1 trang, dạng bảng gồm mục tiêu, việc làm, người phụ trách, thời hạn."
+    "san_pham": "Kế hoạch một năm, 1 trang, dạng bảng gồm mục tiêu, việc làm, người phụ trách, thời hạn.",
+    "hd": {
+     "tg": "45 phút",
+     "hieu": [
+      "Phát triển bền vững là lớn lên mà không làm hại người lao động, xã hội và môi trường.",
+      "Con người là trung tâm, nên kế hoạch nào cũng phải có phần cho người lao động.",
+      "Ba đột phá chiến lược là hoàn thiện thể chế, phát triển nguồn nhân lực chất lượng cao, xây dựng hạ tầng đồng bộ."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Viết ba dòng Kinh tế, Xã hội, Môi trường.",
+        "Mỗi dòng theo công thức làm gì, từ bao nhiêu đến bao nhiêu, trước tháng nào.",
+        "Đọc lại, dòng nào thiếu số hoặc thiếu tháng thì bổ sung."
+       ],
+       "mau": "…… từ …… lên hoặc xuống …… trước tháng ……",
+       "vd": "Kinh tế, tăng từ 150 lên 200 ổ mỗi ngày trước tháng 12. Xã hội, nhận thêm hai sinh viên khó khăn làm bán thời gian trước tháng 6. Môi trường, giảm túi ni lông từ 100 xuống 30 cái mỗi ngày trước tháng 9."
+      },
+      {
+       "lam": [
+        "Đọc ba đột phá ở phần Hiểu nhanh.",
+        "Hỏi câu này. Đột phá nào thay đổi thì công ty mình thấy ngay?",
+        "Ghi một việc công ty làm để tận dụng."
+       ],
+       "mau": "Đột phá …… tác động trực tiếp nhất vì …… Công ty tận dụng bằng cách ……",
+       "vd": "Đột phá về nguồn nhân lực tác động trực tiếp nhất vì tiệm cần thợ có tay nghề. Tiệm nhận sinh viên trường nghề thực tập rồi giữ lại người làm tốt."
+      },
+      {
+       "lam": [
+        "Nghĩ đến từng người trong bảng nhân sự ở Bài tập 4.",
+        "Hỏi họ cần học gì, cần được chăm lo gì.",
+        "Chọn hai việc, ghi thời gian và chi phí giả định."
+       ],
+       "mau": "Công ty …… cho …… vào …… với chi phí …… (giả định).",
+       "vd": "Tiệm cho thợ học lớp an toàn thực phẩm vào tháng 3 với 1 triệu đồng (giả định), và khám sức khỏe cho cả bốn người vào tháng 8."
+      },
+      {
+       "lam": [
+        "Ghi chi phí giả định cạnh ba mục tiêu ở việc 1.",
+        "Giả sử tiền chỉ đủ hai. Gạch một mục tiêu tạm hoãn.",
+        "Viết vì sao chọn, rồi viết điều bị mất khi hoãn."
+       ],
+       "mau": "Em chọn …… và …… trước vì …… Em tạm hoãn ……, chấp nhận ……, và sẽ làm lại vào ……",
+       "vd": "Em chọn kinh tế và môi trường trước vì bán thêm có tiền, còn giảm túi thì gần như không tốn. Em tạm hoãn việc nhận thêm người, chấp nhận mọi người bận hơn, và làm lại sau sáu tháng."
+      }
+     ],
+     "trinh_bay": [
+      "Kẻ bảng bốn cột gồm mục tiêu, việc làm, người phụ trách, thời hạn.",
+      "Bảng có ít nhất ba dòng cho ba mục tiêu và hai dòng cho người lao động.",
+      "Dưới bảng ghi việc 2 và việc 4."
+     ],
+     "loi": [
+      "Mục tiêu môi trường chỉ ghi bảo vệ môi trường.",
+      "Chọn hai mục tiêu nhưng không nói điều bị mất.",
+      "Người phụ trách ghi là tất cả mọi người."
+     ],
+     "kiem": [
+      "Ba mục tiêu đều có số và tháng",
+      "Đúng tên một trong ba đột phá",
+      "Hai việc cho người lao động",
+      "Có lý do chọn và điều chấp nhận mất"
+     ]
+    }
    }
   },
   {
@@ -737,7 +1257,67 @@
      "Công ty tham khảo ở Bài tập 1 đã làm gì để nâng giá trị sản phẩm? Ghi nguồn thông tin.",
      "Xây dựng văn hóa công ty theo ba ý trong giáo trình là tôn trọng pháp luật, giữ chữ tín, cạnh tranh lành mạnh. Mỗi ý một việc làm."
     ],
-    "san_pham": "Sơ đồ chuỗi giá trị và phương án nâng cấp, 1 đến 2 trang."
+    "san_pham": "Sơ đồ chuỗi giá trị và phương án nâng cấp, 1 đến 2 trang.",
+    "hd": {
+     "tg": "60 phút",
+     "hieu": [
+      "Tăng trưởng theo chiều rộng là thêm người, thêm giờ, thêm tiệm. Theo chiều sâu là cùng số người nhưng làm giỏi hơn, sản phẩm đáng giá hơn.",
+      "Văn hóa doanh nghiệp là cách mọi người trong công ty cư xử khi không ai nhắc."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Viết các khâu theo thứ tự, mỗi khâu một ô, nối bằng mũi tên. Ít nhất năm ô.",
+        "Dưới mỗi ô ghi khách được thêm điều gì nhờ khâu này.",
+        "Ô nào khó trả lời nhất thì tô đậm. Đó là khâu tạo ít giá trị nhất."
+       ],
+       "mau": "…… → …… → …… → …… → …… Khâu yếu nhất là …… vì ……",
+       "vd": "Mua nguyên liệu → làm nhân → nướng bánh → gói bánh → giao cho khách. Khâu yếu nhất là gói bánh vì ai gói cũng giống nhau, khách không thấy khác biệt."
+      },
+      {
+       "lam": [
+        "Nhìn vào khâu yếu nhất.",
+        "Nghĩ ba bước theo thứ tự dễ làm trước, khó làm sau.",
+        "Kiểm tra lại. Bước nào chỉ là thêm người hoặc thêm giờ thì thay bằng bước khác."
+       ],
+       "mau": "Bước 1 …… Bước 2 …… Bước 3 …… Nhờ vậy khách được thêm ……",
+       "vd": "Bước 1, in giờ làm bánh lên giấy gói. Bước 2, thêm mã quét để xem nguồn nguyên liệu. Bước 3, có suất đặt trước ghi tên khách. Nhờ vậy khách yên tâm hơn và không phải chờ."
+      },
+      {
+       "lam": [
+        "Mở lại việc 2 của Bài tập 1.",
+        "Tìm một bài viết hoặc trang của công ty đó nói về sản phẩm mới, cách phục vụ mới.",
+        "Ghi một điều họ làm và nguồn. Không tìm được thì đổi sang công ty có thật khác và ghi rõ."
+       ],
+       "mau": "Công ty …… đã …… Nguồn là ……, xem ngày …… Em học được ……",
+       "vd": "Ghi đúng điều em đọc được, chép tên bài, đường dẫn và ngày xem. Không đoán thay cho công ty có thật."
+      },
+      {
+       "lam": [
+        "Kẻ ba dòng tôn trọng pháp luật, giữ chữ tín, cạnh tranh lành mạnh.",
+        "Mỗi dòng ghi một việc làm được hằng ngày.",
+        "Ghi ai là người nhắc và kiểm tra."
+       ],
+       "mau": "Tôn trọng pháp luật bằng cách …… Giữ chữ tín bằng cách …… Cạnh tranh lành mạnh bằng cách ……",
+       "vd": "Tôn trọng pháp luật bằng cách giữ giấy tờ an toàn thực phẩm luôn còn hạn. Giữ chữ tín bằng cách giao trễ thì hoàn tiền. Cạnh tranh lành mạnh bằng cách không nói xấu tiệm bên cạnh."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 vẽ sơ đồ chuỗi khâu, tô đậm khâu yếu nhất, ghi ba bước nâng giá trị bên dưới.",
+      "Trang 2 ghi việc 3 và bảng văn hóa công ty."
+     ],
+     "loi": [
+      "Bước nâng giá trị chỉ là thuê thêm người.",
+      "Viết về công ty có thật mà không có nguồn.",
+      "Văn hóa công ty chỉ ghi vui vẻ, thân thiện."
+     ],
+     "kiem": [
+      "Sơ đồ có ít nhất năm khâu và một khâu tô đậm",
+      "Ba bước không dựa vào thêm người, thêm giờ",
+      "Có nguồn và ngày xem",
+      "Đủ ba ý văn hóa, mỗi ý một việc"
+     ]
+    }
    }
   },
   {
@@ -801,7 +1381,68 @@
      "Nêu hai việc công ty làm để người lao động thực hiện nghĩa vụ quốc phòng, an ninh theo pháp luật.",
      "Vì sao nói môi trường hòa bình, ổn định là lợi ích cao nhất, và điều đó liên quan thế nào đến việc kinh doanh của em?"
     ],
-    "san_pham": "Quy định an toàn thông tin của công ty, 1 trang, dễ hiểu với nhân viên mới."
+    "san_pham": "Quy định an toàn thông tin của công ty, 1 trang, dễ hiểu với nhân viên mới.",
+    "hd": {
+     "tg": "45 phút",
+     "hieu": [
+      "Bảo vệ đất nước là việc của toàn dân, trong đó quân đội và công an là nòng cốt. Một công ty nhỏ cũng góp phần khi giữ kỹ dữ liệu và làm đúng pháp luật.",
+      "Có hòa bình, ổn định thì mới làm ăn lâu dài được."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Kẻ bảng bốn dòng gồm khách hàng, nhân viên, tài chính, bí quyết.",
+        "Cột hai ghi dữ liệu cụ thể. Cột ba ghi nếu lộ thì ai bị hại.",
+        "Đánh dấu sao vào dòng gây hại nhất và viết vì sao."
+       ],
+       "mau": "Dữ liệu nguy hiểm nhất nếu lộ là …… vì ……",
+       "vd": "Khách hàng là số điện thoại, địa chỉ. Nhân viên là số căn cước. Tài chính là sổ thu chi. Bí quyết là công thức nhân bánh. Nguy hiểm nhất là dữ liệu cá nhân của khách và nhân viên vì kẻ xấu dùng để lừa họ."
+      },
+      {
+       "lam": [
+        "Tưởng tượng em là kế toán, vừa nhận tin nhắn.",
+        "Viết năm bước, mỗi bước bắt đầu bằng một động từ.",
+        "Nhớ nguyên tắc tự tìm số điện thoại chính thức để gọi, không gọi số trong tin nhắn."
+       ],
+       "mau": "Bước 1 …… Bước 2 …… Bước 3 …… Bước 4 …… Bước 5 ……",
+       "vd": "Bước 1, dừng lại, không bấm đường dẫn, không cài gì. Bước 2, chụp màn hình lưu lại. Bước 3, báo quản lý. Bước 4, tự tìm số chính thức của cơ quan đó và gọi hỏi. Bước 5, nếu là giả thì chặn, báo công an và nhắc cả công ty."
+      },
+      {
+       "lam": [
+        "Hỏi câu này. Nhân viên được gọi khám hoặc thực hiện nghĩa vụ quân sự thì công ty làm gì?",
+        "Hỏi tiếp. Công ty nhắc mọi người giữ an ninh, trật tự bằng cách nào?",
+        "Viết hai việc cụ thể."
+       ],
+       "mau": "Công ty …… để người lao động …… Công ty còn ……",
+       "vd": "Tiệm sắp xếp người làm thay để nhân viên đi khám nghĩa vụ quân sự đúng lịch. Tiệm còn khai báo và quản lý người lao động đúng quy định của địa phương."
+      },
+      {
+       "lam": [
+        "Hình dung một ngày nơi công ty hoạt động bị mất an ninh, đường bị chặn.",
+        "Ghi ba việc của công ty bị dừng.",
+        "Rút ra một câu kết luận."
+       ],
+       "mau": "Nếu không ổn định thì công ty …… Vì vậy hòa bình là ……",
+       "vd": "Nếu không ổn định thì tiệm không mua được bột, khách không ra đường, nhân viên không đi làm. Vì vậy hòa bình là điều kiện đầu tiên để mọi người sống và kinh doanh."
+      }
+     ],
+     "trinh_bay": [
+      "Đặt tên trang là Quy định an toàn thông tin của công ty ……",
+      "Phần 1 là bảng dữ liệu. Phần 2 là quy trình năm bước, chữ to, đánh số. Phần 3 là việc 3 và 4.",
+      "Nhờ một bạn khác đọc thử. Bạn hiểu ngay là đạt."
+     ],
+     "loi": [
+      "Gọi lại số trong tin nhắn để xác minh.",
+      "Quy trình dùng từ khó, người mới không hiểu.",
+      "Ghi số căn cước, số tài khoản thật của em vào bài. Tuyệt đối không ghi."
+     ],
+     "kiem": [
+      "Đủ bốn loại dữ liệu và một loại nguy hiểm nhất",
+      "Quy trình đúng năm bước, bắt đầu bằng động từ",
+      "Có bước xác minh qua kênh chính thức",
+      "Có câu kết luận về hòa bình"
+     ]
+    }
    }
   },
   {
@@ -866,7 +1507,68 @@
      "Tìm hai quy định công ty phải tuân thủ, một của Việt Nam và một của thị trường đó. Ghi tên văn bản và nguồn tra cứu.",
      "Độc lập, tự chủ trong hội nhập nghĩa là gì đối với một công ty nhỏ? Cho ví dụ về việc không phụ thuộc vào một khách hàng hoặc một nhà cung cấp."
     ],
-    "san_pham": "Phương án ra thị trường, 1 đến 2 trang."
+    "san_pham": "Phương án ra thị trường, 1 đến 2 trang.",
+    "hd": {
+     "tg": "60 đến 75 phút, có mạng để tra cứu",
+     "hieu": [
+      "Hội nhập là làm ăn với các nước, vừa có cơ hội vừa có rủi ro. Độc lập, tự chủ là mình vẫn tự quyết định, không để một nơi nào nắm hết đường sống của mình.",
+      "Nhà nước pháp quyền tổ chức và hoạt động theo Hiến pháp, pháp luật. Công ty bán ở đâu thì tuân thủ pháp luật ở đó."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Chọn một nước, hoặc nhóm khách nước ngoài đang có mặt gần công ty.",
+        "Trả lời hai câu. Vì sao họ cần sản phẩm này? Vì sao công ty mình phục vụ được?",
+        "Viết thành hai lý do."
+       ],
+       "mau": "Công ty chọn khách …… Lý do thứ nhất là …… Lý do thứ hai là ……",
+       "vd": "Tiệm chọn khách du lịch Hàn Quốc. Lý do thứ nhất là họ hay tìm món địa phương dễ ăn. Lý do thứ hai là bánh mì gọn, mang đi được. Hai lý do này là giả định, cần hỏi thử 10 khách."
+      },
+      {
+       "lam": [
+        "Kẻ bảng hai phần Cơ hội và Rủi ro, mỗi phần hai dòng.",
+        "Bên cạnh mỗi rủi ro thêm cột Cách ứng phó.",
+        "Cách ứng phó phải là việc làm trước khi chuyện xảy ra."
+       ],
+       "mau": "Cơ hội là …… và …… Rủi ro là ……, ứng phó bằng …… Rủi ro nữa là ……, ứng phó bằng ……",
+       "vd": "Cơ hội là thêm khách buổi chiều và được giới thiệu trên mạng. Rủi ro là không hiểu tiếng nhau, ứng phó bằng thực đơn có hình. Rủi ro nữa là khách dị ứng, ứng phó bằng cách ghi rõ thành phần."
+      },
+      {
+       "lam": [
+        "Với Việt Nam, tìm trên mạng Cơ sở dữ liệu quốc gia về văn bản pháp luật, mở trang đó rồi gõ tên sản phẩm hoặc lĩnh vực.",
+        "Xem dòng tình trạng hiệu lực. Chỉ chọn văn bản còn hiệu lực.",
+        "Với thị trường kia, tìm trang cơ quan nhà nước của nước đó hoặc thông tin của Bộ Công Thương.",
+        "Chép tên văn bản, số hiệu, nơi ban hành, ngày xem."
+       ],
+       "mau": "Quy định của Việt Nam là ……, số hiệu ……, nguồn ……, xem ngày …… Quy định của …… là ……, nguồn ……, xem ngày ……",
+       "vd": "Tiệm bán đồ ăn nên tìm văn bản về an toàn thực phẩm. Em tự tra và chép đúng những gì trang chính thức ghi. Không tìm được thì ghi em đã tìm ở đâu, bằng từ khóa nào."
+      },
+      {
+       "lam": [
+        "Hỏi câu này. Nếu khách lớn nhất hoặc nhà cung cấp lớn nhất bỏ đi, công ty sống được bao lâu?",
+        "Ghi một nơi thay thế.",
+        "Viết thành câu tự chủ của công ty em."
+       ],
+       "mau": "Với công ty em, độc lập, tự chủ nghĩa là …… Ví dụ ……",
+       "vd": "Với tiệm, độc lập, tự chủ nghĩa là không để ai nắm quá nửa việc bán hoặc mua. Ví dụ tiệm mua bột của hai nơi, và khách nước ngoài chỉ là phần thêm vào khách sinh viên."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 ghi việc 1 và bảng cơ hội, rủi ro.",
+      "Trang 2 ghi hai quy định kèm nguồn và câu trả lời về tự chủ."
+     ],
+     "loi": [
+      "Bịa tên luật hoặc số hiệu. Không chắc thì ghi chưa tìm được.",
+      "Dùng văn bản đã hết hiệu lực.",
+      "Hiểu tự chủ là không làm ăn với ai."
+     ],
+     "kiem": [
+      "Có hai lý do chọn thị trường",
+      "Mỗi rủi ro có cách ứng phó",
+      "Hai quy định đủ tên, nguồn, ngày xem",
+      "Có ví dụ về không phụ thuộc"
+     ]
+    }
    }
   },
   {
@@ -933,7 +1635,67 @@
      "Tìm hiểu một thủ tục hành chính công ty phải làm (ví dụ đăng ký kinh doanh). Ghi các bước, nơi nộp và nguồn tra cứu.",
      "Viết một góp ý ngắn, lịch sự, có đề xuất cụ thể để thủ tục đó thuận tiện hơn cho doanh nghiệp."
     ],
-    "san_pham": "Quy trình mua hàng có ba bước kiểm soát và bản góp ý, 1 đến 2 trang."
+    "san_pham": "Quy trình mua hàng có ba bước kiểm soát và bản góp ý, 1 đến 2 trang.",
+    "hd": {
+     "tg": "60 phút",
+     "hieu": [
+      "Kiểm soát quyền lực là không để một người vừa xin tiền, vừa duyệt tiền, vừa tự kiểm tra.",
+      "Tham nhũng là lợi dụng chức vụ, quyền hạn để vụ lợi. Lãng phí là dùng nhiều hơn mức cần. Ở nhà nước hay ở công ty đều phải phòng từ trước."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Mở lại sơ đồ ở Bài tập 1, vẽ lại cho đúng số người hiện nay.",
+        "Dùng ba màu hoặc ba ký hiệu cho Đề xuất, Duyệt, Kiểm tra.",
+        "Gắn ba ký hiệu vào ba người khác nhau."
+       ],
+       "mau": "Khi mua hàng, …… đề xuất, …… duyệt, …… kiểm tra.",
+       "vd": "Khi mua nguyên liệu, thợ làm bánh đề xuất, quản lý duyệt, nhân viên bán hàng đếm hàng khi nhận. Kế toán chỉ trả tiền khi đủ ba chữ ký."
+      },
+      {
+       "lam": [
+        "Đi theo đường tiền của công ty. Tiền vào từ đâu, ra ở đâu?",
+        "Khoanh hai chỗ chỉ có một người biết.",
+        "Mỗi chỗ ghi một cách để người thứ hai nhìn thấy."
+       ],
+       "mau": "Chỗ dễ sai là …… Cách kiểm soát là ……",
+       "vd": "Chỗ dễ sai thứ nhất là tiền mặt cuối ngày, cách kiểm soát là hai người cùng đếm và ký sổ. Chỗ thứ hai là bánh thừa bỏ đi, cách kiểm soát là ghi số lượng mỗi tối để hôm sau làm ít lại."
+      },
+      {
+       "lam": [
+        "Tìm trên mạng Cổng Dịch vụ công quốc gia, chọn trang có đuôi gov.vn. Gõ tên thủ tục, ví dụ đăng ký doanh nghiệp hoặc đăng ký hộ kinh doanh.",
+        "Đọc phần trình tự thực hiện.",
+        "Chép bằng lời của em gồm các bước, nơi nộp, thời gian, nguồn, ngày xem."
+       ],
+       "mau": "Thủ tục …… gồm các bước …… Nộp tại …… Nguồn ……, xem ngày ……",
+       "vd": "Em mở trang thủ tục, đếm xem có mấy bước rồi viết lại mỗi bước một dòng ngắn. Bước nào không hiểu thì gạch dưới, dùng cho việc 4."
+      },
+      {
+       "lam": [
+        "Nhìn lại bước em gạch dưới ở việc 3.",
+        "Viết bốn câu gồm lời chào, điều đang khó, đề xuất, lời cảm ơn.",
+        "Đọc lại, bỏ chữ trách móc, giữ việc cụ thể."
+       ],
+       "mau": "Kính gửi …… Khi tìm hiểu thủ tục ……, em thấy phần …… khó hiểu vì …… Em đề xuất …… Em cảm ơn.",
+       "vd": "Kính gửi bộ phận tiếp nhận hồ sơ. Khi tìm hiểu thủ tục đăng ký hộ kinh doanh, em thấy phần ghi ngành nghề khó hiểu với người làm lần đầu. Em đề xuất có thêm một mẫu điền sẵn để tham khảo. Em cảm ơn."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 vẽ sơ đồ và quy trình mua hàng ba bước kiểm soát, bên cạnh ghi hai chỗ dễ sai.",
+      "Trang 2 ghi thủ tục hành chính và bản góp ý bốn câu."
+     ],
+     "loi": [
+      "Một người giữ cả ba việc đề xuất, duyệt, kiểm tra.",
+      "Chép nguyên trang thủ tục mà không viết lại.",
+      "Góp ý chỉ có phàn nàn, không có đề xuất."
+     ],
+     "kiem": [
+      "Ba vai trò thuộc ba người khác nhau",
+      "Hai chỗ dễ sai đều có cách kiểm soát",
+      "Thủ tục có nguồn và ngày xem",
+      "Bản góp ý lịch sự, có đề xuất"
+     ]
+    }
    }
   },
   {
@@ -1004,7 +1766,69 @@
      "Đọc lại mười hai bài trước. Quyết định nào em sẽ làm khác đi? Vì sao?",
      "Viết cam kết của chính em với nghề, gồm ba điều, mỗi điều có cách tự kiểm tra."
     ],
-    "san_pham": "Bản tổng kết hành trình công ty, 2 trang, kèm mục lục 13 bài đã làm."
+    "san_pham": "Bản tổng kết hành trình công ty, 2 trang, kèm mục lục 13 bài đã làm.",
+    "hd": {
+     "tg": "75 đến 90 phút, để sẵn 12 bài trước trên bàn",
+     "hieu": [
+      "Đại đoàn kết là lấy mục tiêu chung làm điểm gặp nhau và tôn trọng những điểm khác biệt không trái với lợi ích chung.",
+      "Người lao động tốt có đạo đức nghề, tay nghề, kỷ luật, giữ an toàn và biết hợp tác."
+     ],
+     "buoc": [
+      {
+       "lam": [
+        "Nghĩ đến ba điểm dễ khác nhau là ăn uống, ngày lễ, cách nói chuyện.",
+        "Mỗi điểm viết một quy định công bằng cho mọi người.",
+        "Đọc lại, bỏ quy định nào chỉ có lợi cho một nhóm."
+       ],
+       "mau": "Công ty quy định …… để …… Quy định này áp dụng cho ……",
+       "vd": "Tiệm cho mỗi người đổi ca hai ngày mỗi năm vào lễ của dân tộc hoặc tôn giáo mình. Bữa ăn chung luôn có món chay. Không trêu chọc giọng nói vùng miền. Áp dụng cho tất cả, kể cả quản lý."
+      },
+      {
+       "lam": [
+        "Gạch dưới điều nguy hiểm nhất trong tình huống. Rò khí có thể gây cháy nổ.",
+        "Chọn dừng hoặc làm tiếp, viết ngay câu đầu.",
+        "Ghi bốn việc theo thứ tự rồi nói quyết định này thể hiện phẩm chất nào."
+       ],
+       "mau": "Em …… vì …… Em làm lần lượt ……, ……, ……, …… Điều này thể hiện ……",
+       "vd": "Em dừng máy vì tính mạng quan trọng hơn đơn hàng. Em không bật tắt thiết bị điện gần chỗ rò, đưa mọi người ra ngoài, báo quản lý và cứu hỏa 114, rồi gọi khách xin dời giờ giao. Điều này thể hiện kỷ luật an toàn và trách nhiệm với người khác."
+      },
+      {
+       "lam": [
+        "Trải 12 bài ra, mỗi bài ghi quyết định chính bằng một dòng.",
+        "Khoanh một quyết định mà bây giờ em thấy chưa ổn.",
+        "Viết trước em nghĩ gì, sau em học được gì, nay em sửa thế nào."
+       ],
+       "mau": "Ở Bài tập ……, em đã …… Nay em sẽ …… vì em học được …… từ bài ……",
+       "vd": "Ở Bài tập 2, em đặt mục tiêu 500 ổ mỗi ngày. Nay em sẽ thử nhỏ trước vì em học được vai trò của thực tiễn."
+      },
+      {
+       "lam": [
+        "Chọn ba điều em muốn giữ khi đi làm, về tay nghề, thái độ, trách nhiệm.",
+        "Mỗi điều viết bằng chữ em sẽ.",
+        "Bên cạnh ghi cách tự kiểm tra, có số lần hoặc thời gian."
+       ],
+       "mau": "Em sẽ …… Em tự kiểm tra bằng ……",
+       "vd": "Em sẽ học thêm một công thức mới mỗi tháng. Em tự kiểm tra bằng sổ ghi công thức, cuối tháng đếm lại."
+      }
+     ],
+     "trinh_bay": [
+      "Trang 1 ghi việc 1 và 2.",
+      "Trang 2 ghi việc 3 và 4.",
+      "Kèm một mục lục 13 dòng gồm số bài, tên bài, quyết định chính. Bài nào thiếu thì ghi là chưa có."
+     ],
+     "loi": [
+      "Làm tiếp cho kịp đơn hàng khi có nguy hiểm.",
+      "Nói không có gì cần sửa trong cả 12 bài.",
+      "Cam kết không kiểm tra được, ví dụ em sẽ cố gắng."
+     ],
+     "kiem": [
+      "Ba quy định công bằng cho mọi người",
+      "Tình huống trả lời rõ dừng hay làm tiếp",
+      "Có một quyết định được sửa kèm lý do",
+      "Ba cam kết đều có cách kiểm tra",
+      "Mục lục đủ 13 dòng"
+     ]
+    }
    }
   },
   {
