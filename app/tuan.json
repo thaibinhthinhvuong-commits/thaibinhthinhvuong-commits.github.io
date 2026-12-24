@@ -100,7 +100,7 @@
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSfBs2zuuDnLq0aqLZU3ndv_EygkCWTrevslCXJSZGLeDv3gMA/viewform",
   "hd": {
-   "cong_ty_mau": "Tiệm bánh mì Nắng Sớm, công ty giả lập dùng làm ví dụ trong cả 13 bài. Vốn giả định 80 triệu đồng, bốn vị trí gồm quản lý, thợ làm bánh, nhân viên bán hàng, kế toán kiêm mua hàng.",
+   "cong_ty_mau": "Tiệm bánh mì Nắng Sớm, tên đầy đủ là Công ty TNHH Bánh mì Nắng Sớm, công ty giả lập dùng làm ví dụ trong cả 13 bài. Vốn giả định 80 triệu đồng, bốn vị trí gồm quản lý, thợ làm bánh, nhân viên bán hàng, kế toán kiêm mua hàng.",
    "sau_buoc": [
     "Lấy một tờ giấy A4. Dòng đầu ghi MSSV, họ tên, lớp. Dòng hai ghi số bài tập và tên công ty của em.",
     "Từ Bài tập 2, mở lại bài trước, đọc trong 3 phút để nhớ sản phẩm, số người, số vốn. Bài mới dùng đúng các thông tin đó.",
@@ -225,12 +225,12 @@
     "ten": "Thành lập công ty",
     "kien_thuc": "Điều kiện khách quan và nhân tố chủ quan cho sự ra đời của chủ nghĩa Mác - Lênin, tinh thần kế thừa có chọn lọc.",
     "viec": [
-     "Đặt tên công ty, chọn sản phẩm hoặc dịch vụ đúng ngành em đang học. Công ty là giả lập, tên không trùng với công ty có thật.",
+     "Lập hồ sơ công ty theo mẫu đăng ký doanh nghiệp, đúng ngành em đang học. Hồ sơ có tên tiếng Việt, tên tiếng Anh, tên viết tắt, địa chỉ, số điện thoại, slogan, màu sắc đặc trưng, sản phẩm chính. Công ty là giả lập, tên không trùng với công ty có thật.",
      "Chọn một công ty có thật cùng ngành để tham khảo. Ghi tên, sản phẩm chính, nơi hoạt động và nguồn em lấy thông tin.",
      "Nêu ba điều kiện khách quan khiến công ty của em có thể ra đời lúc này (nhu cầu thị trường, công nghệ, nguồn lao động, chính sách) và hai năng lực chủ quan của người sáng lập.",
      "Chủ nghĩa Mác kế thừa có chọn lọc các học thuyết đi trước. Theo tinh thần đó, em học điều gì và không làm theo điều gì từ công ty tham khảo? Vì sao?"
     ],
-    "san_pham": "Hồ sơ thành lập công ty, 1 đến 2 trang giấy, có sơ đồ bộ máy với ít nhất bốn vị trí việc làm và số vốn giả định.",
+    "san_pham": "Hồ sơ thành lập công ty, 1 đến 2 trang giấy, có đủ các mục nhận diện, sơ đồ công ty vẽ theo hình mẫu với ít nhất bốn vị trí việc làm và số vốn giả định.",
     "hd": {
      "tg": "45 đến 60 phút",
      "hieu": [
@@ -241,12 +241,16 @@
      "buoc": [
       {
        "lam": [
-        "Viết tên ngành em học. Bên dưới viết ba thứ người ta trả tiền cho ngành đó.",
-        "Khoanh một thứ em hiểu rõ nhất. Đó là sản phẩm của công ty.",
-        "Nghĩ một cái tên ngắn, dễ đọc. Gõ tên đó lên mạng, nếu đã có công ty dùng thì đổi tên khác."
+        "Viết tên ngành em học và ba thứ người ta trả tiền cho ngành đó. Khoanh một thứ em hiểu rõ nhất, đó là sản phẩm của công ty.",
+        "Đặt tên tiếng Việt, viết in hoa, gồm loại hình rồi đến tên riêng. Ví dụ CÔNG TY TNHH, hoặc CÔNG TY CỔ PHẦN, sau đó là tên em nghĩ ra. Tra trên mạng, trùng thì đổi.",
+        "Dịch sang tiếng Anh. Công ty TNHH là COMPANY LIMITED, công ty cổ phần là JOINT STOCK COMPANY, đặt ở cuối. Tên riêng có thể giữ nguyên, bỏ dấu.",
+        "Đặt tên viết tắt cho dễ nhớ, dùng để ghi trên bảng hiệu.",
+        "Ghi địa chỉ theo thứ tự số nhà, đường, rồi xã hoặc phường, rồi tỉnh hoặc thành phố. Ghi số điện thoại. Cả hai là giả định, không dùng địa chỉ nhà và số điện thoại thật của em hay của người khác.",
+        "Viết slogan từ 3 đến 8 chữ, nói điều khách nhận được.",
+        "Chọn một hoặc hai màu đặc trưng, ghi vì sao chọn. Dùng đúng màu này cho sơ đồ và các bài sau."
        ],
-       "mau": "Công ty của em tên là ……, bán ……, cho khách là …… Đây là công ty giả lập.",
-       "vd": "Công ty của em tên là Tiệm bánh mì Nắng Sớm, bán bánh mì ăn sáng, cho khách là sinh viên và người đi làm. Đây là công ty giả lập."
+       "mau": "Tên tiếng Việt (in hoa) ……\nTên tiếng Anh ……\nTên viết tắt ……\nĐịa chỉ trụ sở chính ……\nĐiện thoại ……\nSlogan ……\nMàu đặc trưng ……, vì ……\nSản phẩm và khách hàng ……\nĐây là công ty giả lập.",
+       "vd": "Tên tiếng Việt là CÔNG TY TNHH BÁNH MÌ NẮNG SỚM.\nTên tiếng Anh là NANG SOM BAKERY COMPANY LIMITED.\nTên viết tắt là NANG SOM BAKERY.\nĐịa chỉ là số 00, đường A, phường B, Thành phố Hồ Chí Minh (giả định).\nĐiện thoại là 0900 000 000 (giả định).\nSlogan là Sáng no, ngày vui.\nMàu đặc trưng là vàng nắng và nâu vỏ bánh, vì gợi buổi sáng và ổ bánh mới ra lò.\nSản phẩm là bánh mì ăn sáng cho sinh viên và người đi làm.\nĐây là công ty giả lập."
       },
       {
        "lam": [
@@ -277,21 +281,48 @@
       }
      ],
      "trinh_bay": [
-      "Trang 1 ghi việc 1 và việc 2.",
+      "Trang 1 trên cùng là hồ sơ công ty, mỗi mục một dòng, slogan viết to và tô màu đặc trưng. Dưới là việc 2.",
       "Trang 2 ghi việc 3 và việc 4.",
-      "Cuối trang vẽ sơ đồ bộ máy. Một ô người quản lý ở trên, ba ô vị trí khác ở dưới, nối bằng đường thẳng. Bên cạnh ghi số vốn giả định."
+      "Cuối trang 2 vẽ sơ đồ công ty theo hình mẫu, ghi số vốn giả định bên cạnh."
      ],
      "loi": [
       "Ghi ý thích của mình vào cột khách quan. Em thích làm bánh là chủ quan, sinh viên cần ăn sáng mới là khách quan.",
+      "Tên thiếu loại hình, ví dụ chỉ ghi Nắng Sớm mà không có Công ty TNHH.",
+      "Ghi số điện thoại hoặc địa chỉ thật của mình vào bài.",
       "Chọn ngành không liên quan đến ngành học.",
       "Quên ghi nguồn của công ty có thật."
      ],
      "kiem": [
-      "Có tên công ty và chữ giả lập",
+      "Có tên tiếng Việt in hoa, tên tiếng Anh, tên viết tắt",
+      "Có địa chỉ, điện thoại và chữ giả định",
+      "Có slogan và màu đặc trưng kèm lý do",
       "Đủ ba điều kiện khách quan và hai năng lực",
       "Có câu trả lời vì sao ở việc 4",
-      "Sơ đồ có ít nhất bốn vị trí và có số vốn"
-     ]
+      "Sơ đồ đủ bốn vị trí, đủ đường nối và có số vốn"
+     ],
+     "so_do": {
+      "ten": "Sơ đồ công ty, hình mẫu để vẽ theo",
+      "buoc": [
+       "Dùng thước. Vẽ một ô ở giữa, phía trên, ghi người quản lý.",
+       "Từ giữa cạnh dưới của ô đó kẻ một đường thẳng xuống.",
+       "Kẻ một đường ngang, rồi thả ba đường ngắn xuống.",
+       "Dưới mỗi đường ngắn vẽ một ô. Ba ô bằng nhau và thẳng hàng.",
+       "Trong mỗi ô ghi ba dòng là chức danh, số người, việc chính. Tô viền ô bằng màu đặc trưng của công ty.",
+       "Công ty có thêm vị trí thì vẽ thêm ô dưới người phụ trách trực tiếp."
+      ],
+      "hinh": [
+       {
+        "src": "img/so-do-cong-ty-vi-du.svg",
+        "alt": "Sơ đồ mẫu của Công ty TNHH Bánh mì Nắng Sớm. Người quản lý ở trên, bên dưới là thợ làm bánh, nhân viên bán hàng và kế toán kiêm mua hàng",
+        "chu": "Hình 1. Ví dụ đã điền, bốn vị trí"
+       },
+       {
+        "src": "img/so-do-cong-ty-khung.svg",
+        "alt": "Khung sơ đồ trống gồm một ô trên và ba ô dưới, mỗi ô có ba dòng chức danh, số người, việc chính",
+        "chu": "Hình 2. Khung trống, em vẽ lại rồi điền công ty của mình"
+       }
+      ]
+     }
     }
    }
   },
