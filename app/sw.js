@@ -1,4 +1,4 @@
-const C = 'hoc-tap-v25';
+const C = 'hoc-tap-v26';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'tuan.json', 'tuan-ktct.json', 'tuan-qtkd.json', 'mon-ktud.json', 'mon-triet.json', 'du-lieu.json', 'nang-cao.json', 'nang-cao-ktct.json', 'nang-cao-qtkd.json', 'icon-192.png', 'icon-512.png',
   'img/hai-mat-lao-dong.svg', 'img/nang-suat.svg', 'img/h-t-h.svg', 'img/trao-doi.svg',
   'img/tam-dac-trung.svg', 'img/vi-tri-nhiem-vu.svg', 'img/moc-doi-ngoai.svg', 'img/do-thi-a.svg', 'img/do-thi-b.svg', 'img/do-thi-c.svg', 'img/do-thi-d.svg',

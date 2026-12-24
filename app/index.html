@@ -160,6 +160,7 @@
   .src { padding-left:20px; font-size:.9rem; line-height:1.5; margin:0; } .src li { margin:0 0 6px; } .src a { color:var(--ink); }
   .tt { background:var(--paper); padding:14px 16px; margin:0 0 12px; } .step .tt h4, .step .bt h4 { font-size:.9rem; margin:0 0 6px; color:var(--right); }
   .hd { margin:8px 0 12px; font-family:var(--sans); font-size:.95rem; } .hd summary { cursor:pointer; font-weight:600; color:var(--right); padding:8px 0; min-height:40px; } .hd ol, .hd ul { font-family:var(--sans); margin:0 0 8px; padding-left:22px; } .bt .hd ol li, .hd ul li { margin:0 0 6px; } .hd p { margin:0 0 8px; } .hd .hn { font-weight:700; margin-top:12px; } .hd .mau { border:1px dashed currentColor; border-radius:8px; padding:10px 12px; line-height:1.8; } .kt { display:flex; gap:10px; align-items:flex-start; padding:8px 0; min-height:40px; } .kt input { width:20px; height:20px; flex:none; margin-top:2px; }
+  .tim { width:100%; box-sizing:border-box; font:inherit; font-size:16px; padding:14px; border:2px solid var(--ink); border-radius:0; background:#fff; color:inherit; margin:0 0 12px; } .cs { text-align:left; margin:18px 0; } .cs summary { cursor:pointer; font-weight:600; padding:10px 0; min-height:40px; } .cs .cau { background:#fff; padding:14px 16px; margin:0 0 10px; border-left:5px solid var(--accent); } .cs p { margin:6px 0 0; } .cs .dung { color:var(--right); font-weight:600; }
   .tt details { margin-top:10px; } .tt summary { cursor:pointer; font-weight:600; font-size:.92rem; padding:8px 0; min-height:40px; } .tt dt { font-weight:600; margin-top:8px; } .tt dd { margin:2px 0 0; font-family:var(--serif); line-height:1.55; } .tt dl { margin:10px 0 0; }
   .step .bt h4 { margin-top:14px; } .step .bt h4:first-child { margin-top:0; } .bt ol { margin:0; padding-left:22px; font-family:var(--serif); line-height:1.55; } .bt ol li { margin:0 0 8px; } .step .bt .ten { font-family:var(--sans); font-weight:700; font-size:1.05rem; margin:0 0 10px; }
   .rules { list-style:none; margin:0; padding:0; }
@@ -269,6 +270,7 @@ async function viewHoc() {
   const render = () => {
     const p = P(), chips = courseChips(), ws = weeksOf(currentCourse), theoTuan = ws.length && kieuXem === 'tuan', now = today();
     $view.innerHTML = `<h1>${theoTuan ? `${ws.length} tuần học` : 'Bản đồ môn học'}</h1><p class="lead">${theoTuan ? `${DATA.tuan[currentCourse].hoc_ky ? `${esc(DATA.tuan[currentCourse].hoc_ky)}. ` : ''}Mỗi tuần một buổi${soTiet(currentCourse)}. Mở từng tuần để xem việc cần làm trong buổi học.` : 'Đi lần lượt từng bài. Mỗi '}${theoTuan ? '' : theoBai(currentCourse) ? `bài có câu hỏi dẫn nhập, ${lessonsOf(currentCourse).some(l => secsOf(l.id).some(x => x.podcast_url)) ? 'podcast, ' : ''}ba mục ý chính và bài tập vận dụng, học xong thì đánh dấu để theo dõi tiến độ.` : 'mục có podcast dẫn nhập và các ý chính, học xong thì đánh dấu để theo dõi tiến độ.'}</p>
+      <button class="btn ghost" id="motim" style="width:100%;margin:0 0 14px;text-align:left">Tìm bài, khái niệm, bài tập</button>
       <div id="inst" class="install"><button class="btn ghost" id="instbtn">Cài lên màn hình chính</button></div>
       ${chips}
       ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi${soTiet(currentCourse) || ' học'}</small></button>` : ''}
@@ -282,6 +284,7 @@ async function viewHoc() {
     bindChips(render);
     document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.n ? (b.dataset.n === 'cong-ty' ? `#/cong-ty/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
     document.querySelectorAll('.seg button').forEach(b => b.onclick = () => { kieuXem = b.dataset.k; try { localStorage.setItem('kieuxem', kieuXem); } catch {} render(); });
+    document.getElementById('motim').onclick = () => { location.hash = '#/tim'; };
     if (deferredInstall) showInstall();
   };
   render();
@@ -490,25 +493,45 @@ async function viewOnTapList() {
   tab('ontap'); header('Ôn tập'); progress(0, null);
   try { await data(); } catch (e) { return showError(e); }
   const render = () => { const p = P(), pods = weeksOf(currentCourse).map(w => w.podcast).filter(Boolean).concat(lessonsOf(currentCourse).flatMap(l => secsOf(l.id)).filter(coPod));
-    $view.innerHTML = `<h1>Ôn tập theo bài</h1><p class="lead">Trả lời từng câu, xem giải thích ngay. Có cả câu hỏi bằng hình.</p>${courseChips()}${podList(pods)}
+    $view.innerHTML = `<h1>Ôn tập theo bài</h1><p class="lead">Trả lời từng câu, xem giải thích ngay. Có cả câu hỏi bằng hình.</p>${courseChips()}<button class="row" style="--c:var(--accent)" data-tron="1">Đề trộn ${SO_CAU_TRON} câu<small>${(b => b ? `Lấy ngẫu nhiên từ cả môn. Điểm cao nhất ${b.score}/${b.total}` : 'Lấy ngẫu nhiên từ tất cả các bài của môn, mỗi lần một đề khác')((p.tron || {})[currentCourse])}</small></button>${podList(pods)}
       ${lessonsOf(currentCourse).map(l => { const b = p.best[l.id]; return `${dauPhan(currentCourse, l.code)}<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${b ? `Điểm cao nhất ${b.score}/${b.total}` : 'Chưa làm'}</small></button>`; }).join('')}`;
-    bindChips(render); bindPods(pods); document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = `#/on-tap/${b.dataset.l}`; }); };
+    bindChips(render); bindPods(pods); document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.tron ? `#/de-tron/${currentCourse}` : `#/on-tap/${b.dataset.l}`; }); };
   render();
 }
 
 // ÔN TẬP: làm bài
 async function viewQuiz(id) {
-  tab('ontap'); header('Đang tải…', { label: 'Ôn tập', to: '#/on-tap' });
+  tab('ontap'); header('Đang tải…', { label: 'Ôn tập', to: '#/on-tap' }); progress(0, null);
   $view.innerHTML = '<p class="lead" style="margin-top:24px">Đang tải câu hỏi…</p>';
   let qs; try { await data(); qs = await api.rpc('get_questions', { p_lesson: Number(id) }); } catch (e) { return showError(e); }
+  if (location.hash !== `#/on-tap/${id}` && location.hash !== `#bai/${id}`) return; // người học đã chuyển sang trang khác
   const l = DATA.lessons.find(x => x.id == id) || { title: 'Bài' };
   header(l.title, { label: 'Ôn tập', to: '#/on-tap' });
   if (!qs.length) { $view.innerHTML = '<p class="lead" style="margin-top:24px">Bài này chưa có câu hỏi.</p>'; return; }
-  const answers = [], pods = secsOf(Number(id)).filter(coPod); let i = 0;
+  lamBai({ qs, bai: Number(id), pods: secsOf(Number(id)).filter(coPod), hash: location.hash });
+}
+
+// ÔN TẬP: đề trộn, lấy ngẫu nhiên câu hỏi từ tất cả các bài của một môn
+const SO_CAU_TRON = 20;
+const tron = xs => { const a = xs.slice(); for (let i = a.length - 1; i > 0; i--) { const k = Math.floor(Math.random() * (i + 1)); [a[i], a[k]] = [a[k], a[i]]; } return a; };
+async function viewTron(mon) {
+  tab('ontap'); header('Đề trộn', { label: 'Ôn tập', to: '#/on-tap' }); progress(0, null);
+  $view.innerHTML = '<p class="lead" style="margin-top:24px">Đang trộn câu hỏi…</p>';
+  let kho; try { await data(); kho = (await Promise.all(lessonsOf(mon).map(l => api.rpc('get_questions', { p_lesson: l.id }).then(qs => qs.map(q => ({ ...q, tu: l.title.split('.')[0] })))))).flat(); } catch (e) { return showError(e); }
+  if (location.hash !== `#/de-tron/${mon}`) return;
+  const c = DATA.courses.find(x => x.id === mon); if (!c || !kho.length) { location.hash = '#/on-tap'; return; }
+  currentCourse = mon; try { localStorage.setItem('mon', mon); } catch {}
+  header(`Đề trộn, ${c.title}`, { label: 'Ôn tập', to: '#/on-tap' });
+  lamBai({ qs: tron(kho).slice(0, SO_CAU_TRON), mon, pods: [], hash: location.hash });
+}
+
+// Chạy một lượt câu hỏi. o.bai là ôn một bài, o.mon là đề trộn, o.lai là làm lại câu sai
+function lamBai(o) {
+  const { qs, pods } = o, answers = [], sai = []; let i = 0, dung = 0;
   const render = () => {
     progress(i, qs.length);
     const q = qs[i], pics = q.choices.some(c => c.image_url);
-    $view.innerHTML = `${i ? '' : podList(pods)}<div class="q"><p class="num">Câu ${i + 1} trên ${qs.length}</p><p class="prompt">${esc(q.prompt)}</p>
+    $view.innerHTML = `${i || o.lai ? '' : podList(pods)}<div class="q"><p class="num">${o.lai ? 'Làm lại câu sai. ' : ''}Câu ${i + 1} trên ${qs.length}${q.tu ? `. ${esc(q.tu)}` : ''}</p><p class="prompt">${esc(q.prompt)}</p>
       ${q.image_url ? `<div class="fig"><img src="${esc(q.image_url)}" alt="Hình minh họa cho câu hỏi"></div>` : ''}
       <div class="choices ${pics ? 'pics' : ''}">${q.choices.map((c, k) => `<button class="choice" data-k="${k}">${pics && c.image_url ? `<img src="${esc(c.image_url)}" alt="${esc(c.text)}">` : ''}<span class="lab"><span class="key">${KEYS[k]}</span><span>${esc(c.text)}</span></span></button>`).join('')}</div><div id="fb"></div></div>`;
     bindPods(pods);
@@ -516,29 +539,65 @@ async function viewQuiz(id) {
     window.scrollTo(0, 0);
   };
   const pick = async k => {
-    const btns = [...$view.querySelectorAll('.choice')]; btns.forEach(b => b.disabled = true);
-    let r; try { r = await api.rpc('check_answer', { p_question: qs[i].id, p_choice: k }); }
-    catch (e) { btns.forEach(b => b.disabled = false); document.getElementById('fb').innerHTML = `<div class="err">Không kiểm tra được đáp án, ${esc(e.message)}.</div>`; return; }
-    answers.push({ q: qs[i].id, c: k });
+    const q = qs[i], btns = [...$view.querySelectorAll('.choice')], fb = document.getElementById('fb'); btns.forEach(b => b.disabled = true);
+    let r; try { r = await api.rpc('check_answer', { p_question: q.id, p_choice: k }); }
+    catch (e) { btns.forEach(b => b.disabled = false); fb.innerHTML = `<div class="err">Không kiểm tra được đáp án, ${esc(e.message)}. Kiểm tra mạng rồi chọn lại.</div>`; return; }
+    if (location.hash !== o.hash) return;
+    answers.push({ q: q.id, c: k }); if (r.correct) dung++; else sai.push({ q, k, r });
     btns[r.answer].classList.add('right'); if (!r.correct) btns[k].classList.add('wrong');
     const last = i === qs.length - 1;
-    document.getElementById('fb').innerHTML = `<div class="explain ${r.correct ? '' : 'no'}"><b>${r.correct ? 'Chính xác.' : `Chưa đúng. Đáp án là ${KEYS[r.answer]}.`}</b>${esc(r.explanation)}</div><div class="actions"><button class="btn" id="next">${last ? 'Xem kết quả' : 'Câu tiếp theo'}</button></div>`;
-    const nx = document.getElementById('next'); nx.onclick = () => { if (last) result(); else { i++; render(); } };
-    document.getElementById('fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    fb.innerHTML = `<div class="explain ${r.correct ? '' : 'no'}"><b>${r.correct ? 'Chính xác.' : `Chưa đúng. Đáp án là ${KEYS[r.answer]}.`}</b>${esc(r.explanation)}</div><div class="actions"><button class="btn" id="next">${last ? 'Xem kết quả' : 'Câu tiếp theo'}</button></div>`;
+    document.getElementById('next').onclick = () => { if (last) result(); else { i++; render(); } };
+    fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   };
   const result = async () => {
     progress(1, 1);
-    let sc = null; try { sc = await api.rpc('submit_attempt', { p_lesson: Number(id), p_name: '', p_answers: answers }); } catch {}
-    if (sc) store.mod(v => { const b = v.best[id]; if (!b || sc.score > b.score) v.best[id] = sc; });
-    const score = sc?.score, total = sc?.total ?? qs.length;
-    $view.innerHTML = `<div class="result"><p>Kết quả của bạn</p><div class="big">${score ?? '?'}/${total}</div>
-      <p>${score == null ? 'Chưa lưu được kết quả lên máy chủ.' : score === total ? 'Rất tốt. Bạn đã nắm chắc bài này.' : score >= total * .7 ? 'Khá vững. Xem lại các câu sai rồi làm lại nhé.' : pods.length ? 'Nên nghe lại podcast của bài rồi làm lại.' : 'Nên đọc lại bài rồi làm lại.'}</p>
-      <div class="actions"><button class="btn" id="again">Làm lại</button><button class="btn ghost" onclick="location.hash='#/bai/${id}'">Xem lại bài</button></div>${podList(pods)}
-      <p class="note">Câu hỏi đang ở giai đoạn thử nghiệm. Đây là phần ôn tập, không thay cho việc đọc giáo trình và tác phẩm gốc.</p></div>`;
-    bindPods(pods);
-    document.getElementById('again').onclick = () => { answers.length = 0; i = 0; render(); };
+    const total = qs.length, sc = { score: dung, total };
+    let luu = true;
+    if (o.bai && !o.lai) { try { Object.assign(sc, await api.rpc('submit_attempt', { p_lesson: o.bai, p_name: '', p_answers: answers })); } catch { luu = false; } }
+    if (location.hash !== o.hash) return;
+    if (!o.lai) store.mod(v => { const g = o.bai ? v.best : (v.tron ??= {}), khoa = o.bai || o.mon, b = g[khoa]; if (!b || sc.score > b.score) g[khoa] = { score: sc.score, total: sc.total }; });
+    const { score } = sc;
+    $view.innerHTML = `<div class="result"><p>${o.lai ? 'Kết quả làm lại câu sai' : 'Kết quả của bạn'}</p><div class="big">${score}/${sc.total}</div>
+      <p>${score === sc.total ? (o.lai ? 'Bạn đã sửa được hết các câu sai.' : 'Rất tốt. Bạn đã nắm chắc phần này.') : score >= sc.total * .7 ? 'Khá vững. Xem lại các câu sai rồi làm lại nhé.' : pods.length ? 'Nên nghe lại podcast của bài rồi làm lại.' : 'Nên đọc lại bài rồi làm lại.'}</p>
+      ${luu ? '' : '<p class="note">Kết quả đã lưu trên máy này, chưa gửi được lên máy chủ.</p>'}
+      <div class="actions">${sai.length ? `<button class="btn" id="lamsai">Làm lại ${sai.length} câu sai</button>` : ''}<button class="btn ${sai.length ? 'ghost' : ''}" id="again">${o.mon ? 'Đề trộn khác' : 'Làm lại cả bài'}</button>${o.bai ? `<button class="btn ghost" onclick="location.hash='#/bai/${o.bai}'">Xem lại bài</button>` : ''}</div>
+      ${sai.length ? `<details class="cs"><summary>Xem lại ${sai.length} câu sai</summary>${sai.map(({ q, k, r }) => `<div class="cau"><b>${esc(q.prompt)}</b><p>Bạn chọn. ${esc(q.choices[k].text)}</p><p class="dung">Đáp án đúng. ${esc(q.choices[r.answer].text)}</p><p>${esc(r.explanation)}</p></div>`).join('')}</details>` : ''}
+      ${o.lai ? '' : podList(pods)}
+      <p class="note">Đây là phần ôn tập, không thay cho việc đọc giáo trình và tác phẩm gốc.</p></div>`;
+    bindPods(pods); window.scrollTo(0, 0);
+    document.getElementById('again').onclick = () => o.mon ? viewTron(o.mon) : viewQuiz(o.bai);
+    const ls = document.getElementById('lamsai'); if (ls) ls.onclick = () => lamBai({ ...o, qs: sai.map(x => x.q), lai: true });
   };
   render();
+}
+
+// TÌM KIẾM trong bài học, thuật ngữ, tuần học, chuyên đề. Gõ không dấu vẫn tìm được
+const bo = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+let tuKhoa = '', KHO = null;
+function khoTim() {
+  if (KHO) return KHO; const xs = [], mon = id => (DATA.courses.find(c => c.id === id) || {});
+  const them = (loai, ten, phu, go, cid, than) => xs.push({ loai, ten, phu, go, c: mon(cid), t: bo(ten), n: bo(`${phu || ''} ${than || ''}`) });
+  DATA.lessons.forEach(l => them('Bài học', l.title, '', `#/bai/${l.id}`, l.course_id));
+  const bai = Object.fromEntries(DATA.lessons.map(l => [l.id, l]));
+  DATA.sections.forEach(s => bai[s.lesson_id] && them('Mục', `${s.code}. ${s.title}`, '', `#/bai/${s.lesson_id}`, bai[s.lesson_id].course_id, (s.key_points || []).join(' ')));
+  DATA.cards.forEach(c => bai[c.lesson_id] && them('Thuật ngữ', c.term, c.definition, `#/bai/${c.lesson_id}`, bai[c.lesson_id].course_id));
+  Object.values(DATA.tuan).forEach(t => (t.tuan || []).forEach(w => them(w.bt ? `Tuần ${w.so}, Bài tập ${w.bt.so}` : `Tuần ${w.so}`, w.bt ? `${w.tieu_de}. ${w.bt.ten}` : w.tieu_de, '', `#/tuan/${maTuan(t.course_id, w.so)}`, t.course_id, [...(w.bai_moi || []), w.van_dung, w.thuyet_trinh, ...(w.bt ? w.bt.viec : [])].join(' '))));
+  cds(() => true).forEach(x => them('Chuyên đề nâng cao', x.ten, x.hoi, `#/cd/${x.id}`, x.mon));
+  return KHO = xs;
+}
+async function viewTim() {
+  tab('hoc'); header('Tìm kiếm', { label: 'Học', to: '#/' }); progress(0, null);
+  try { await data(); } catch (e) { return showError(e); }
+  $view.innerHTML = `<h1>Tìm trong tất cả các môn</h1><p class="lead">Gõ tên bài, khái niệm hoặc bài tập. Không cần gõ dấu.</p><input class="tim" id="tim" type="search" placeholder="Ví dụ, giá trị thặng dư" aria-label="Từ khóa cần tìm" autocomplete="off" enterkeyhint="search"><div id="kq" aria-live="polite"></div>`;
+  const o = document.getElementById('tim'), kq = document.getElementById('kq'); o.value = tuKhoa;
+  const ve = () => {
+    tuKhoa = o.value; const ws = bo(tuKhoa).split(/\s+/).filter(Boolean), ca = ws.join(' '); if (ca.length < 2) { kq.innerHTML = ''; return; }
+    const xs = khoTim().map(x => ({ x, d: x.t.includes(ca) ? 3 : x.n.includes(ca) ? 2 : ws.every(w => x.t.includes(w)) ? 1.5 : ws.every(w => `${x.t} ${x.n}`.includes(w)) ? 1 : 0 })).filter(k => k.d).sort((a, b) => b.d - a.d), top = xs.slice(0, 40);
+    kq.innerHTML = top.length ? `<p class="lead">${xs.length > 40 ? `Có ${xs.length} kết quả, đang hiện 40 kết quả gần nhất` : `${xs.length} kết quả`}</p>${top.map(({ x }) => `<button class="row" style="--c:${esc(x.c.color || '#16213A')}" data-go="${esc(x.go)}"><span class="wk"><span>${esc(x.loai)}</span><span>${esc(x.c.title)}</span></span>${esc(x.ten)}${x.phu ? `<small>${esc(x.phu.length > 140 ? `${x.phu.slice(0, 140)}…` : x.phu)}</small>` : ''}</button>`).join('')}` : '<p class="lead">Không tìm thấy. Thử từ ngắn hơn hoặc từ khác.</p>';
+    kq.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
+  };
+  o.oninput = ve; ve(); if (!tuKhoa) o.focus();
 }
 
 // THẺ GHI NHỚ
@@ -597,6 +656,7 @@ async function viewTienDo() {
         <dt>Mục đã học</dt><dd>${done}/${ss.length}</dd>
         <dt>Bài đã ôn tập</dt><dd>${quiz.length}/${ls.length}</dd>
         ${quiz.map(l => `<dt>${esc(l.title.split('.')[0])}, điểm cao nhất</dt><dd>${p.best[l.id].score}/${p.best[l.id].total}</dd>`).join('')}
+        ${(p.tron || {})[c.id] ? `<dt>Đề trộn, điểm cao nhất</dt><dd>${p.tron[c.id].score}/${p.tron[c.id].total}</dd>` : ''}
         <dt>Thẻ đã thuộc</dt><dd>${kn}/${cs.length}</dd></dl></section>`; }).join('')}
     <div class="actions"><button class="btn ghost" id="reset">Xóa tiến độ trên máy này</button></div>`;
   document.getElementById('reset').onclick = () => { if (confirm('Xóa toàn bộ tiến độ đã lưu trên máy này?')) { store.set({}); viewTienDo(); } };
@@ -610,6 +670,8 @@ function route() {
   if ((m = h.match(/^#\/nang-cao\/(?:(gdct|ktct|qtkd)\/)?(\d+)/))) return viewNangCao(m[1] || 'gdct', m[2]);
   if ((m = h.match(/^#\/bai\/(\d+)/))) return viewBai(m[1]);
   if ((m = h.match(/^#\/on-tap\/(\d+)/)) || (m = h.match(/^#bai\/(\d+)/))) return viewQuiz(m[1]);
+  if ((m = h.match(/^#\/de-tron\/([a-z]+)/))) return viewTron(m[1]);
+  if (h.startsWith('#/tim')) return viewTim();
   if (h.startsWith('#/on-tap')) return viewOnTapList();
   if ((m = h.match(/^#\/the\/(\d+)/))) return viewThe(m[1]);
   if (h.startsWith('#/the')) return viewTheList();
