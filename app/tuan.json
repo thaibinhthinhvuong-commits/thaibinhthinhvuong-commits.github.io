@@ -620,7 +620,7 @@
      "tg": "45 phút",
      "hieu": [
       "Giai cấp công nhân ngày nay gồm cả người làm việc chân tay và trí óc, làm công hưởng lương trong sản xuất, dịch vụ công nghiệp hoặc có tính chất công nghiệp.",
-      "Muốn xét một người, hỏi hai câu. Người đó có làm công ăn lương không? Việc đó có tính chất công nghiệp không?"
+      "Muốn xét một người, hỏi một câu. Người đó có được thuê làm và hưởng lương không? Có thì thuộc giai cấp công nhân, dù làm tay chân hay trí óc."
      ],
      "buoc": [
       {
@@ -634,12 +634,12 @@
       },
       {
        "lam": [
-        "Với từng dòng, hỏi hai câu ở phần Hiểu nhanh.",
+        "Với từng dòng, hỏi câu ở phần Hiểu nhanh.",
         "Đánh dấu có hoặc không vào cuối dòng.",
-        "Viết một câu giải thích cho một người thuộc và một người không thuộc. Trường hợp còn phân vân thì nói rõ vì sao."
+        "Viết một câu giải thích cho một người thuộc và một người không thuộc."
        ],
        "mau": "…… thuộc giai cấp công nhân vì …… …… không thuộc vì ……",
-       "vd": "Nếu tiệm phát triển thành xưởng bánh, thợ đứng dây chuyền thuộc giai cấp công nhân vì làm công hưởng lương trong sản xuất có tính chất công nghiệp. Chủ tiệm không thuộc vì là người bỏ vốn thuê người, không làm công hưởng lương. Tiệm nhỏ bán lẻ là trường hợp còn phải bàn."
+       "vd": "Thợ làm bánh, nhân viên bán hàng và kế toán đều thuộc giai cấp công nhân vì được thuê làm và hưởng lương. Kế toán làm việc trí óc vẫn thuộc. Chủ tiệm không thuộc vì là người bỏ vốn thuê người khác làm."
       },
       {
        "lam": [
@@ -666,7 +666,7 @@
       "Nửa dưới là bản cam kết hai cột, có chỗ ký."
      ],
      "loi": [
-      "Nghĩ công nhân chỉ là người làm tay chân.",
+      "Nghĩ công nhân chỉ là người làm tay chân. Người làm thuê bằng trí óc cũng thuộc giai cấp công nhân.",
       "Xếp cả chủ công ty vào giai cấp công nhân mà không giải thích.",
       "Cam kết chung chung như đối xử tốt."
      ],
