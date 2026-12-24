@@ -118,7 +118,7 @@
    "lam": [
     "Viết ý chính ra thẻ nhỏ, không viết nguyên văn để đọc.",
     "Mỗi người tập một mình một lần, rồi cả nhóm tập chung ít nhất hai lần, có bấm giờ.",
-    "Slide nào nói quá một phút thì tách đôi hoặc cắt bớt.",
+    "Slide nào nói quá một phút thì tách đôi hoặc cắt bớt. Cả bài chưa tới 15 phút thì thêm bằng chứng, quá 20 phút thì cắt.",
     "Quay video một lần. Xem lại mắt nhìn đâu, có nói à, ờ, thì, là nhiều không.",
     "Tập câu chuyển giữa hai người nói.",
     "Cho một bạn ngoài nhóm nghe thử, hỏi bạn đó nhớ được gì. Bạn không nói ra được thông điệp thì sửa bài."
@@ -154,7 +154,7 @@
    "chu": "Hình 2. Đạt. Tiêu đề là kết luận, một hình minh họa, có nguồn"
   }
  ],
- "khung_ghi": "Khung này cho bài nói khoảng 10 phút. Thời lượng thật do giảng viên quy định. Dài hơn thì thêm slide bằng chứng, mỗi phút thêm một slide.",
+ "khung_ghi": "Mỗi nhóm nói từ 15 đến 20 phút, chưa tính phần hỏi đáp. Khung 17 slide dưới đây vừa 15 phút. Chia đều số phút để bạn nào cũng nói.",
  "khung": [
   [
    "1",
@@ -183,39 +183,72 @@
   ],
   [
    "6",
-   "Bằng chứng thứ nhất",
+   "Quy luật hoặc cơ chế vận hành ra sao, bằng một ví dụ nhỏ",
    "1"
   ],
   [
    "7",
-   "Bằng chứng thứ hai",
+   "Bối cảnh thực tế của vấn đề",
    "1"
   ],
   [
    "8",
-   "Ý kiến khác hoặc giới hạn của bài",
+   "Bằng chứng thứ nhất, dữ kiện",
    "1"
   ],
   [
    "9",
-   "Vận dụng vào nghề của nhóm",
+   "Bằng chứng thứ nhất, cho thấy điều gì",
    "1"
   ],
   [
    "10",
-   "Kết luận, ba ý cần nhớ",
+   "Bằng chứng thứ hai, dữ kiện",
    "1"
   ],
   [
    "11",
+   "Bằng chứng thứ hai, cho thấy điều gì",
+   "1"
+  ],
+  [
+   "12",
+   "Ý kiến khác hoặc giới hạn của bài",
+   "1"
+  ],
+  [
+   "13",
+   "Vận dụng vào nghề của nhóm",
+   "1"
+  ],
+  [
+   "14",
+   "Việc nhóm em làm được ngay",
+   "1"
+  ],
+  [
+   "15",
+   "Kết luận, ba ý cần nhớ",
+   "1"
+  ],
+  [
+   "16",
    "Một câu hỏi mời lớp thảo luận",
    "0,5"
   ],
   [
-   "12",
+   "17",
    "Tài liệu tham khảo và bảng phân công, chiếu lúc hỏi đáp",
    "0"
   ]
+ ],
+ "them_ghi": "Muốn nói 20 phút thì thêm năm slide này, mỗi slide một phút.",
+ "them": [
+  "Bằng chứng thứ ba, dữ kiện",
+  "Bằng chứng thứ ba, cho thấy điều gì",
+  "So sánh các bằng chứng, điểm giống và khác",
+  "Một tình huống để lớp chọn cách xử lý",
+  "Nhóm phân tích tình huống bằng kiến thức của bài"
  ],
  "tieu_chi_ghi": "Năm tiêu chí theo bộ Oral Communication VALUE của AAC&U, diễn đạt lại cho dễ hiểu. Dùng để nhóm tự soát và góp ý cho nhau. Điểm chính thức do giảng viên chấm.",
  "tieu_chi": [
@@ -253,7 +286,7 @@
   "Số liệu, hình và câu trích đều có nguồn trên slide",
   "Danh sách tài liệu khớp với nguồn trên slide",
   "Có một slide nêu ý kiến khác hoặc giới hạn",
-  "Đã tập chung hai lần và đúng giờ",
+  "Đã tập chung hai lần, bài nói từ 15 đến 20 phút",
   "Có bản PDF dự phòng",
   "Slide cuối có bảng phân công"
  ],

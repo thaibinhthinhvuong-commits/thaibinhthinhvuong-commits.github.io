@@ -106,7 +106,7 @@
   ],
   "form": null,
   "hd": {
-   "cong_ty_mau": "Tiệm bánh mì Nắng Sớm, công ty giả lập dùng làm ví dụ trong cả 8 bài. Mỗi tháng làm 3.500 ổ, bán 20.000 đồng một ổ. Mọi con số đều là giả định và được dùng nối tiếp từ bài này sang bài sau.",
+   "cong_ty_mau": "Tiệm bánh mì Nắng Sớm, tên đầy đủ là Công ty TNHH Bánh mì Nắng Sớm, công ty giả lập dùng làm ví dụ trong cả 8 bài. Mỗi tháng làm 3.500 ổ, bán 20.000 đồng một ổ. Mọi con số đều là giả định và được dùng nối tiếp từ bài này sang bài sau.",
    "sau_buoc": [
     "Lấy một tờ giấy A4. Dòng đầu ghi MSSV, họ tên, lớp. Dòng hai ghi số bài tập và tên công ty của em.",
     "Từ Bài tập 2, mở lại bài trước, chép các con số cũ ra góc giấy. Bài mới dùng đúng các số đó.",
@@ -213,14 +213,14 @@
     "ten": "Món hàng đầu tiên của công ty",
     "kien_thuc": "Hàng hóa, hai thuộc tính của hàng hóa, lượng giá trị, năng suất lao động.",
     "viec": [
-     "Đặt tên công ty và chọn một sản phẩm hoặc dịch vụ đúng ngành em đang học. Công ty là giả lập, tên không trùng với công ty có thật.",
+     "Lập hồ sơ công ty theo mẫu đăng ký doanh nghiệp, đúng ngành em đang học. Hồ sơ có tên tiếng Việt, tên tiếng Anh, tên viết tắt, địa chỉ, số điện thoại, slogan, màu sắc đặc trưng, sản phẩm chính. Công ty là giả lập, tên không trùng với công ty có thật.",
      "Chỉ ra giá trị sử dụng của món hàng đó. Kể các loại lao động cụ thể đã góp vào để có nó.",
      "Giả định thời gian làm ra một đơn vị ở công ty em và thời gian trung bình của ngành, nói rõ vì sao em đặt như vậy. Công ty em đang có lợi hay bất lợi khi đem bán?",
      "Đề xuất một cách tăng năng suất. Tính lại thời gian làm ra một đơn vị và cho biết giá trị mỗi đơn vị thay đổi thế nào nếu cả ngành cùng làm được như vậy."
     ],
-    "san_pham": "Hồ sơ công ty và phiếu phân tích món hàng, 1 đến 2 trang giấy.",
+    "san_pham": "Hồ sơ công ty đủ các mục nhận diện, phiếu phân tích món hàng và sơ đồ công ty vẽ theo hình mẫu với ít nhất bốn vị trí việc làm, 1 đến 2 trang giấy.",
     "hd": {
-     "tg": "45 đến 60 phút",
+     "tg": "60 đến 75 phút",
      "hieu": [
       "Giá trị sử dụng là món hàng dùng để làm gì. Giá trị là lao động của người sản xuất nằm trong món hàng, đo bằng thời gian trung bình của cả ngành.",
       "Lao động cụ thể là từng nghề, từng thao tác nhìn thấy được, như nhào bột, nướng, gói.",
@@ -229,12 +229,16 @@
      "buoc": [
       {
        "lam": [
-        "Viết tên ngành em học và ba thứ người ta trả tiền cho ngành đó.",
-        "Khoanh một thứ em hiểu rõ nhất. Đó là món hàng của công ty.",
-        "Đặt một cái tên ngắn, tra trên mạng xem có trùng không. Trùng thì đổi."
+        "Viết tên ngành em học và ba thứ người ta trả tiền cho ngành đó. Khoanh một thứ em hiểu rõ nhất, đó là sản phẩm của công ty.",
+        "Đặt tên tiếng Việt, viết in hoa, gồm loại hình rồi đến tên riêng. Ví dụ CÔNG TY TNHH, hoặc CÔNG TY CỔ PHẦN, sau đó là tên em nghĩ ra. Tra trên mạng, trùng thì đổi.",
+        "Dịch sang tiếng Anh. Công ty TNHH là COMPANY LIMITED, công ty cổ phần là JOINT STOCK COMPANY, đặt ở cuối. Tên riêng có thể giữ nguyên, bỏ dấu.",
+        "Đặt tên viết tắt cho dễ nhớ, dùng để ghi trên bảng hiệu.",
+        "Ghi địa chỉ theo thứ tự số nhà, đường, rồi xã hoặc phường, rồi tỉnh hoặc thành phố. Ghi số điện thoại. Cả hai là giả định, không dùng địa chỉ nhà và số điện thoại thật của em hay của người khác.",
+        "Viết slogan từ 3 đến 8 chữ, nói điều khách nhận được.",
+        "Chọn một hoặc hai màu đặc trưng, ghi vì sao chọn. Dùng đúng màu này cho sơ đồ và các bài sau."
        ],
-       "mau": "Công ty của em tên là ……, bán ……, cho khách là …… Đây là công ty giả lập.",
-       "vd": "Công ty của em tên là Tiệm bánh mì Nắng Sớm, bán bánh mì ăn sáng, cho khách là sinh viên và người đi làm. Đây là công ty giả lập."
+       "mau": "Tên tiếng Việt (in hoa) ……\nTên tiếng Anh ……\nTên viết tắt ……\nĐịa chỉ trụ sở chính ……\nĐiện thoại ……\nSlogan ……\nMàu đặc trưng ……, vì ……\nSản phẩm và khách hàng ……\nĐây là công ty giả lập.",
+       "vd": "Tên tiếng Việt là CÔNG TY TNHH BÁNH MÌ NẮNG SỚM.\nTên tiếng Anh là NANG SOM BAKERY COMPANY LIMITED.\nTên viết tắt là NANG SOM BAKERY.\nĐịa chỉ là số 00, đường A, phường B, Thành phố Hồ Chí Minh (giả định).\nĐiện thoại là 0900 000 000 (giả định).\nSlogan là Sáng no, ngày vui.\nMàu đặc trưng là vàng nắng và nâu vỏ bánh, vì gợi buổi sáng và ổ bánh mới ra lò.\nSản phẩm là bánh mì ăn sáng cho sinh viên và người đi làm.\nĐây là công ty giả lập."
       },
       {
        "lam": [
@@ -265,20 +269,49 @@
       }
      ],
      "trinh_bay": [
-      "Trang 1 là hồ sơ công ty gồm tên, món hàng, khách và câu trả lời việc 2.",
-      "Trang 2 kẻ bảng ba dòng là thời gian của em, thời gian của ngành, thời gian sau khi cải tiến, rồi viết nhận xét."
+      "Trang 1 trên cùng là hồ sơ công ty, mỗi mục một dòng, slogan viết to và tô màu đặc trưng. Dưới là câu trả lời việc 2.",
+      "Trang 2 kẻ bảng ba dòng là thời gian của em, thời gian của ngành, thời gian sau khi cải tiến, rồi viết nhận xét.",
+      "Cuối trang 2 vẽ sơ đồ công ty theo hình mẫu, ghi số vốn giả định bên cạnh."
      ],
      "loi": [
+      "Tên thiếu loại hình, ví dụ chỉ ghi Nắng Sớm mà không có Công ty TNHH.",
+      "Ghi số điện thoại hoặc địa chỉ thật của mình vào bài.",
       "Lẫn giá trị sử dụng với giá trị. Ăn no là giá trị sử dụng, giá 20.000 đồng không phải là giá trị sử dụng.",
       "Coi làm gấp hơn, mệt hơn là tăng năng suất. Đó là tăng cường độ lao động.",
       "Nghĩ rằng làm càng lâu thì món hàng càng có giá trị."
      ],
      "kiem": [
-      "Có tên công ty và chữ giả lập",
+      "Có tên tiếng Việt in hoa, tên tiếng Anh, tên viết tắt",
+      "Có địa chỉ, điện thoại và chữ giả định",
+      "Có slogan và màu đặc trưng kèm lý do",
       "Có ít nhất bốn loại lao động cụ thể",
       "Đủ hai con số thời gian và lý do",
-      "Trả lời cả hai trường hợp ở việc 4"
-     ]
+      "Trả lời cả hai trường hợp ở việc 4",
+      "Sơ đồ đủ bốn vị trí, đủ đường nối và có số vốn"
+     ],
+     "so_do": {
+      "ten": "Sơ đồ công ty, hình mẫu để vẽ theo",
+      "buoc": [
+       "Dùng thước. Vẽ một ô ở giữa, phía trên, ghi người quản lý.",
+       "Từ giữa cạnh dưới của ô đó kẻ một đường thẳng xuống.",
+       "Kẻ một đường ngang, rồi thả ba đường ngắn xuống.",
+       "Dưới mỗi đường ngắn vẽ một ô. Ba ô bằng nhau và thẳng hàng.",
+       "Trong mỗi ô ghi ba dòng là chức danh, số người, việc chính. Tô viền ô bằng màu đặc trưng của công ty.",
+       "Công ty có thêm vị trí thì vẽ thêm ô dưới người phụ trách trực tiếp."
+      ],
+      "hinh": [
+       {
+        "src": "img/so-do-cong-ty-vi-du.svg",
+        "alt": "Sơ đồ mẫu của Công ty TNHH Bánh mì Nắng Sớm. Người quản lý ở trên, bên dưới là thợ làm bánh, nhân viên bán hàng và kế toán kiêm mua hàng",
+        "chu": "Hình 1. Ví dụ đã điền, bốn vị trí"
+       },
+       {
+        "src": "img/so-do-cong-ty-khung.svg",
+        "alt": "Khung sơ đồ trống gồm một ô trên và ba ô dưới, mỗi ô có ba dòng chức danh, số người, việc chính",
+        "chu": "Hình 2. Khung trống, em vẽ lại rồi điền công ty của mình"
+       }
+      ]
+     }
     }
    },
    "tom_tat": {
