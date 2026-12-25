@@ -1,0 +1,569 @@
+{
+ "course_id": "gdct",
+ "cach_doc": [
+  "Đọc bối cảnh trước, để biết ai nói, nói với ai, lúc nào.",
+  "Đọc đoạn trích hai lần. Lần đầu đọc liền mạch, lần sau gạch một câu em thấy quan trọng nhất.",
+  "Tự trả lời ba câu hỏi ra giấy, rồi mới mở gợi ý.",
+  "Mang câu trả lời đến lớp để trao đổi."
+ ],
+ "bai": [
+  {
+   "id": "1.1",
+   "tuan": 1,
+   "bai": null,
+   "ten": "Học để làm gì?",
+   "tac_gia": "Hồ Chí Minh, 1950",
+   "boi_canh": "Tháng 5 năm 1950, giữa cuộc kháng chiến chống Pháp, Hồ Chí Minh nói chuyện tại hội nghị toàn quốc về công tác huấn luyện và học tập. Người nghe là những người làm công tác huấn luyện cán bộ.",
+   "doan": [
+    "Học tập ở trường của Đoàn thể không phải như học ở các trường lối cũ, không phải có thầy thì học, thầy không đến thì đùa. Phải biết tự động học tập.",
+    "Học để hành: Học với hành phải đi đôi. Học mà không hành thì học vô ích. Hành mà không học thì hành không trôi chảy.",
+    "Học ở trường, học ở sách vở, học lẫn nhau và học nhân dân, không học nhân dân là một thiếu sót rất lớn."
+   ],
+   "nguon": "Hồ Chí Minh Toàn tập, tập 6, tr. 360–361",
+   "url": "https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-6-273?categoryId=102001160",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Người nói đang nói với ai, trong hoàn cảnh nào? Hoàn cảnh đó giúp em hiểu vì sao phải “tự động học tập”?",
+     "g": "Người nghe làm công tác huấn luyện, trong lúc kháng chiến, thiếu người giảng. Không thể chờ có thầy mới học."
+    },
+    {
+     "c": "Đoạn trích nêu những nơi nào có thể học? Nơi nào được nhấn mạnh hơn cả?",
+     "g": "Trường, sách vở, học lẫn nhau, học nhân dân. Câu cuối nhấn mạnh học nhân dân."
+    },
+    {
+     "c": "Nêu một điều em đã học nhưng chưa làm được. Em sẽ “hành” điều đó thế nào trong học kỳ này?",
+     "g": "Viết một việc cụ thể, có thời hạn và cách tự kiểm tra."
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "tuan": 2,
+   "bai": 1,
+   "ten": "Điếu văn trước mộ Các Mác",
+   "tac_gia": "Ph. Ăngghen, 1883",
+   "boi_canh": "Các Mác mất ngày 14 tháng 3 năm 1883 tại Luân Đôn. Ba ngày sau, Ph. Ăngghen đọc bài phát biểu này bên mộ bạn mình ở nghĩa trang Highgate.",
+   "doan": [
+    "Đác-uyn đã tìm ra quy luật phát triển của giới tự nhiên hữu cơ, còn Mác tìm ra quy luật phát triển của lịch sử loài người. Đó là một sự thật giản đơn, từ trước đến nay bị các lớp tư tưởng phủ kín: con người trước hết phải ăn, uống, có chỗ ở và quần áo mặc, rồi mới có thể làm chính trị, khoa học, nghệ thuật, tôn giáo […].",
+    "Nhưng chưa phải là hết. Mác còn tìm ra quy luật vận động riêng của phương thức sản xuất tư bản chủ nghĩa ngày nay và của xã hội tư sản do phương thức ấy tạo ra. Việc phát hiện ra giá trị thặng dư đã bất ngờ rọi ánh sáng vào vấn đề mà mọi nghiên cứu trước đó, của các nhà kinh tế học tư sản cũng như của các nhà phê phán xã hội chủ nghĩa, đều mò mẫm trong bóng tối."
+   ],
+   "nguon": "Ph. Ăngghen, Bài phát biểu trước mộ Các Mác, 17/3/1883 (bản tiếng Anh, marxists.org)",
+   "url": "https://www.marxists.org/archive/marx/works/1883/death/burial.htm",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Ai viết, viết trong dịp nào? Điều đó có thể ảnh hưởng thế nào đến giọng văn?",
+     "g": "Người viết là bạn và cộng sự của Mác, nói trong tang lễ. Giọng văn ca ngợi, nên cần đọc thêm nguồn khác khi đánh giá."
+    },
+    {
+     "c": "Ăngghen nêu hai phát hiện nào của Mác? Mỗi phát hiện gọi tên bằng một câu ngắn.",
+     "g": "Quy luật phát triển của lịch sử (đời sống vật chất là nền tảng) và giá trị thặng dư."
+    },
+    {
+     "c": "Tìm một ví dụ quanh em cho thấy người ta phải lo ăn ở trước rồi mới lo được việc khác. Có trường hợp nào ngược lại không?",
+     "g": "Ví dụ, sinh viên làm thêm để trả tiền trọ. Trường hợp ngược lại, người chịu thiếu thốn vì một niềm tin. Hãy thử giải thích cả hai."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "id": "3.1",
+   "tuan": 3,
+   "bai": 1,
+   "ten": "Luận cương về Phoi-ơ-bắc, luận điểm 2 và 11",
+   "tac_gia": "C. Mác, 1845",
+   "boi_canh": "Mùa xuân năm 1845, C. Mác ghi 11 luận điểm ngắn vào sổ tay khi ở Brúc-xen. Ông không đem in lúc còn sống. Hai luận điểm dưới đây nói về vai trò của thực tiễn.",
+   "doan": [
+    "Luận điểm 2. Vấn đề tư duy của con người có đạt tới chân lý khách quan hay không, hoàn toàn không phải là một vấn đề lý luận mà là một vấn đề thực tiễn. Chính trong thực tiễn mà con người phải chứng minh chân lý, nghĩa là chứng minh tính hiện thực và sức mạnh, tính trần thế của tư duy mình. […]",
+    "Luận điểm 11. Các nhà triết học chỉ mới giải thích thế giới bằng nhiều cách khác nhau, vấn đề là cải biến thế giới."
+   ],
+   "nguon": "C. Mác, Thesen über Feuerbach, 1845 (nguyên văn tiếng Đức, marxists.org)",
+   "url": "https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm",
+   "tu_kho": [
+    [
+     "Tính trần thế",
+     "Tính thực tế, thuộc về đời sống này, không ở đâu xa vời"
+    ]
+   ],
+   "hoi": [
+    {
+     "c": "Đây là ghi chép riêng, không phải sách đã in. Điều đó giải thích thế nào về cách viết rất ngắn?",
+     "g": "Viết cho chính mình nên cô đọng, thiếu ví dụ. Người đọc phải tự nối ý."
+    },
+    {
+     "c": "Theo luận điểm 2, muốn biết một ý nghĩ đúng hay sai thì phải làm gì?",
+     "g": "Đem ý nghĩ đó ra thực tiễn để kiểm tra, không chỉ tranh luận trên lời."
+    },
+    {
+     "c": "Một bạn nói: “Quán của mình chắc chắn đông khách.” Em đề nghị bạn kiểm tra câu nói đó trong thực tiễn bằng cách nào?",
+     "g": "Bán thử một tuần, đếm khách, hỏi lý do mua hoặc không mua, rồi sửa kế hoạch."
+    }
+   ],
+   "dich": "tiếng Đức"
+  },
+  {
+   "id": "4.1",
+   "tuan": 4,
+   "bai": 1,
+   "ten": "Tiền công, giá cả và lợi nhuận, phần VIII",
+   "tac_gia": "C. Mác, 1865",
+   "boi_canh": "Tháng 6 năm 1865, C. Mác trình bày trước Hội đồng Trung ương của Quốc tế thứ nhất. Người nghe phần lớn là đại biểu công nhân, nên ông dùng một phép tính đơn giản về người thợ kéo sợi. “3 si-linh” là tiền Anh thời đó.",
+   "doan": [
+    "Nhưng người của chúng ta là một công nhân làm thuê. Vì vậy anh ta phải bán sức lao động của mình cho nhà tư bản. […] Nếu mỗi ngày anh ta làm sáu giờ, anh ta sẽ thêm vào bông một giá trị là 3 si-linh mỗi ngày. Giá trị được thêm vào hằng ngày ấy đúng bằng tiền công, hay giá cả sức lao động, mà anh ta nhận được hằng ngày. Nhưng trong trường hợp đó, nhà tư bản không thu được chút giá trị thặng dư hay sản phẩm thặng dư nào.",
+    "Vì vậy, nhà tư bản sẽ bắt anh ta làm việc, chẳng hạn, mười hai giờ mỗi ngày. Ngoài sáu giờ cần để bù lại tiền công, hay giá trị sức lao động của mình, anh ta còn phải làm thêm sáu giờ nữa, mà tôi gọi là những giờ lao động thặng dư. Lao động thặng dư ấy sẽ thể hiện ra ở giá trị thặng dư và sản phẩm thặng dư."
+   ],
+   "nguon": "C. Mác, Value, Price and Profit, phần VIII (nguyên văn tiếng Anh, marxists.org)",
+   "url": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch02.htm",
+   "tu_kho": [
+    [
+     "Giá trị thặng dư",
+     "Phần giá trị mới do người lao động tạo ra, vượt quá giá trị sức lao động của họ"
+    ]
+   ],
+   "hoi": [
+    {
+     "c": "Mác nói với ai? Vì sao ông chọn ví dụ người thợ kéo sợi và con số nhỏ?",
+     "g": "Người nghe là đại biểu công nhân. Ví dụ quen thuộc và số nhỏ giúp ai cũng tự tính được."
+    },
+    {
+     "c": "Trong 12 giờ, người thợ tạo ra bao nhiêu si-linh, nhận bao nhiêu, giá trị thặng dư là bao nhiêu? Tỷ suất giá trị thặng dư là bao nhiêu phần trăm?",
+     "g": "Tạo ra 6, nhận 3, giá trị thặng dư là 3 si-linh. Tỷ suất là 3 chia 3, bằng 100%."
+    },
+    {
+     "c": "Đoạn trích giả định điều gì? Ngày nay, máy móc, quản lý và rủi ro vốn được các nhà kinh tế khác giải thích ra sao?",
+     "g": "Mác giả định sức lao động được mua đúng giá trị và chỉ lao động sống tạo giá trị mới. Nhiều nhà kinh tế khác coi lợi nhuận còn là phần trả cho vốn, quản lý và rủi ro. Hãy nêu lập luận mạnh nhất của mỗi bên."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "id": "5.1",
+   "tuan": 5,
+   "bai": 1,
+   "ten": "Tuyên ngôn của Đảng Cộng sản, chương I",
+   "tac_gia": "C. Mác và Ph. Ăngghen, 1848",
+   "boi_canh": "Văn kiện được viết cho Liên đoàn những người cộng sản và in tại Luân Đôn đầu năm 1848, khi công nghiệp cơ khí đang lan rộng ở Tây Âu.",
+   "doan": [
+    "Giai cấp tư sản, tức là tư bản, lớn lên chừng nào thì giai cấp vô sản, giai cấp công nhân hiện đại, cũng phát triển chừng ấy. Đó là giai cấp những người lao động chỉ sống được khi kiếm được việc làm, và chỉ kiếm được việc làm khi lao động của họ làm tăng thêm tư bản.",
+    "Tất cả các phong trào lịch sử trước đây đều là phong trào của thiểu số, hoặc vì lợi ích của thiểu số. Phong trào vô sản là phong trào tự giác, độc lập của tuyệt đại đa số, vì lợi ích của tuyệt đại đa số."
+   ],
+   "nguon": "C. Mác và Ph. Ăngghen, Manifesto of the Communist Party, chương I (bản tiếng Anh năm 1888, marxists.org)",
+   "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Văn bản này là nghiên cứu khoa học, văn kiện chính trị, hay cả hai? Dấu hiệu nào cho em biết?",
+     "g": "Là văn kiện của một tổ chức chính trị, có phân tích xã hội và có lời kêu gọi. Xem người đặt viết, mục đích và giọng văn."
+    },
+    {
+     "c": "Theo đoạn trích, điều gì xác định một người thuộc giai cấp công nhân hiện đại?",
+     "g": "Sống nhờ bán sức lao động, và chỉ có việc khi lao động đó làm tăng tư bản."
+    },
+    {
+     "c": "Người giao hàng qua ứng dụng có giống người lao động trong đoạn trích không? Nêu một điểm giống và một điểm khác.",
+     "g": "Giống, thu nhập phụ thuộc việc làm hằng ngày. Khác, tự có xe, điện thoại, và quan hệ với ứng dụng còn đang được bàn luận."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "id": "6.1",
+   "tuan": 6,
+   "bai": 2,
+   "ten": "Cần kiệm liêm chính",
+   "tac_gia": "Hồ Chí Minh, 1949",
+   "boi_canh": "Bốn bài báo đăng trên báo Cứu quốc từ ngày 30 tháng 5 đến ngày 2 tháng 6 năm 1949, ký tên Lê Quyết Thắng. Khi đó cả nước đang kháng chiến và thiếu thốn.",
+   "doan": [
+    "Người có bốn đức: Cần, Kiệm, Liêm, Chính.",
+    "Muốn cho chữ Cần có nhiều kết quả hơn, thì phải có kế hoạch cho mọi công việc. Nghĩa là phải tính toán cẩn thận, sắp đặt gọn gàng.",
+    "Tiết kiệm không phải là bủn xỉn. Khi không nên tiêu xài thì một đồng xu cũng không nên tiêu. Khi có việc đáng làm, việc ích lợi cho đồng bào, cho Tổ quốc, thì dù bao nhiêu công, tốn bao nhiêu của, cũng vui lòng. Như thế mới đúng là kiệm.",
+    "Ngày nay, nước ta là Dân chủ Cộng hoà, chữ LIÊM có nghĩa rộng hơn; là mọi người đều phải LIÊM."
+   ],
+   "nguon": "Hồ Chí Minh Toàn tập, tập 6, tr. 117, 118, 123, 126",
+   "url": "https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-6-273?categoryId=102001160",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Vì sao tác giả viết thành bài báo ngắn, dùng nhiều ví dụ đời thường?",
+     "g": "Bài viết hướng tới đông đảo người dân, có người chưa hiểu rõ. Mục đích là để ai cũng hiểu và làm theo."
+    },
+    {
+     "c": "Theo đoạn trích, “kiệm” khác “bủn xỉn” ở chỗ nào?",
+     "g": "Kiệm là không tiêu việc không đáng, nhưng sẵn sàng chi cho việc đáng làm."
+    },
+    {
+     "c": "Trong công ty của nhóm em, nêu một khoản nên cắt và một khoản không nên cắt. Giải thích bằng chữ “kiệm”.",
+     "g": "Ví dụ, cắt in ấn thừa, không cắt đồ bảo hộ lao động."
+    }
+   ]
+  },
+  {
+   "id": "7.1",
+   "tuan": 7,
+   "bai": 3,
+   "ten": "Tuyên ngôn Độc lập",
+   "tac_gia": "Hồ Chí Minh đọc ngày 2/9/1945",
+   "boi_canh": "Đọc tại Quảng trường Ba Đình, Hà Nội, trước đồng bào và hướng tới các nước Đồng minh. Bản dưới đây theo báo Cứu quốc, số 36, ngày 5 tháng 9 năm 1945, nên có vài chữ khác bản ghi âm em từng nghe.",
+   "doan": [
+    "\"Tất cả mọi người đều sinh ra bình đẳng. Tạo hoá cho họ những quyền không ai có thể xâm phạm được, trong những quyền ấy, có quyền được sống, quyền tự do và quyền mưu cầu hạnh phúc\". Lời bất hủ ấy ở trong bản Tuyên ngôn Độc lập năm 1776 của nước Mỹ. Suy rộng ra, câu ấy có ý nghĩa là: Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng; dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do.",
+    "“Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thực đã thành một nước tự do và độc lập. Toàn thể dân Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập ấy”."
+   ],
+   "nguon": "Hồ Chí Minh Toàn tập, tập 4, tr. 1 và 3",
+   "url": "https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-4-271?categoryId=102001160",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Bản Tuyên ngôn hướng tới những ai? Vì sao mở đầu bằng lời của nước Mỹ?",
+     "g": "Hướng tới đồng bào và thế giới, trong đó có các nước Đồng minh. Dùng chính lẽ phải mà họ đã công nhận để bảo vệ quyền của Việt Nam."
+    },
+    {
+     "c": "Từ “mọi người” đến “các dân tộc”, lập luận đã mở rộng thế nào?",
+     "g": "Từ quyền của cá nhân suy ra quyền của dân tộc. Cụm “suy rộng ra” là bản lề của lập luận."
+    },
+    {
+     "c": "Tìm bản em học ở phổ thông, so một câu với bản này. Vì sao cùng một văn kiện lại có hai cách ghi?",
+     "g": "Một bản theo báo in năm 1945, một bản theo băng ghi âm về sau. Người đọc cần ghi rõ mình dùng bản nào."
+    }
+   ]
+  },
+  {
+   "id": "7.2",
+   "tuan": 7,
+   "bai": 3,
+   "ten": "Báo cáo chính trị tại Đại hội VI",
+   "tac_gia": "Ban Chấp hành Trung ương Đảng khóa V, tháng 12/1986",
+   "boi_canh": "Năm 1986, hàng hóa khan hiếm và giá cả tăng rất nhanh. Báo cáo này được trình tại Đại hội VI, đại hội mở đầu công cuộc đổi mới.",
+   "doan": [
+    "Thái độ của Đảng ta trong việc đánh giá tình hình là nhìn thẳng vào sự thật, đánh giá đúng sự thật, nói rõ sự thật.",
+    "Những sai lầm nói trên là những sai lầm nghiêm trọng và kéo dài về chủ trương, chính sách lớn, sai lầm về chỉ đạo chiến lược và tổ chức thực hiện.",
+    "Hai là, Đảng phải luôn luôn xuất phát từ thực tế, tôn trọng và hành động theo quy luật khách quan."
+   ],
+   "nguon": "Báo cáo chính trị trình Đại hội VI (Hệ thống tư liệu văn kiện Đảng)",
+   "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vi/bao-cao-chinh-tri-cua-ban-chap-hanh-trung-uong-dang-khoa-v-trinh-tai-dai-hoi-dai-bieu-toan-quoc-lan-thu-vi-cua-1491?categoryId=104000024",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Ai tự nhận sai lầm, và nói trước ai?",
+     "g": "Ban Chấp hành Trung ương nói trước Đại hội, cơ quan có quyền đánh giá mình."
+    },
+    {
+     "c": "Đoạn trích gọi sai lầm ở những mặt nào? Bài học rút ra là gì?",
+     "g": "Chủ trương, chính sách lớn, chỉ đạo chiến lược và tổ chức thực hiện. Bài học là xuất phát từ thực tế, theo quy luật khách quan."
+    },
+    {
+     "c": "Hỏi một người lớn tuổi: thời bao cấp mua gạo, vải thế nào? Lời kể khớp và khác bài học ở điểm nào?",
+     "g": "Xin phép trước khi hỏi, ghi năm và nơi ở của người kể. Ký ức một người là bằng chứng quý nhưng chưa đại diện cho cả nước."
+    }
+   ]
+  },
+  {
+   "id": "8.1",
+   "tuan": 8,
+   "bai": 4,
+   "ten": "Cương lĩnh năm 2011, đoạn về tám đặc trưng",
+   "tac_gia": "Đại hội XI của Đảng, 2011",
+   "boi_canh": "Cương lĩnh năm 1991 được bổ sung, phát triển tại Đại hội XI, tháng 1 năm 2011, sau 25 năm đổi mới.",
+   "doan": [
+    "Xã hội xã hội chủ nghĩa mà nhân dân ta xây dựng là một xã hội: Dân giàu, nước mạnh, dân chủ, công bằng, văn minh; do nhân dân làm chủ; có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ phù hợp; có nền văn hoá tiên tiến, đậm đà bản sắc dân tộc; con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện; các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển; có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo; có quan hệ hữu nghị và hợp tác với các nước trên thế giới."
+   ],
+   "nguon": "Cương lĩnh xây dựng đất nước (bổ sung, phát triển năm 2011), mục II.2 (Hệ thống tư liệu văn kiện Đảng)",
+   "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-xi/cuong-linh-xay-dung-dat-nuoc-trong-thoi-ky-qua-do-len-chu-nghia-xa-hoi-bo-sung-phat-trien-nam-2011-1528?categoryId=104000019",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Đoạn này mô tả điều đã có hay mục tiêu cần đạt? Từ nào cho em biết?",
+     "g": "Mục tiêu, vì văn bản viết “mà nhân dân ta xây dựng”."
+    },
+    {
+     "c": "Đếm các vế cách nhau bằng dấu chấm phẩy. Em gọi tên ngắn cho từng đặc trưng thế nào?",
+     "g": "Có tám vế. Ví dụ, mục tiêu chung, làm chủ, kinh tế, văn hóa, con người, dân tộc, nhà nước, đối ngoại."
+    },
+    {
+     "c": "Chọn một đặc trưng. Em cần xem số liệu hoặc quan sát nào để biết nơi em sống đã tiến bộ hay chưa?",
+     "g": "Ví dụ, đặc trưng con người có thể xem tỷ lệ hộ nghèo, số trạm y tế, chỗ học cho trẻ em."
+    }
+   ]
+  },
+  {
+   "id": "9.1",
+   "tuan": 9,
+   "bai": 5,
+   "ten": "Hiến pháp năm 2013, Điều 50 và khoản 1, 2 Điều 51",
+   "tac_gia": "Quốc hội khóa XIII, 2013",
+   "boi_canh": "Hiến pháp là luật cơ bản của Nhà nước. Chương III quy định về kinh tế, xã hội, văn hóa, giáo dục, khoa học, công nghệ và môi trường.",
+   "doan": [
+    "Điều 50. Nước Cộng hòa xã hội chủ nghĩa Việt Nam xây dựng nền kinh tế độc lập, tự chủ, phát huy nội lực, hội nhập, hợp tác quốc tế, gắn kết chặt chẽ với phát triển văn hóa, thực hiện tiến bộ và công bằng xã hội, bảo vệ môi trường, thực hiện công nghiệp hóa, hiện đại hóa đất nước.",
+    "Điều 51. 1. Nền kinh tế Việt Nam là nền kinh tế thị trường định hướng xã hội chủ nghĩa với nhiều hình thức sở hữu, nhiều thành phần kinh tế; kinh tế nhà nước giữ vai trò chủ đạo.",
+    "2. Các thành phần kinh tế đều là bộ phận cấu thành quan trọng của nền kinh tế quốc dân. Các chủ thể thuộc các thành phần kinh tế bình đẳng, hợp tác và cạnh tranh theo pháp luật."
+   ],
+   "nguon": "Hiến pháp năm 2013, Chương III (Cổng Thông tin điện tử Chính phủ)",
+   "url": "https://chinhphu.vn/hien-phap-nam-2013/chuong-iii-kinh-te-xa-hoi-van-hoa-giao-duc-khoa-hoc-cong-nghe-va-moi-truong-10052989",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Văn bản này có hiệu lực thế nào so với một bài báo hay lời phát biểu?",
+     "g": "Là luật cơ bản, mọi văn bản pháp luật khác phải phù hợp với Hiến pháp."
+    },
+    {
+     "c": "Ngoài tăng sản lượng, Điều 50 gắn kinh tế với những mục tiêu nào?",
+     "g": "Văn hóa, tiến bộ và công bằng xã hội, bảo vệ môi trường."
+    },
+    {
+     "c": "Một công ty nhỏ của tư nhân được Điều 51 bảo đảm điều gì? Điều đó giúp gì cho công ty của nhóm em?",
+     "g": "Bình đẳng, hợp tác và cạnh tranh theo pháp luật với các thành phần kinh tế khác."
+    }
+   ]
+  },
+  {
+   "id": "10.1",
+   "tuan": 10,
+   "bai": 5,
+   "ten": "Nghị quyết Đại hội XIV, đoạn về mô hình tăng trưởng mới",
+   "tac_gia": "Đại hội XIV của Đảng, 2026",
+   "boi_canh": "Nghị quyết được thông qua đầu năm 2026, đúng 40 năm sau khi bắt đầu đổi mới.",
+   "doan": [
+    "Xác lập mô hình tăng trưởng mới, đẩy mạnh công nghiệp hoá, hiện đại hoá, lấy khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số quốc gia là động lực chính; phát huy vai trò chủ đạo của kinh tế nhà nước, phát triển kinh tế tư nhân là một động lực quan trọng nhất […]."
+   ],
+   "nguon": "Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV của Đảng (Tạp chí Công Thương đăng toàn văn)",
+   "url": "https://tapchicongthuong.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-433080.htm",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Đây là văn bản mô tả kết quả hay đề ra định hướng? Vì sao cần phân biệt?",
+     "g": "Đề ra định hướng. Muốn biết kết quả phải xem số liệu thực hiện."
+    },
+    {
+     "c": "Đoạn trích nêu động lực chính là gì? Vai trò của kinh tế nhà nước và kinh tế tư nhân được viết khác nhau thế nào?",
+     "g": "Động lực chính là khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số. Kinh tế nhà nước giữ vai trò chủ đạo, kinh tế tư nhân là một động lực quan trọng nhất."
+    },
+    {
+     "c": "Công ty của nhóm em có thể tăng giá trị sản phẩm bằng công nghệ nào mà không cần tuyển thêm người?",
+     "g": "Ví dụ, nhận đơn qua điện thoại, theo dõi tồn kho bằng bảng tính, cải tiến công thức."
+    }
+   ]
+  },
+  {
+   "id": "11.1",
+   "tuan": 11,
+   "bai": 6,
+   "ten": "Hiến pháp Điều 64 và Nghị quyết 57, quan điểm thứ 5",
+   "tac_gia": "Quốc hội, 2013, và Bộ Chính trị, 2024",
+   "boi_canh": "Hai văn bản cách nhau 11 năm. Đặt cạnh nhau, em thấy việc bảo vệ Tổ quốc đã mở rộng sang không gian mạng.",
+   "doan": [
+    "Điều 64. Bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa là sự nghiệp của toàn dân. […] Cơ quan, tổ chức, công dân phải thực hiện đầy đủ nhiệm vụ quốc phòng và an ninh.",
+    "Nghị quyết 57-NQ/TW. Bảo đảm chủ quyền quốc gia trên không gian mạng; bảo đảm an ninh mạng, an ninh dữ liệu, an toàn thông tin của tổ chức và cá nhân là yêu cầu xuyên suốt, không thể tách rời trong quá trình phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia."
+   ],
+   "nguon": "Hiến pháp năm 2013, Chương IV. Nghị quyết 57-NQ/TW ngày 22/12/2024 (Báo Nhân Dân đăng toàn văn)",
+   "url": "https://nhandan.vn/nghi-quyet-cua-bo-chinh-tri-ve-dot-pha-phat-trien-khoa-hoc-cong-nghe-doi-moi-sang-tao-va-chuyen-doi-so-quoc-gia-post852360.html",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Hai văn bản do ai ban hành? Loại văn bản nào là luật, loại nào là chủ trương của Đảng?",
+     "g": "Hiến pháp do Quốc hội thông qua, là luật. Nghị quyết của Bộ Chính trị là chủ trương của Đảng."
+    },
+    {
+     "c": "Theo Điều 64, ai có trách nhiệm bảo vệ Tổ quốc?",
+     "g": "Toàn dân, trong đó có cơ quan, tổ chức và từng công dân."
+    },
+    {
+     "c": "Em giữ dữ liệu của những ai trong điện thoại? Nêu một việc làm ngay hôm nay để bảo vệ dữ liệu đó.",
+     "g": "Ví dụ, danh bạ, ảnh giấy tờ, thông tin khách. Bật xác thực hai lớp, xóa ảnh giấy tờ không cần."
+    }
+   ],
+   "url2": [
+    "https://chinhphu.vn/hien-phap-nam-2013/chuong-iv-bao-ve-to-quoc-10053008",
+    "Xem Điều 64"
+   ]
+  },
+  {
+   "id": "12.1",
+   "tuan": 12,
+   "bai": 6,
+   "ten": "Hiến pháp năm 2013, Điều 12",
+   "tac_gia": "Quốc hội khóa XIII, 2013",
+   "boi_canh": "Điều này đưa đường lối đối ngoại vào luật cơ bản của Nhà nước.",
+   "doan": [
+    "Nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện nhất quán đường lối đối ngoại độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; đa phương hóa, đa dạng hóa quan hệ, chủ động và tích cực hội nhập, hợp tác quốc tế trên cơ sở tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ, không can thiệp vào công việc nội bộ của nhau, bình đẳng, cùng có lợi […]."
+   ],
+   "nguon": "Hiến pháp năm 2013, Chương I (Cổng Thông tin điện tử Chính phủ)",
+   "url": "https://chinhphu.vn/hien-phap-nam-2013/chuong-i-che-do-chinh-tri-10052990",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Vì sao đường lối đối ngoại được ghi trong Hiến pháp chứ không chỉ trong bài phát biểu?",
+     "g": "Để bảo đảm tính lâu dài, nhất quán, ràng buộc các cơ quan nhà nước."
+    },
+    {
+     "c": "Tìm trong đoạn trích hai điều Việt Nam muốn làm và hai nguyên tắc làm cơ sở.",
+     "g": "Muốn làm: hội nhập, đa dạng hóa quan hệ. Nguyên tắc: tôn trọng chủ quyền, bình đẳng và cùng có lợi."
+    },
+    {
+     "c": "Công ty của nhóm em chỉ bán cho một nước. Từ chữ “đa dạng hóa”, em khuyên điều gì?",
+     "g": "Tìm thêm thị trường để giảm phụ thuộc. Lưu ý đây là phép so sánh, quan hệ giữa các quốc gia phức tạp hơn việc bán hàng."
+    }
+   ]
+  },
+  {
+   "id": "12.2",
+   "tuan": 12,
+   "bai": 7,
+   "ten": "Hiến pháp năm 2013, Điều 2",
+   "tac_gia": "Quốc hội khóa XIII, 2013",
+   "boi_canh": "Điều 2 nêu bản chất của Nhà nước và nguồn gốc của quyền lực nhà nước. Trong văn bản, chữ “Nhân dân” được viết hoa.",
+   "doan": [
+    "1. Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân.",
+    "2. Nước Cộng hòa xã hội chủ nghĩa Việt Nam do Nhân dân làm chủ; tất cả quyền lực nhà nước thuộc về Nhân dân mà nền tảng là liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức.",
+    "3. Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
+   ],
+   "nguon": "Hiến pháp năm 2013, Chương I (Cổng Thông tin điện tử Chính phủ)",
+   "url": "https://chinhphu.vn/hien-phap-nam-2013/chuong-i-che-do-chinh-tri-10052990",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Theo khoản 2, quyền lực nhà nước thuộc về ai?",
+     "g": "Thuộc về Nhân dân."
+    },
+    {
+     "c": "“Của Nhân dân, do Nhân dân, vì Nhân dân” khác nhau thế nào? Mỗi vế nêu một ví dụ.",
+     "g": "Của, dân là chủ. Do, dân bầu đại biểu và góp ý. Vì, chính sách phục vụ dân."
+    },
+    {
+     "c": "Khoản 3 dùng chữ “kiểm soát”. Trong công ty của nhóm em, ai kiểm soát người giữ tiền?",
+     "g": "Tách người thu tiền và người ghi sổ, có người thứ ba đối chiếu định kỳ."
+    }
+   ]
+  },
+  {
+   "id": "13.1",
+   "tuan": 13,
+   "bai": 7,
+   "ten": "Điều 8 Hiến pháp và phần tự đánh giá của Đại hội XIV",
+   "tac_gia": "Quốc hội, 2013, và Đại hội XIV của Đảng, 2026",
+   "boi_canh": "Đoạn thứ nhất nói Nhà nước phải thế nào. Đoạn thứ hai là đánh giá hạn chế khi thực hiện. Đọc cả hai để thấy khoảng cách giữa quy định và thực tế.",
+   "doan": [
+    "Điều 8. 2. Các cơ quan nhà nước, cán bộ, công chức, viên chức phải tôn trọng Nhân dân, tận tụy phục vụ Nhân dân, liên hệ chặt chẽ với Nhân dân, lắng nghe ý kiến và chịu sự giám sát của Nhân dân; kiên quyết đấu tranh chống tham nhũng, lãng phí và mọi biểu hiện quan liêu, hách dịch, cửa quyền.",
+    "Nghị quyết Đại hội XIV. Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa vẫn còn có mặt hạn chế. Sự phân công, phối hợp giữa các cơ quan nhà nước trong thực hiện quyền lập pháp, hành pháp, tư pháp có mặt chưa rõ ràng, thiếu chặt chẽ; hiệu lực, hiệu quả kiểm soát quyền lực nhà nước chưa cao."
+   ],
+   "nguon": "Hiến pháp năm 2013, Chương I. Nghị quyết Đại hội XIV của Đảng (Tạp chí Công Thương đăng toàn văn)",
+   "url": "https://tapchicongthuong.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-433080.htm",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Đoạn nào nêu quy định, đoạn nào nêu đánh giá? Từ nào giúp em phân biệt?",
+     "g": "Điều 8 dùng chữ “phải”. Nghị quyết dùng “còn có mặt hạn chế”, “chưa rõ ràng”, “chưa cao”."
+    },
+    {
+     "c": "Nghị quyết nêu hạn chế ở những điểm nào?",
+     "g": "Phân công, phối hợp giữa các cơ quan và hiệu quả kiểm soát quyền lực."
+    },
+    {
+     "c": "Kể một lần em hoặc gia đình làm thủ tục hành chính. Việc nào làm tốt, việc nào cần cải tiến? Viết một góp ý lịch sự, cụ thể.",
+     "g": "Nêu việc, thời gian, đề xuất. Không ghi tên cá nhân."
+    }
+   ],
+   "url2": [
+    "https://chinhphu.vn/hien-phap-nam-2013/chuong-i-che-do-chinh-tri-10052990",
+    "Xem Điều 8"
+   ]
+  },
+  {
+   "id": "14.1",
+   "tuan": 14,
+   "bai": 8,
+   "ten": "Thư gửi Đại hội các dân tộc thiểu số miền Nam tại Plâycu",
+   "tac_gia": "Hồ Chí Minh, 19/4/1946",
+   "boi_canh": "Nước Việt Nam Dân chủ Cộng hòa mới ra đời được hơn bảy tháng, quân Pháp đã đánh chiếm trở lại Nam Bộ. Hồ Chí Minh không đến dự được nên gửi thư.",
+   "doan": [
+    "Đồng bào Kinh hay Thổ, Mường hay Mán, Gia Rai hay Ê Đê, Xê Đăng hay Ba Na và các dân tộc thiểu số khác, đều là con cháu Việt Nam, đều là anh em ruột thịt. Chúng ta sống chết có nhau, sướng khổ cùng nhau, no đói giúp nhau.",
+    "Trước kia chúng ta xa cách nhau, một là vì thiếu dây liên lạc, hai là vì có kẻ xui giục để chia rẽ chúng ta. Ngày nay, nước Việt Nam là nước chung của chúng ta.",
+    "Sông có thể cạn, núi có thể mòn, nhưng lòng đoàn kết của chúng ta không bao giờ giảm bớt."
+   ],
+   "nguon": "Hồ Chí Minh Toàn tập, tập 4, tr. 249–250",
+   "url": "https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-4-271?categoryId=102001160",
+   "tu_kho": [
+    [
+     "Thổ, Mán",
+     "Tên gọi cũ năm 1946. Nay gọi là dân tộc Tày và dân tộc Dao"
+    ]
+   ],
+   "hoi": [
+    {
+     "c": "Thư viết cho ai, vào lúc nào? Vì sao lúc đó đoàn kết là việc cấp bách?",
+     "g": "Viết cho đồng bào các dân tộc thiểu số miền Nam, khi nền độc lập còn non trẻ và bị đe dọa."
+    },
+    {
+     "c": "Bức thư nêu hai nguyên nhân nào khiến các dân tộc từng xa cách nhau?",
+     "g": "Thiếu dây liên lạc và có kẻ xui giục chia rẽ."
+    },
+    {
+     "c": "Lớp hoặc nơi em làm có người từ nhiều vùng miền. Hai nguyên nhân trên còn xuất hiện không? Em làm được một việc gì?",
+     "g": "Ví dụ, ít nói chuyện nên hiểu lầm giọng nói, thói quen. Xếp nhóm lẫn vùng miền, không chia sẻ lời chê bai vùng miền trên mạng."
+    }
+   ]
+  },
+  {
+   "id": "14.2",
+   "tuan": 14,
+   "bai": 9,
+   "ten": "Hiến pháp năm 2013, Điều 15 và Điều 35",
+   "tac_gia": "Quốc hội khóa XIII, 2013",
+   "boi_canh": "Chương II nói về quyền con người, quyền và nghĩa vụ cơ bản của công dân. Điều 35 liên quan trực tiếp tới việc đi làm của em.",
+   "doan": [
+    "Điều 15. 1. Quyền công dân không tách rời nghĩa vụ công dân. 2. Mọi người có nghĩa vụ tôn trọng quyền của người khác.",
+    "Điều 35. 1. Công dân có quyền làm việc, lựa chọn nghề nghiệp, việc làm và nơi làm việc. 2. Người làm công ăn lương được bảo đảm các điều kiện làm việc công bằng, an toàn; được hưởng lương, chế độ nghỉ ngơi."
+   ],
+   "nguon": "Hiến pháp năm 2013, Chương II (Cổng Thông tin điện tử Chính phủ)",
+   "url": "https://chinhphu.vn/hien-phap-nam-2013/chuong-ii-quyen-con-nguoi-quyen-va-nghia-vu-co-ban-cua-cong-dan-10053009",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Vì sao Điều 15 đặt quyền và nghĩa vụ cạnh nhau?",
+     "g": "Quyền của người này chỉ được bảo đảm khi người khác làm tròn nghĩa vụ."
+    },
+    {
+     "c": "Theo Điều 35, người làm công ăn lương được bảo đảm những gì?",
+     "g": "Điều kiện làm việc công bằng, an toàn, được hưởng lương và chế độ nghỉ ngơi."
+    },
+    {
+     "c": "Em đi làm thêm và được yêu cầu bỏ đồ bảo hộ cho nhanh. Dựa vào hai điều trên, em nói gì với quản lý?",
+     "g": "Nêu quyền được làm việc an toàn, nêu nghĩa vụ giữ an toàn cho người khác, đề nghị cách làm khác vẫn kịp tiến độ."
+    }
+   ]
+  },
+  {
+   "id": "15.1",
+   "tuan": 15,
+   "bai": null,
+   "ten": "Di chúc",
+   "tac_gia": "Hồ Chí Minh, 1965–1969",
+   "boi_canh": "Hồ Chí Minh viết và sửa trong nhiều năm, bản công bố ghi ngày 10 tháng 5 năm 1969. Đoạn này nói trực tiếp về thanh niên.",
+   "doan": [
+    "ĐOÀN VIÊN VÀ THANH NIÊN ta nói chung là tốt, mọi việc đều hăng hái xung phong, không ngại khó khăn, có chí tiến thủ. Đảng cần phải chăm lo giáo dục đạo đức cách mạng cho họ, đào tạo họ thành những người thừa kế xây dựng chủ nghĩa xã hội vừa “hồng” vừa “chuyên”.",
+    "Điều mong muốn cuối cùng của tôi là: Toàn Đảng, toàn dân ta đoàn kết phấn đấu, xây dựng một nước Việt Nam hoà bình, thống nhất, độc lập, dân chủ và giàu mạnh, và góp phần xứng đáng vào sự nghiệp cách mạng thế giới."
+   ],
+   "nguon": "Hồ Chí Minh Toàn tập, tập 15, tr. 622 và 624",
+   "url": "https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-15-282?categoryId=102001160",
+   "tu_kho": [
+    [
+     "Hồng, chuyên",
+     "Hồng chỉ phẩm chất, đạo đức. Chuyên chỉ trình độ nghề nghiệp"
+    ]
+   ],
+   "hoi": [
+    {
+     "c": "Người viết đang ở tuổi nào, trong hoàn cảnh nào? Điều đó cho thấy ông coi trọng việc gì?",
+     "g": "Ở tuổi 79, đất nước còn chiến tranh. Ông dành một đoạn cho thanh niên và lời cuối cho đoàn kết, xây dựng đất nước."
+    },
+    {
+     "c": "“Hồng” và “chuyên” nghĩa là gì? Vì sao phải có cả hai?",
+     "g": "Hồng là đạo đức, lý tưởng. Chuyên là giỏi nghề. Thiếu một trong hai thì khó phục vụ tốt."
+    },
+    {
+     "c": "Sau môn học, em tự đánh giá mình ở hai chữ này thế nào? Chọn một văn bản đã đọc trong 15 tuần giúp em nhìn rõ hơn điều đó.",
+     "g": "Nêu một bằng chứng cho mỗi chữ, và trích một câu ngắn có ghi nguồn."
+    }
+   ]
+  }
+ ]
+}
