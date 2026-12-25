@@ -1,5 +1,5 @@
-const C = 'hoc-tap-v32';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'tuan.json', 'tuan-ktct.json', 'tuan-qtkd.json', 'mon-ktud.json', 'mon-triet.json', 'du-lieu.json', 'thuyet-trinh.json', 'cach-hoc.json', 'nang-cao.json', 'tai-lieu-goc.json', 'nang-cao-ktct.json', 'nang-cao-qtkd.json', 'icon-192.png', 'icon-512.png',
+const C = 'hoc-tap-v34';
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'tuan.json', 'tuan-ktct.json', 'tuan-qtkd.json', 'tuan-qtkd-15.json', 'mon-ktud.json', 'mon-triet.json', 'du-lieu.json', 'thuyet-trinh.json', 'cach-hoc.json', 'nang-cao.json', 'tai-lieu-goc.json', 'nang-cao-ktct.json', 'nang-cao-qtkd.json', 'icon-192.png', 'icon-512.png',
   'img/hai-mat-lao-dong.svg', 'img/nang-suat.svg', 'img/h-t-h.svg', 'img/trao-doi.svg', 'img/tt-slide-chua-dat.svg', 'img/tt-slide-dat.svg', 'img/so-do-cong-ty-vi-du.svg', 'img/so-do-cong-ty-khung.svg',
   'img/tam-dac-trung.svg', 'img/vi-tri-nhiem-vu.svg', 'img/moc-doi-ngoai.svg', 'img/do-thi-a.svg', 'img/do-thi-b.svg', 'img/do-thi-c.svg', 'img/do-thi-d.svg',
   'img/qt-bon-chuc-nang.svg', 'img/qt-lewin.svg', 'img/qt-nam-luc-luong.svg', 'img/qt-chuc-nang.svg', 'img/qt-nhom.svg', 'img/qt-giao-tiep.svg', 'img/qt-maslow.svg', 'img/qt-kiem-soat.svg'];

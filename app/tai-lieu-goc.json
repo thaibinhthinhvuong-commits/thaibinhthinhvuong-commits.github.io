@@ -1044,7 +1044,8 @@
      "g": "Ví dụ, xếp quầy hợp lý, khách đợi ít, chủ bán thêm, nhân viên đỡ mệt và có thưởng."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "tuan10": 1
   },
   {
    "mon": "qtkd",
@@ -1079,7 +1080,8 @@
      "c": "Nếu không có quy định này, chủ doanh nghiệp sẽ thay đổi quyết định nào?",
      "g": "Giảm đầu tư dài hạn, giữ tiền mặt, ngại mua máy móc lớn."
     }
-   ]
+   ],
+   "tuan10": 1
   },
   {
    "mon": "qtkd",
@@ -1115,7 +1117,8 @@
      "g": "Tự làm phần tạo khác biệt, đặt ngoài phần ai cũng làm được với giá rẻ hơn, có tính rủi ro phụ thuộc."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "tuan10": 2
   },
   {
    "mon": "qtkd",
@@ -1151,7 +1154,8 @@
      "c": "Tin tuyển dụng ghi “chỉ tuyển nam, dưới 25 tuổi, không tuyển người tỉnh X”. Em sửa lại thế nào?",
      "g": "Bỏ giới tính, tuổi, quê quán. Ghi yêu cầu thật của công việc, như bê được thùng 15 kg, làm ca tối."
     }
-   ]
+   ],
+   "tuan10": 2
   },
   {
    "mon": "qtkd",
@@ -1187,7 +1191,8 @@
      "g": "Phía có, cộng đồng được lợi lâu dài. Phía không, trách nhiệm phải bắt đầu từ người làm ra của cải."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "tuan10": 3
   },
   {
    "mon": "qtkd",
@@ -1223,7 +1228,8 @@
      "g": "Người quen cách cũ sợ mất vị trí. Cho làm thử, để người thấy lợi kể lại kết quả thật."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "tuan10": 3
   },
   {
    "mon": "qtkd",
@@ -1260,7 +1266,8 @@
      "g": "Kẻ hai cột, ghi ít nhất bốn lý do mỗi bên, gạch cặp ngang nhau rồi xem còn lại gì."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "tuan10": 4
   },
   {
    "mon": "qtkd",
@@ -1296,7 +1303,8 @@
      "c": "Lớp bán hàng gây quỹ một ngày. Việc nào phải làm trước, việc nào làm sau? Ai làm?",
      "g": "Trước là hỏi nhu cầu, xin phép, mua nguyên liệu. Sau là bày bàn, bán, kiểm tiền. Ghi tên người cho từng việc."
     }
-   ]
+   ],
+   "tuan10": 4
   },
   {
    "mon": "qtkd",
@@ -1332,7 +1340,8 @@
      "g": "Giá, giờ đông khách, điều khách phàn nàn. Tìm bằng cách quan sát, không gian lận."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "tuan10": 5
   },
   {
    "mon": "qtkd",
@@ -1370,7 +1379,8 @@
      "g": "Nhàm chán, mất linh hoạt, một người nghỉ là đứng cả dây. Tiệm nhỏ nên để mỗi người biết ít nhất hai việc."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "tuan10": 5
   },
   {
    "mon": "qtkd",
@@ -1407,7 +1417,8 @@
      "g": "Ví dụ, nhớ đúng năm món sau khi nghe một lần, chấm bằng thử việc 10 phút, ai cũng thử như nhau."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "tuan10": 6
   },
   {
    "mon": "qtkd",
@@ -1444,7 +1455,8 @@
      "c": "Nhóm em có một “khúc hỏng”. Trước khi trách tính cách, em kiểm tra ba điều gì?",
      "g": "Việc giao có rõ không, bạn ấy có đủ thời gian và kỹ năng không, phần đóng góp có ai nhìn thấy không."
     }
-   ]
+   ],
+   "tuan10": 7
   },
   {
    "mon": "qtkd",
@@ -1482,7 +1494,8 @@
      "g": "Ghi nhận trước cả nhóm, cho tự chọn ca, giao quyền xử lý khiếu nại nhỏ."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "tuan10": 8
   },
   {
    "mon": "qtkd",
@@ -1519,7 +1532,8 @@
      "g": "Thường chưa hợp. Nhóm mới cần chỉ dẫn rõ. Khi nhóm đã giỏi việc thì mới lùi lại."
     }
    ],
-   "dich": "tiếng Trung"
+   "dich": "tiếng Trung",
+   "tuan10": 8
   },
   {
    "mon": "qtkd",
@@ -1556,7 +1570,8 @@
      "g": "Ghi giờ vào và giờ nhận món của 20 khách giờ cao điểm. Quá thì tìm điểm nghẽn, sửa một bước rồi đo lại."
     }
    ],
-   "dich": "tiếng Pháp"
+   "dich": "tiếng Pháp",
+   "tuan10": 9
   },
   {
    "mon": "qtkd",
@@ -1591,7 +1606,8 @@
      "g": "Có thể thiếu kiểm soát chi phí hoặc dự đoán giá bán. Phải xem sổ sách mới kết luận được."
     }
    ],
-   "dich": "tiếng Pháp"
+   "dich": "tiếng Pháp",
+   "tuan10": 10
   }
  ]
 }
