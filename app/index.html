@@ -143,6 +143,7 @@
   .step .meta { font-family:var(--sans); font-size:.85rem; color:var(--ink-soft); margin:8px 0 0; line-height:1.5; }
   .step .tools { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
   .break { text-align:center; padding:12px; margin:20px 0 0; background:var(--right-bg); color:var(--right); font-weight:600; }
+  .apa { margin-top:4px; padding-left:22px; text-indent:-22px; overflow-wrap:anywhere; }
   .goc { margin:0 0 12px; padding:14px 16px; background:var(--paper); border-left:3px solid var(--accent); font-family:var(--serif); font-size:1.08rem; line-height:1.65; } .goc p { margin:0 0 12px; } .goc p:last-child { margin:0; } .gochoi { padding-left:22px; margin:0; } .gochoi li { margin:0 0 10px; line-height:1.55; }
   .cdlist { margin:14px 0 0; } .phan { font-size: 1.02rem; margin: 22px 0 10px; }
 .cdlist h4 { margin:0 0 8px; font-size:.95rem; }
@@ -227,7 +228,8 @@ async function data() {
 const cds = f => DATA.nc ? DATA.nc.chuyen_de.filter(f) : [];
 const cdRows = xs => { const d = P().cd || {}; return xs.map(x => `<button class="row" style="--c:${d[x.id] ? 'var(--right)' : 'var(--accent)'}" data-go="#/cd/${x.id}">${esc(x.ten)}<small>${d[x.id] ? 'Đã học' : esc(x.hoi)}</small></button>`).join(''); };
 // TÀI LIỆU GỐC: đoạn trích ngắn đọc trước giờ học, mỗi đoạn có ba câu hỏi
-const gocs = (mon, f) => DATA.goc && DATA.goc.course_id === mon ? DATA.goc.bai.filter(f) : [];
+const gocs = (mon, f) => DATA.goc ? DATA.goc.bai.filter(x => x.mon === mon && f(x)) : [];
+const nghieng = t => esc(t).replace(/\*([^*]+)\*/g, '<i>$1</i>').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>'); // dòng tham chiếu APA 7
 const gocRows = xs => { const d = P().goc || {}; return xs.length ? `<div class="cdlist"><h4>Tài liệu gốc, đọc trước khi đến lớp</h4>${xs.map(x => `<button class="row" style="--c:${d[x.id] ? 'var(--right)' : 'var(--accent)'}" data-go="#/goc/${x.id}">${esc(x.ten)}<small>${d[x.id] ? 'Đã đọc' : esc(x.tac_gia)}</small></button>`).join('')}</div>` : ''; };
 const TEN_BAI = {
   gdct: { 1: 'Bài 1. Khái quát về chủ nghĩa Mác - Lênin', 2: 'Bài 2. Khái quát về tư tưởng Hồ Chí Minh', 3: 'Bài 3. Những thành tựu của cách mạng Việt Nam dưới sự lãnh đạo của Đảng', 4: 'Bài 4. Đặc trưng và phương hướng xây dựng xã hội xã hội chủ nghĩa ở Việt Nam', 5: 'Bài 5. Phát triển kinh tế, xã hội, văn hóa, con người ở Việt Nam' },
@@ -496,7 +498,7 @@ async function viewBai(id) {
     ${tb && ss.length ? `${ss.map(secHTML).join('')}${hwHTML('1-3')}` : ss.length ? PERIODS.map(([per, name]) => { const xs = ss.filter(s => (s.period || '1-3') === per);
       return `<section class="period" aria-label="${name}"><h2 class="ph">${name}</h2><p class="sub">${xs.length ? `Mục ${xs.map(s => esc(s.code)).join(', ')}` : 'Chưa có mục'}</p>${xs.map(secHTML).join('')}${hwHTML(per)}</section>`; }).join('') : '<p class="lead">Nội dung bài này đang được cập nhật.</p>'}
     <div class="actions"><button class="btn" onclick="location.hash='#/on-tap/${l.id}'">Ôn tập bài này</button>${cardsOf(l.id).length ? `<button class="btn ghost" onclick="location.hash='#/the/${l.id}'">Thẻ ghi nhớ</button>` : ''}</div>
-    ${gocRows(gocs(l.course_id, x => x.bai == l.code))}
+    ${gocRows(gocs(l.course_id, x => [].concat(x.bai).some(b => b == l.code)))}
     ${cds(x => x.mon === l.course_id && x.bai == l.code).length ? `<div class="cdlist"><h4>Học nâng cao</h4>${cdRows(cds(x => x.mon === l.course_id && x.bai == l.code))}</div>` : ''}
     ${tb ? `<div class="pager">${vt > 0 ? `<button class="btn ghost small" data-go="#/bai/${anh[vt - 1].id}">‹ Bài ${esc(anh[vt - 1].code)}</button>` : '<span></span>'}${vt < anh.length - 1 ? `<button class="btn ghost small" data-go="#/bai/${anh[vt + 1].id}">Bài ${esc(anh[vt + 1].code)} ›</button>` : ''}</div>` : ''}
     ${mb.nguon ? `<p class="note">Nguồn đọc thêm. <a href="${esc(DATA.tuan[l.course_id].nguon_url)}" target="_blank" rel="noopener">${esc(mb.nguon)}</a> (tiếng Anh). Số liệu trong câu hỏi là giả định để luyện tập.</p>` : ''}
@@ -562,15 +564,15 @@ async function viewCD(id) {
 async function viewGoc(id) {
   tab('hoc'); progress(0, null);
   try { await data(); } catch (e) { return showError(e); }
-  const all = DATA.goc ? DATA.goc.bai : [], i = all.findIndex(x => x.id === id), x = all[i]; if (!x) { location.hash = '#/'; return; }
-  header('Tài liệu gốc', { label: `Tuần ${x.tuan}`, to: `#/tuan/${x.tuan}` });
+  const z = DATA.goc && DATA.goc.bai.find(x => x.id === id), all = z ? gocs(z.mon, () => true) : [], i = all.indexOf(z), x = z; if (!x) { location.hash = '#/'; return; }
+  header('Tài liệu gốc', { label: `Tuần ${x.tuan}`, to: `#/tuan/${maTuan(x.mon, x.tuan)}` });
   const done = () => !!(P().goc || {})[x.id];
   $view.innerHTML = `<h1>${esc(x.ten)}</h1><p class="lead">${esc(x.tac_gia)}</p>
     <section class="cd"><h2>Bối cảnh</h2><p>${esc(x.boi_canh)}</p></section>
     <section class="cd"><h2>Đoạn trích</h2><blockquote class="goc">${x.doan.map(t => `<p>${esc(t)}</p>`).join('')}</blockquote>
-      ${x.dich ? `<p class="note" style="margin-top:0">Đoạn này dịch từ ${esc(x.dich)} để học tập, không phải bản dịch chính thức. Khi trích dẫn trong bài làm, dùng bộ C. Mác và Ph. Ăngghen Toàn tập.</p>` : ''}
+      ${x.dich ? `<p class="note" style="margin-top:0">Đoạn này dịch từ ${esc(x.dich)} để học tập, không phải bản dịch chính thức.${/Mác|Ăngghen/.test(x.tac_gia) ? ' Khi trích dẫn trong bài làm, dùng bộ C. Mác và Ph. Ăngghen Toàn tập.' : ''}</p>` : ''}
       ${x.tu_kho.length ? `<dl class="tbl">${x.tu_kho.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>` : ''}
-      <p class="note" style="margin-top:8px">Nguồn. <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nguon)}</a>.${x.url2 ? ` <a href="${esc(x.url2[0])}" target="_blank" rel="noopener">${esc(x.url2[1])}</a>.` : ''} Dấu […] là chỗ đã lược bớt.</p></section>
+      ${x.apa ? `<p class="note" style="margin-top:8px">Trích trong bài. ${esc(x.apa[0])}</p><p class="note apa">${nghieng(x.apa[1])}</p>${x.doan.some(t => t.includes('[…]')) ? '<p class="note" style="margin-top:4px">Dấu […] là chỗ đã lược bớt.</p>' : ''}` : `<p class="note" style="margin-top:8px">Nguồn. <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nguon)}</a>.${x.url2 ? ` <a href="${esc(x.url2[0])}" target="_blank" rel="noopener">${esc(x.url2[1])}</a>.` : ''} Dấu […] là chỗ đã lược bớt.</p>`}</section>
     <section class="cd"><h2>Ba câu hỏi khi đọc</h2><ol class="gochoi">${x.hoi.map(h => `<li>${esc(h.c)}<details class="hd"><summary>Xem gợi ý</summary><p>${esc(h.g)}</p></details></li>`).join('')}</ol></section>
     <details class="hd"><summary>Cách đọc một tài liệu gốc</summary><ol>${DATA.goc.cach_doc.map(t => `<li>${esc(t)}</li>`).join('')}</ol></details>
     <div class="actions"><button class="btn done-btn" id="xong" aria-pressed="${done()}">${done() ? 'Đã đọc' : 'Đánh dấu đã đọc'}</button></div>
@@ -762,7 +764,7 @@ function route() {
   let m;
   if ((m = h.match(/^#\/tuan\/([a-z]?\d+)/))) return viewTuan(m[1]);
   if ((m = h.match(/^#\/cd\/([a-z]?[\d.]+)/))) return viewCD(m[1]);
-  if ((m = h.match(/^#\/goc\/([\d.]+)/))) return viewGoc(m[1]);
+  if ((m = h.match(/^#\/goc\/([a-z]?[\d.]+)/))) return viewGoc(m[1]);
   if ((m = h.match(/^#\/nang-cao\/(?:(gdct|ktct|qtkd)\/)?(\d+)/))) return viewNangCao(m[1] || 'gdct', m[2]);
   if ((m = h.match(/^#\/bai\/(\d+)/))) return viewBai(m[1]);
   if ((m = h.match(/^#\/on-tap\/(\d+)/)) || (m = h.match(/^#bai\/(\d+)/))) return viewQuiz(m[1]);

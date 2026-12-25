@@ -1,5 +1,4 @@
 {
- "course_id": "gdct",
  "cach_doc": [
   "Đọc bối cảnh trước, để biết ai nói, nói với ai, lúc nào.",
   "Đọc đoạn trích hai lần. Lần đầu đọc liền mạch, lần sau gạch một câu em thấy quan trọng nhất.",
@@ -35,7 +34,8 @@
      "c": "Nêu một điều em đã học nhưng chưa làm được. Em sẽ “hành” điều đó thế nào trong học kỳ này?",
      "g": "Viết một việc cụ thể, có thời hạn và cách tự kiểm tra."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "2.1",
@@ -65,7 +65,8 @@
      "g": "Ví dụ, sinh viên làm thêm để trả tiền trọ. Trường hợp ngược lại, người chịu thiếu thốn vì một niềm tin. Hãy thử giải thích cả hai."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "mon": "gdct"
   },
   {
    "id": "3.1",
@@ -100,7 +101,8 @@
      "g": "Bán thử một tuần, đếm khách, hỏi lý do mua hoặc không mua, rồi sửa kế hoạch."
     }
    ],
-   "dich": "tiếng Đức"
+   "dich": "tiếng Đức",
+   "mon": "gdct"
   },
   {
    "id": "4.1",
@@ -135,7 +137,8 @@
      "g": "Mác giả định sức lao động được mua đúng giá trị và chỉ lao động sống tạo giá trị mới. Nhiều nhà kinh tế khác coi lợi nhuận còn là phần trả cho vốn, quản lý và rủi ro. Hãy nêu lập luận mạnh nhất của mỗi bên."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "mon": "gdct"
   },
   {
    "id": "5.1",
@@ -165,7 +168,8 @@
      "g": "Giống, thu nhập phụ thuộc việc làm hằng ngày. Khác, tự có xe, điện thoại, và quan hệ với ứng dụng còn đang được bàn luận."
     }
    ],
-   "dich": "tiếng Anh"
+   "dich": "tiếng Anh",
+   "mon": "gdct"
   },
   {
    "id": "6.1",
@@ -196,7 +200,8 @@
      "c": "Trong công ty của nhóm em, nêu một khoản nên cắt và một khoản không nên cắt. Giải thích bằng chữ “kiệm”.",
      "g": "Ví dụ, cắt in ấn thừa, không cắt đồ bảo hộ lao động."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "7.1",
@@ -225,7 +230,8 @@
      "c": "Tìm bản em học ở phổ thông, so một câu với bản này. Vì sao cùng một văn kiện lại có hai cách ghi?",
      "g": "Một bản theo báo in năm 1945, một bản theo băng ghi âm về sau. Người đọc cần ghi rõ mình dùng bản nào."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "7.2",
@@ -255,7 +261,8 @@
      "c": "Hỏi một người lớn tuổi: thời bao cấp mua gạo, vải thế nào? Lời kể khớp và khác bài học ở điểm nào?",
      "g": "Xin phép trước khi hỏi, ghi năm và nơi ở của người kể. Ký ức một người là bằng chứng quý nhưng chưa đại diện cho cả nước."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "8.1",
@@ -283,7 +290,8 @@
      "c": "Chọn một đặc trưng. Em cần xem số liệu hoặc quan sát nào để biết nơi em sống đã tiến bộ hay chưa?",
      "g": "Ví dụ, đặc trưng con người có thể xem tỷ lệ hộ nghèo, số trạm y tế, chỗ học cho trẻ em."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "9.1",
@@ -313,7 +321,8 @@
      "c": "Một công ty nhỏ của tư nhân được Điều 51 bảo đảm điều gì? Điều đó giúp gì cho công ty của nhóm em?",
      "g": "Bình đẳng, hợp tác và cạnh tranh theo pháp luật với các thành phần kinh tế khác."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "10.1",
@@ -341,7 +350,8 @@
      "c": "Công ty của nhóm em có thể tăng giá trị sản phẩm bằng công nghệ nào mà không cần tuyển thêm người?",
      "g": "Ví dụ, nhận đơn qua điện thoại, theo dõi tồn kho bằng bảng tính, cải tiến công thức."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "11.1",
@@ -374,7 +384,8 @@
    "url2": [
     "https://chinhphu.vn/hien-phap-nam-2013/chuong-iv-bao-ve-to-quoc-10053008",
     "Xem Điều 64"
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "12.1",
@@ -402,7 +413,8 @@
      "c": "Công ty của nhóm em chỉ bán cho một nước. Từ chữ “đa dạng hóa”, em khuyên điều gì?",
      "g": "Tìm thêm thị trường để giảm phụ thuộc. Lưu ý đây là phép so sánh, quan hệ giữa các quốc gia phức tạp hơn việc bán hàng."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "12.2",
@@ -432,7 +444,8 @@
      "c": "Khoản 3 dùng chữ “kiểm soát”. Trong công ty của nhóm em, ai kiểm soát người giữ tiền?",
      "g": "Tách người thu tiền và người ghi sổ, có người thứ ba đối chiếu định kỳ."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "13.1",
@@ -465,7 +478,8 @@
    "url2": [
     "https://chinhphu.vn/hien-phap-nam-2013/chuong-i-che-do-chinh-tri-10052990",
     "Xem Điều 8"
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "14.1",
@@ -500,7 +514,8 @@
      "c": "Lớp hoặc nơi em làm có người từ nhiều vùng miền. Hai nguyên nhân trên còn xuất hiện không? Em làm được một việc gì?",
      "g": "Ví dụ, ít nói chuyện nên hiểu lầm giọng nói, thói quen. Xếp nhóm lẫn vùng miền, không chia sẻ lời chê bai vùng miền trên mạng."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "14.2",
@@ -529,7 +544,8 @@
      "c": "Em đi làm thêm và được yêu cầu bỏ đồ bảo hộ cho nhanh. Dựa vào hai điều trên, em nói gì với quản lý?",
      "g": "Nêu quyền được làm việc an toàn, nêu nghĩa vụ giữ an toàn cho người khác, đề nghị cách làm khác vẫn kịp tiến độ."
     }
-   ]
+   ],
+   "mon": "gdct"
   },
   {
    "id": "15.1",
@@ -563,7 +579,1019 @@
      "c": "Sau môn học, em tự đánh giá mình ở hai chữ này thế nào? Chọn một văn bản đã đọc trong 15 tuần giúp em nhìn rõ hơn điều đó.",
      "g": "Nêu một bằng chứng cho mỗi chữ, và trích một câu ngắn có ghi nguồn."
     }
+   ],
+   "mon": "gdct"
+  },
+  {
+   "mon": "ktct",
+   "id": "k1.1",
+   "tuan": 1,
+   "bai": [
+    1
+   ],
+   "ten": "Lời tựa Tư bản, đoạn về trừu tượng hóa",
+   "tac_gia": "C. Mác, 1867",
+   "boi_canh": "C. Mác viết lời tựa này tại Luân Đôn ngày 25 tháng 7 năm 1867, cho lần xuất bản đầu tiên bằng tiếng Đức của quyển I bộ Tư bản. Ông giải thích vì sao chương đầu, chương về hàng hóa, lại khó.",
+   "doan": [
+    "Trong việc phân tích các hình thái kinh tế, cả kính hiển vi lẫn thuốc thử hóa học đều không dùng được. Sức trừu tượng hóa phải thay cho cả hai. Nhưng trong xã hội tư sản, hình thái hàng hóa của sản phẩm lao động, hay hình thái giá trị của hàng hóa, là hình thái tế bào của kinh tế."
+   ],
+   "apa": [
+    "(Marx, 1867/1887, Lời tựa)",
+    "Marx, K. (1887). *Capital: A critique of political economy* (Vol. 1; S. Moore & E. Aveling, Trans.; F. Engels, Ed.). Marxists Internet Archive. https://www.marxists.org/archive/marx/works/1867-c1/p1.htm (Original work published 1867)"
+   ],
+   "nguon": "Marx, K. (1887). Capital: A critique of political economy (Vol. 1; S. Moore & E. Aveling, Trans.; F. Engels, Ed.). Marxists Internet Archive. https://www.marxists.org/archive/marx/works/1867-c1/p1.htm (Original work published 1867)",
+   "url": "https://www.marxists.org/archive/marx/works/1867-c1/p1.htm",
+   "tu_kho": [
+    [
+     "Thuốc thử hóa học",
+     "Chất dùng trong phòng thí nghiệm để nhận biết chất khác"
+    ]
+   ],
+   "hoi": [
+    {
+     "c": "Mác viết đoạn này để báo trước điều gì cho người đọc?",
+     "g": "Báo trước rằng chương đầu khó, và nói cách làm việc của nhà kinh tế khác nhà khoa học tự nhiên."
+    },
+    {
+     "c": "Vì sao ông ví hàng hóa với tế bào?",
+     "g": "Tế bào là đơn vị nhỏ nhất của cơ thể. Hàng hóa là đơn vị nhỏ nhất để bắt đầu tìm hiểu nền kinh tế tư bản."
+    },
+    {
+     "c": "Em muốn biết vì sao quán gần trường đông khách. Em gạt bỏ yếu tố nào, giữ lại yếu tố nào?",
+     "g": "Gạt thời tiết của một ngày, chuyện riêng của chủ quán. Giữ vị trí, giá, chất lượng. Nói rõ vì sao gạt."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "ktct",
+   "id": "k2.1",
+   "tuan": 2,
+   "bai": [
+    2
+   ],
+   "ten": "Tư bản, chương 1, thời gian lao động xã hội cần thiết",
+   "tac_gia": "C. Mác, 1867",
+   "boi_canh": "Trong chương về hàng hóa, Mác trả lời một câu hỏi dễ gây nhầm. Nếu giá trị do lao động quyết định thì người làm càng chậm, hàng càng có giá trị sao?",
+   "doan": [
+    "Thời gian lao động xã hội cần thiết là thời gian đòi hỏi để sản xuất ra một món hàng trong những điều kiện sản xuất bình thường, với trình độ thành thạo trung bình và cường độ trung bình vào lúc đó.",
+    "Việc đưa máy dệt chạy hơi nước vào nước Anh có lẽ đã giảm đi một nửa số lao động cần để dệt một lượng sợi nhất định thành vải. Người thợ dệt tay, trên thực tế, vẫn cần thời gian như trước. Nhưng sản phẩm một giờ lao động của họ, sau sự thay đổi ấy, chỉ còn đại diện cho nửa giờ lao động xã hội, và vì vậy tụt xuống còn một nửa giá trị trước kia."
+   ],
+   "apa": [
+    "(Marx, 1867/1887, Chương 1, Mục 1)",
+    "Marx, K. (1887). *Capital: A critique of political economy* (Vol. 1; S. Moore & E. Aveling, Trans.; F. Engels, Ed.). Marxists Internet Archive. https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm (Original work published 1867)"
+   ],
+   "nguon": "Marx, K. (1887). Capital: A critique of political economy (Vol. 1; S. Moore & E. Aveling, Trans.; F. Engels, Ed.). Marxists Internet Archive. https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm (Original work published 1867)",
+   "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Mác dùng sự kiện có thật nào để giải thích khái niệm?",
+     "g": "Máy dệt chạy hơi nước ở Anh cạnh tranh với thợ dệt tay."
+    },
+    {
+     "c": "Thợ dệt tay vẫn làm một giờ như cũ. Vì sao giá trị họ tạo ra chỉ còn một nửa?",
+     "g": "Xã hội chỉ công nhận thời gian trung bình. Khi trung bình giảm một nửa, phần làm chậm hơn không được công nhận."
+    },
+    {
+     "c": "Trong ngành của em, công cụ mới nào đang đóng vai trò của máy dệt? Người làm theo cách cũ nên làm gì?",
+     "g": "Ví dụ, phần mềm kế toán, máy cắt tự động. Học công cụ mới, hoặc chuyển sang phần việc mà khách trả tiền cho tay nghề riêng."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "ktct",
+   "id": "k3.1",
+   "tuan": 3,
+   "bai": [
+    2
+   ],
+   "ten": "Tiền công, giá cả và lợi nhuận, phần VI, giá cả và giá trị",
+   "tac_gia": "C. Mác, 1865",
+   "boi_canh": "Tháng 6 năm 1865, Mác trình bày trước Hội đồng Trung ương của Quốc tế thứ nhất. Đoạn này nói về quan hệ giữa giá thị trường và giá trị.",
+   "doan": [
+    "Những dao động của giá cả thị trường, lúc lên cao hơn, lúc xuống thấp hơn giá trị hay giá cả tự nhiên, tùy thuộc vào những biến động của cung và cầu. […]",
+    "Nếu cung và cầu cân bằng nhau thì giá cả thị trường của hàng hóa sẽ phù hợp với giá cả tự nhiên của chúng, nghĩa là với giá trị của chúng, do những lượng lao động tương ứng cần để sản xuất ra chúng quyết định."
+   ],
+   "apa": [
+    "(Marx, 1865/1898, Phần VI)",
+    "Marx, K. (1898). *Value, price and profit* (E. M. Aveling, Ed.). Marxists Internet Archive. https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch02.htm (Original work presented 1865)"
+   ],
+   "nguon": "Marx, K. (1898). Value, price and profit (E. M. Aveling, Ed.). Marxists Internet Archive. https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch02.htm (Original work presented 1865)",
+   "url": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch02.htm",
+   "tu_kho": [
+    [
+     "Giá cả tự nhiên",
+     "Cách gọi của Adam Smith, ở đây Mác dùng để chỉ giá trị biểu hiện bằng tiền"
+    ]
+   ],
+   "hoi": [
+    {
+     "c": "Người nghe của Mác là ai? Vì sao họ quan tâm đến giá cả?",
+     "g": "Đại biểu công nhân. Giá hàng quyết định đồng lương mua được bao nhiêu."
+    },
+    {
+     "c": "Theo đoạn trích, cung cầu quyết định điều gì, lao động quyết định điều gì?",
+     "g": "Cung cầu làm giá lên xuống quanh giá trị. Lượng lao động quyết định mức mà giá dao động quanh đó."
+    },
+    {
+     "c": "Giá rau tăng gấp đôi sau mưa lớn. Phần nào là do cung cầu? Vài tuần sau em đoán giá về đâu?",
+     "g": "Rau ít đi nên giá tăng. Khi vườn thu hoạch lại, giá có xu hướng về gần mức hao phí để trồng và chở."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "ktct",
+   "id": "k3.2",
+   "tuan": 3,
+   "bai": [
+    2
+   ],
+   "ten": "Của cải của các dân tộc, đoạn về bàn tay vô hình",
+   "tac_gia": "Adam Smith, 1776",
+   "boi_canh": "Adam Smith bàn về việc nhà buôn chọn đầu tư trong nước hay ngoài nước. Ông là đại diện của kinh tế chính trị cổ điển Anh, trường phái mà Mác kế thừa có phê phán.",
+   "doan": [
+    "Khi điều khiển hoạt động ấy sao cho sản phẩm của nó có giá trị lớn nhất, anh ta chỉ nhằm lợi ích của riêng mình. Và ở đây, cũng như trong nhiều trường hợp khác, anh ta được một bàn tay vô hình dẫn dắt để thúc đẩy một mục đích không hề nằm trong ý định của mình."
+   ],
+   "apa": [
+    "(Smith, 1776/2002, Quyển IV, Chương II)",
+    "Smith, A. (2002). *An inquiry into the nature and causes of the wealth of nations*. Project Gutenberg. https://www.gutenberg.org/ebooks/3300 (Original work published 1776)"
+   ],
+   "nguon": "Smith, A. (2002). An inquiry into the nature and causes of the wealth of nations. Project Gutenberg. https://www.gutenberg.org/ebooks/3300 (Original work published 1776)",
+   "url": "https://www.gutenberg.org/ebooks/3300",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Đoạn này nói về ai? Có phải Smith nói về mọi việc mua bán không?",
+     "g": "Nói về nhà buôn chọn nơi đầu tư. Ông viết “trong nhiều trường hợp”, không viết “mọi trường hợp”."
+    },
+    {
+     "c": "“Mục đích không nằm trong ý định” là mục đích nào?",
+     "g": "Lợi ích chung của xã hội, tăng lên dù người kinh doanh chỉ lo lợi riêng."
+    },
+    {
+     "c": "Nêu một trường hợp lợi riêng giúp ích cho xã hội và một trường hợp gây hại. Khi gây hại thì ai nên can thiệp?",
+     "g": "Mở quán đáp ứng nhu cầu là có ích. Xả thải ra kênh là có hại, cần pháp luật và Nhà nước. Đó là khuyết tật của thị trường."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "ktct",
+   "id": "k4.1",
+   "tuan": 4,
+   "bai": [
+    3
+   ],
+   "ten": "Tư bản, chương 6, người lao động tự do theo hai nghĩa",
+   "tac_gia": "C. Mác, 1867",
+   "boi_canh": "Mác tìm xem người có tiền mua được thứ hàng hóa nào mà khi sử dụng lại tạo ra giá trị lớn hơn. Đó là sức lao động. Đoạn này nêu điều kiện để sức lao động trở thành hàng hóa.",
+   "doan": [
+    "Để tiền của mình chuyển hóa thành tư bản, người có tiền phải gặp được trên thị trường người lao động tự do, tự do theo hai nghĩa. Một mặt, là con người tự do, anh ta có thể chi phối sức lao động của mình như hàng hóa của riêng mình. Mặt khác, anh ta không có hàng hóa nào khác để bán, thiếu mọi thứ cần thiết để sử dụng sức lao động của mình."
+   ],
+   "apa": [
+    "(Marx, 1867/1887, Chương 6)",
+    "Marx, K. (1887). *Capital: A critique of political economy* (Vol. 1; S. Moore & E. Aveling, Trans.; F. Engels, Ed.). Marxists Internet Archive. https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm (Original work published 1867)"
+   ],
+   "nguon": "Marx, K. (1887). Capital: A critique of political economy (Vol. 1; S. Moore & E. Aveling, Trans.; F. Engels, Ed.). Marxists Internet Archive. https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm (Original work published 1867)",
+   "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Hai nghĩa của chữ “tự do” ở đây là gì?",
+     "g": "Tự do về thân thể, được bán sức lao động của mình. Và “tự do” khỏi tư liệu sản xuất, tức là không có gì khác để sống."
+    },
+    {
+     "c": "Người nông nô thời phong kiến thiếu điều kiện nào? Người thợ mộc có xưởng riêng thiếu điều kiện nào?",
+     "g": "Nông nô thiếu tự do thân thể. Thợ mộc có xưởng thì có tư liệu sản xuất, không buộc phải bán sức lao động."
+    },
+    {
+     "c": "Bạn chạy xe qua ứng dụng có xe và điện thoại của mình. Bạn ấy bán sức lao động hay bán dịch vụ? Nêu một lý do cho mỗi ý.",
+     "g": "Bán dịch vụ, vì có xe và tự chọn giờ. Bán sức lao động, vì giá và cách làm do ứng dụng quyết định. Đây là vấn đề còn tranh luận."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "ktct",
+   "id": "k5.1",
+   "tuan": 5,
+   "bai": [
+    3
+   ],
+   "ten": "Tiền công, giá cả và lợi nhuận, phần XIII, về ngày lao động",
+   "tac_gia": "C. Mác, 1865",
+   "boi_canh": "Khi Mác nói đoạn này, độ dài ngày lao động đang là vấn đề đấu tranh lớn của công nhân Anh. Ông giải thích vì sao ngày lao động cần có giới hạn.",
+   "doan": [
+    "Xu hướng thường xuyên của tư bản là kéo dài ngày lao động đến mức tối đa mà thể lực cho phép, vì lao động thặng dư, và do đó lợi nhuận sinh ra từ đó, sẽ tăng lên theo cùng mức độ ấy. […]",
+    "Thời gian là khoảng không gian cho con người phát triển."
+   ],
+   "apa": [
+    "(Marx, 1865/1898, Phần XIII)",
+    "Marx, K. (1898). *Value, price and profit* (E. M. Aveling, Ed.). Marxists Internet Archive. https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch03.htm (Original work presented 1865)"
+   ],
+   "nguon": "Marx, K. (1898). Value, price and profit (E. M. Aveling, Ed.). Marxists Internet Archive. https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch03.htm (Original work presented 1865)",
+   "url": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch03.htm",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Đoạn trích nói đến phương pháp sản xuất giá trị thặng dư nào?",
+     "g": "Phương pháp tuyệt đối, tức là kéo dài ngày lao động."
+    },
+    {
+     "c": "Câu “Thời gian là khoảng không gian cho con người phát triển” bổ sung điều gì cho phép tính giờ công?",
+     "g": "Giờ nghỉ không phải là giờ bỏ phí. Đó là thời gian để học, sống với gia đình, hồi phục."
+    },
+    {
+     "c": "Công ty em cần thêm 20% sản lượng. Nêu một cách không kéo dài giờ làm. Cách đó thuộc phương pháp nào?",
+     "g": "Đổi quy trình, mua dụng cụ, đào tạo. Nếu lan ra các ngành làm hàng thiết yếu thì thành phương pháp tương đối, còn riêng công ty em thì thu được phần siêu ngạch."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "ktct",
+   "id": "k6.1",
+   "tuan": 6,
+   "bai": [
+    4
+   ],
+   "ten": "Chủ nghĩa đế quốc, giai đoạn tột cùng của chủ nghĩa tư bản, chương VII",
+   "tac_gia": "V.I. Lênin, viết năm 1916",
+   "boi_canh": "Lênin viết tác phẩm này trong Chiến tranh thế giới thứ nhất. Trước khi nêu năm đặc điểm, ông nhắc rằng định nghĩa ngắn tuy tiện nhưng không đủ.",
+   "doan": [
+    "Tập trung sản xuất và tư bản đạt đến mức tạo ra những tổ chức độc quyền có vai trò quyết định trong đời sống kinh tế.",
+    "Tư bản ngân hàng hợp nhất với tư bản công nghiệp, và trên cơ sở tư bản tài chính ấy hình thành bọn đầu sỏ tài chính.",
+    "Xuất khẩu tư bản, khác với xuất khẩu hàng hóa, trở nên đặc biệt quan trọng.",
+    "Hình thành những liên minh độc quyền quốc tế của các nhà tư bản chia nhau thế giới.",
+    "Các cường quốc tư bản lớn nhất đã phân chia xong lãnh thổ thế giới."
+   ],
+   "apa": [
+    "(Lenin, 1917/1963, Chương VII)",
+    "Lenin, V. I. (1963). *Imperialism, the highest stage of capitalism*. Marxists Internet Archive. https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm (Original work published 1917)"
+   ],
+   "nguon": "Lenin, V. I. (1963). Imperialism, the highest stage of capitalism. Marxists Internet Archive. https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm (Original work published 1917)",
+   "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+   "tu_kho": [
+    [
+     "Đầu sỏ tài chính",
+     "Nhóm rất nhỏ nắm cả ngân hàng lẫn công nghiệp"
+    ]
+   ],
+   "hoi": [
+    {
+     "c": "Tác phẩm viết trong hoàn cảnh nào? Hoàn cảnh ấy hiện ra ở đặc điểm nào?",
+     "g": "Trong chiến tranh giữa các cường quốc. Thấy rõ ở đặc điểm chia nhau thị trường và lãnh thổ."
+    },
+    {
+     "c": "Đặc điểm nào là gốc của các đặc điểm còn lại? Vì sao?",
+     "g": "Tập trung sản xuất dẫn tới độc quyền. Có độc quyền rồi mới có tư bản tài chính, xuất khẩu tư bản và chia thị trường."
+    },
+    {
+     "c": "Chọn một công ty công nghệ lớn. Đặc điểm nào còn thấy rõ, đặc điểm nào đã thay đổi?",
+     "g": "Tập trung và đầu tư ra nước ngoài còn rõ. Chia lãnh thổ đổi thành giành người dùng, dữ liệu, tiêu chuẩn kỹ thuật."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "ktct",
+   "id": "k7.1",
+   "tuan": 7,
+   "bai": [
+    5
+   ],
+   "ten": "Hiến pháp năm 2013, Điều 51, 52 và 57",
+   "tac_gia": "Quốc hội khóa XIII, 2013",
+   "boi_canh": "Hiến pháp ghi mô hình kinh tế của Việt Nam và cách Nhà nước xử lý lợi ích của người lao động và người sử dụng lao động.",
+   "doan": [
+    "Điều 51. 1. Nền kinh tế Việt Nam là nền kinh tế thị trường định hướng xã hội chủ nghĩa với nhiều hình thức sở hữu, nhiều thành phần kinh tế; kinh tế nhà nước giữ vai trò chủ đạo.",
+    "Điều 52. Nhà nước xây dựng và hoàn thiện thể chế kinh tế, điều tiết nền kinh tế trên cơ sở tôn trọng các quy luật thị trường […].",
+    "Điều 57. 2. Nhà nước bảo vệ quyền, lợi ích hợp pháp của người lao động, người sử dụng lao động và tạo điều kiện xây dựng quan hệ lao động tiến bộ, hài hòa và ổn định."
+   ],
+   "apa": [
+    "(Quốc hội, 2013, Điều 51, 52, 57)",
+    "Quốc hội. (2013). *Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam*. Cổng Thông tin điện tử Chính phủ. https://chinhphu.vn/hien-phap-nam-2013/chuong-iii-kinh-te-xa-hoi-van-hoa-giao-duc-khoa-hoc-cong-nghe-va-moi-truong-10052989"
+   ],
+   "nguon": "Quốc hội. (2013). Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cổng Thông tin điện tử Chính phủ. https://chinhphu.vn/hien-phap-nam-2013/chuong-iii-kinh-te-xa-hoi-van-hoa-giao-duc-khoa-hoc-cong-nghe-va-moi-truong-10052989",
+   "url": "https://chinhphu.vn/hien-phap-nam-2013/chuong-iii-kinh-te-xa-hoi-van-hoa-giao-duc-khoa-hoc-cong-nghe-va-moi-truong-10052989",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Điều nào nói về mô hình, điều nào nói về vai trò Nhà nước, điều nào nói về lợi ích?",
+     "g": "Điều 51 về mô hình, Điều 52 về vai trò Nhà nước, Điều 57 về lợi ích trong quan hệ lao động."
+    },
+    {
+     "c": "Điều 57 bảo vệ một bên hay cả hai bên? Từ nào cho biết?",
+     "g": "Cả hai. Văn bản ghi “người lao động, người sử dụng lao động” và chữ “hài hòa”."
+    },
+    {
+     "c": "Công ty em muốn bỏ thưởng cuối năm. Dựa vào chữ “hài hòa”, em đề nghị cách làm nào?",
+     "g": "Công khai kết quả, giữ một mức thưởng theo lợi nhuận, thống nhất tiêu chí trước với người lao động."
+    }
    ]
+  },
+  {
+   "mon": "ktct",
+   "id": "k8.1",
+   "tuan": 8,
+   "bai": [
+    6
+   ],
+   "ten": "Nghị quyết 57-NQ/TW, quan điểm 1 và 3",
+   "tac_gia": "Bộ Chính trị, 22/12/2024",
+   "boi_canh": "Nghị quyết về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia. Hai đoạn dưới đây nói về vai trò của công nghệ và những việc phải đi trước.",
+   "doan": [
+    "Phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia là đột phá quan trọng hàng đầu, là động lực chính để phát triển nhanh lực lượng sản xuất hiện đại, hoàn thiện quan hệ sản xuất, đổi mới phương thức quản trị quốc gia […].",
+    "Thể chế, nhân lực, hạ tầng, dữ liệu và công nghệ chiến lược là những nội dung trọng tâm, cốt lõi, trong đó thể chế là điều kiện tiên quyết, cần hoàn thiện và đi trước một bước."
+   ],
+   "apa": [
+    "(Bộ Chính trị, 2024, Phần I)",
+    "Bộ Chính trị. (2024, 22 tháng 12). *Nghị quyết số 57-NQ/TW về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia*. Báo Nhân Dân. https://nhandan.vn/nghi-quyet-cua-bo-chinh-tri-ve-dot-pha-phat-trien-khoa-hoc-cong-nghe-doi-moi-sang-tao-va-chuyen-doi-so-quoc-gia-post852360.html"
+   ],
+   "nguon": "Bộ Chính trị. (2024, 22 tháng 12). Nghị quyết số 57-NQ/TW về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia. Báo Nhân Dân. https://nhandan.vn/nghi-quyet-cua-bo-chinh-tri-ve-dot-pha-phat-trien-khoa-hoc-cong-nghe-doi-moi-sang-tao-va-chuyen-doi-so-quoc-gia-post852360.html",
+   "url": "https://nhandan.vn/nghi-quyet-cua-bo-chinh-tri-ve-dot-pha-phat-trien-khoa-hoc-cong-nghe-doi-moi-sang-tao-va-chuyen-doi-so-quoc-gia-post852360.html",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Đây là chủ trương hay là số liệu kết quả? Muốn biết đã làm được đến đâu, em tìm thêm nguồn nào?",
+     "g": "Là chủ trương. Tìm thêm số liệu của Cục Thống kê và báo cáo của các bộ."
+    },
+    {
+     "c": "Hai cặp khái niệm nào của môn học xuất hiện trong đoạn đầu?",
+     "g": "Lực lượng sản xuất và quan hệ sản xuất."
+    },
+    {
+     "c": "Một xưởng mua máy mới mà năng suất không tăng. Đoạn hai gợi ý kiểm tra những gì ngoài máy?",
+     "g": "Quy định nội bộ, tay nghề, đường truyền và mặt bằng, dữ liệu. Công nghệ chỉ là một trong nhiều điều kiện."
+    }
+   ]
+  },
+  {
+   "mon": "ktct",
+   "id": "k9.1",
+   "tuan": 9,
+   "bai": [
+    6
+   ],
+   "ten": "Lời kêu gọi Liên hợp quốc",
+   "tac_gia": "Hồ Chí Minh, 1946",
+   "boi_canh": "Cuối năm 1946, chiến tranh đã lan rộng. Trong thư gửi các nước Liên hợp quốc, Hồ Chí Minh nêu chính sách kinh tế đối ngoại của nước Việt Nam mới. Việc mở cửa đi cùng yêu cầu tôn trọng độc lập và toàn vẹn lãnh thổ.",
+   "doan": [
+    "Đối với các nước dân chủ, nước Việt Nam sẵn sàng thực thi chính sách mở cửa và hợp tác trong mọi lĩnh vực:",
+    "a) Nước Việt Nam dành sự tiếp nhận thuận lợi cho đầu tư của các nhà tư bản, nhà kỹ thuật nước ngoài trong tất cả các ngành kỹ nghệ của mình.",
+    "b) Nước Việt Nam sẵn sàng mở rộng các cảng, sân bay và đường sá giao thông cho việc buôn bán và quá cảnh quốc tế.",
+    "c) Nước Việt Nam chấp nhận tham gia mọi tổ chức hợp tác kinh tế quốc tế dưới sự lãnh đạo của Liên hợp quốc."
+   ],
+   "apa": [
+    "(Hồ Chí Minh, 1946/2011, tr. 523)",
+    "Hồ Chí Minh. (2011). Lời kêu gọi Liên hợp quốc. Trong *Hồ Chí Minh toàn tập* (Tập 4). Nhà xuất bản Chính trị quốc gia - Sự thật. https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-4-271?categoryId=102001160 (Tác phẩm gốc công bố năm 1946)"
+   ],
+   "nguon": "Hồ Chí Minh. (2011). Lời kêu gọi Liên hợp quốc. Trong Hồ Chí Minh toàn tập (Tập 4). Nhà xuất bản Chính trị quốc gia - Sự thật. https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-4-271?categoryId=102001160 (Tác phẩm gốc công bố năm 1946)",
+   "url": "https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-4-271?categoryId=102001160",
+   "tu_kho": [
+    [
+     "Quá cảnh",
+     "Hàng hóa đi qua lãnh thổ một nước để sang nước khác"
+    ],
+    [
+     "Kỹ nghệ",
+     "Cách gọi cũ của công nghiệp"
+    ]
+   ],
+   "hoi": [
+    {
+     "c": "Thư gửi cho ai, trong lúc nào? Vì sao lại nói chuyện kinh tế giữa chiến tranh?",
+     "g": "Gửi các nước Liên hợp quốc, khi đang có chiến tranh. Cho thế giới thấy Việt Nam muốn hòa bình và hợp tác."
+    },
+    {
+     "c": "Ba điểm a, b, c tương ứng với những hình thức hội nhập nào em đã học?",
+     "g": "Thu hút đầu tư nước ngoài, thương mại và vận tải quốc tế, tham gia tổ chức kinh tế quốc tế."
+    },
+    {
+     "c": "Đoạn này viết năm 1946. Theo em, mở cửa mà vẫn giữ tự chủ thì cần điều kiện gì? Lấy ví dụ từ công ty của em.",
+     "g": "Có năng lực riêng, nhiều đối tác, thực hiện đúng cam kết. Ví dụ, không để một khách hàng chiếm phần lớn doanh thu."
+    }
+   ]
+  },
+  {
+   "mon": "ktct",
+   "id": "k10.1",
+   "tuan": 10,
+   "bai": null,
+   "ten": "Thư gửi các giới công thương Việt Nam",
+   "tac_gia": "Hồ Chí Minh, 10/1945",
+   "boi_canh": "Đăng trên báo Cứu quốc ngày 13 tháng 10 năm 1945, hơn một tháng sau ngày độc lập. Chính quyền mới rất cần các nhà công nghiệp, thương nghiệp góp sức. Ngày 13 tháng 10 nay là Ngày Doanh nhân Việt Nam.",
+   "doan": [
+    "Trong lúc các giới khác trong quốc dân ra sức hoạt động để giành lấy nền hoàn toàn độc lập của nước nhà, thì giới Công - Thương phải hoạt động để xây dựng một nền kinh tế và tài chính vững vàng và thịnh vượng. […]",
+    "Việc nước và việc nhà bao giờ cũng đi đôi với nhau. Nền kinh tế quốc dân thịnh vượng nghĩa là các sự kinh doanh của các nhà công nghiệp, thương nghiệp thịnh vượng."
+   ],
+   "apa": [
+    "(Hồ Chí Minh, 1945/2011, tr. 53)",
+    "Hồ Chí Minh. (2011). Thư gửi các giới công thương Việt Nam. Trong *Hồ Chí Minh toàn tập* (Tập 4). Nhà xuất bản Chính trị quốc gia - Sự thật. https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-4-271?categoryId=102001160 (Tác phẩm gốc công bố năm 1945)"
+   ],
+   "nguon": "Hồ Chí Minh. (2011). Thư gửi các giới công thương Việt Nam. Trong Hồ Chí Minh toàn tập (Tập 4). Nhà xuất bản Chính trị quốc gia - Sự thật. https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-4-271?categoryId=102001160 (Tác phẩm gốc công bố năm 1945)",
+   "url": "https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-4-271?categoryId=102001160",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Người viết giao cho giới công thương việc gì?",
+     "g": "Xây dựng nền kinh tế và tài chính vững vàng, thịnh vượng."
+    },
+    {
+     "c": "“Việc nước” và “việc nhà” ứng với những quan hệ lợi ích nào trong Bài 5?",
+     "g": "Lợi ích xã hội và lợi ích cá nhân. Đoạn trích nhấn mặt thống nhất."
+    },
+    {
+     "c": "Dùng kiến thức cả môn, nêu một trường hợp hai lợi ích này mâu thuẫn và cách xử lý.",
+     "g": "Ví dụ, trốn thuế có lợi cho nhà, hại cho nước. Xử lý bằng luật rõ, thủ tục dễ, kiểm tra công bằng."
+    }
+   ]
+  },
+  {
+   "mon": "qtkd",
+   "id": "q1.1",
+   "tuan": 1,
+   "bai": [
+    1
+   ],
+   "ten": "Các nguyên lý quản trị khoa học, đoạn mở đầu",
+   "tac_gia": "Frederick W. Taylor, 1911",
+   "boi_canh": "Taylor là kỹ sư Mỹ, từng làm thợ rồi làm quản đốc nhà máy thép. Ông mở đầu cuốn sách bằng mục đích của quản trị.",
+   "doan": [
+    "Mục đích chính của quản trị phải là bảo đảm sự thịnh vượng tối đa cho người chủ, đi cùng với sự thịnh vượng tối đa cho mỗi người làm thuê."
+   ],
+   "apa": [
+    "(Taylor, 1911/2004, Chương I)",
+    "Taylor, F. W. (2004). *The principles of scientific management*. Project Gutenberg. https://www.gutenberg.org/ebooks/6435 (Original work published 1911)"
+   ],
+   "nguon": "Taylor, F. W. (2004). The principles of scientific management. Project Gutenberg. https://www.gutenberg.org/ebooks/6435 (Original work published 1911)",
+   "url": "https://www.gutenberg.org/ebooks/6435",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Người viết xuất thân từ đâu? Điều đó ảnh hưởng thế nào đến cách ông nhìn nhà máy?",
+     "g": "Từng làm thợ và quản đốc, nên chú ý tới từng thao tác và thời gian."
+    },
+    {
+     "c": "Taylor cho rằng lợi ích hai bên đi cùng nhau. Có trường hợp nào không như vậy?",
+     "g": "Khi năng suất tăng mà lương không tăng, hoặc nhịp làm quá sức. Nhiều người phê phán Taylor ở điểm này."
+    },
+    {
+     "c": "Trong quán em hay đến, chủ và nhân viên cùng được lợi ở việc gì?",
+     "g": "Ví dụ, xếp quầy hợp lý, khách đợi ít, chủ bán thêm, nhân viên đỡ mệt và có thưởng."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q2.1",
+   "tuan": 2,
+   "bai": [
+    2
+   ],
+   "ten": "Hiến pháp năm 2013, khoản 3 Điều 51",
+   "tac_gia": "Quốc hội khóa XIII, 2013",
+   "boi_canh": "Luật pháp là một phần của môi trường bên ngoài. Khoản này nói doanh nghiệp được Nhà nước đối xử thế nào.",
+   "doan": [
+    "Nhà nước khuyến khích, tạo điều kiện để doanh nhân, doanh nghiệp và cá nhân, tổ chức khác đầu tư, sản xuất, kinh doanh; phát triển bền vững các ngành kinh tế, góp phần xây dựng đất nước. Tài sản hợp pháp của cá nhân, tổ chức đầu tư, sản xuất, kinh doanh được pháp luật bảo hộ và không bị quốc hữu hóa."
+   ],
+   "apa": [
+    "(Quốc hội, 2013, Điều 51)",
+    "Quốc hội. (2013). *Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam*. Cổng Thông tin điện tử Chính phủ. https://chinhphu.vn/hien-phap-nam-2013/chuong-iii-kinh-te-xa-hoi-van-hoa-giao-duc-khoa-hoc-cong-nghe-va-moi-truong-10052989"
+   ],
+   "nguon": "Quốc hội. (2013). Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cổng Thông tin điện tử Chính phủ. https://chinhphu.vn/hien-phap-nam-2013/chuong-iii-kinh-te-xa-hoi-van-hoa-giao-duc-khoa-hoc-cong-nghe-va-moi-truong-10052989",
+   "url": "https://chinhphu.vn/hien-phap-nam-2013/chuong-iii-kinh-te-xa-hoi-van-hoa-giao-duc-khoa-hoc-cong-nghe-va-moi-truong-10052989",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Khoản này cho doanh nghiệp hai điều yên tâm nào?",
+     "g": "Được khuyến khích kinh doanh, và tài sản hợp pháp được bảo hộ."
+    },
+    {
+     "c": "Đây là yếu tố nào trong sáu yếu tố của môi trường bên ngoài?",
+     "g": "Yếu tố chính trị, pháp luật."
+    },
+    {
+     "c": "Nếu không có quy định này, chủ doanh nghiệp sẽ thay đổi quyết định nào?",
+     "g": "Giảm đầu tư dài hạn, giữ tiền mặt, ngại mua máy móc lớn."
+    }
+   ]
+  },
+  {
+   "mon": "qtkd",
+   "id": "q3.1",
+   "tuan": 3,
+   "bai": [
+    3
+   ],
+   "ten": "Của cải của các dân tộc, đoạn về mua hàng nước ngoài",
+   "tac_gia": "Adam Smith, 1776",
+   "boi_canh": "Smith phản bác chủ trương hạn chế nhập khẩu của thời ông. Ông lấy cách tính toán của một gia đình để nói về một nước.",
+   "doan": [
+    "Điều được coi là khôn ngoan trong cách ứng xử của mỗi gia đình thì khó có thể là dại dột trong cách ứng xử của một vương quốc lớn. Nếu một nước ngoài có thể cung cấp cho ta một món hàng rẻ hơn ta tự làm, thì tốt hơn hãy mua của họ bằng một phần sản phẩm của ngành mà ta có lợi thế."
+   ],
+   "apa": [
+    "(Smith, 1776/2002, Quyển IV, Chương II)",
+    "Smith, A. (2002). *An inquiry into the nature and causes of the wealth of nations*. Project Gutenberg. https://www.gutenberg.org/ebooks/3300 (Original work published 1776)"
+   ],
+   "nguon": "Smith, A. (2002). An inquiry into the nature and causes of the wealth of nations. Project Gutenberg. https://www.gutenberg.org/ebooks/3300 (Original work published 1776)",
+   "url": "https://www.gutenberg.org/ebooks/3300",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Smith đang tranh luận với chủ trương nào?",
+     "g": "Chủ trương hạn chế nhập khẩu để giữ hàng trong nước."
+    },
+    {
+     "c": "Phép so sánh giữa một gia đình và một nước có điểm nào chưa ổn?",
+     "g": "Một nước còn lo việc làm, an ninh lương thực, ngành non trẻ. Gia đình không phải lo những điều đó."
+    },
+    {
+     "c": "Tiệm của em nên tự làm hay đặt ngoài phần nào? Dùng chữ “lợi thế” để giải thích.",
+     "g": "Tự làm phần tạo khác biệt, đặt ngoài phần ai cũng làm được với giá rẻ hơn, có tính rủi ro phụ thuộc."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q3.2",
+   "tuan": 3,
+   "bai": [
+    4
+   ],
+   "ten": "Hiến pháp năm 2013, Điều 16 và khoản 3 Điều 35",
+   "tac_gia": "Quốc hội khóa XIII, 2013",
+   "boi_canh": "Quản trị sự đa dạng bắt đầu từ mức tối thiểu mà pháp luật yêu cầu.",
+   "doan": [
+    "Điều 16. 1. Mọi người đều bình đẳng trước pháp luật. 2. Không ai bị phân biệt đối xử trong đời sống chính trị, dân sự, kinh tế, văn hóa, xã hội.",
+    "Nghiêm cấm phân biệt đối xử, cưỡng bức lao động, sử dụng nhân công dưới độ tuổi lao động tối thiểu."
+   ],
+   "apa": [
+    "(Quốc hội, 2013, Điều 16, 35)",
+    "Quốc hội. (2013). *Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam*. Cổng Thông tin điện tử Chính phủ. https://chinhphu.vn/hien-phap-nam-2013/chuong-ii-quyen-con-nguoi-quyen-va-nghia-vu-co-ban-cua-cong-dan-10053009"
+   ],
+   "nguon": "Quốc hội. (2013). Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cổng Thông tin điện tử Chính phủ. https://chinhphu.vn/hien-phap-nam-2013/chuong-ii-quyen-con-nguoi-quyen-va-nghia-vu-co-ban-cua-cong-dan-10053009",
+   "url": "https://chinhphu.vn/hien-phap-nam-2013/chuong-ii-quyen-con-nguoi-quyen-va-nghia-vu-co-ban-cua-cong-dan-10053009",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Đoạn thứ hai là khoản 3 Điều 35. Khoản này cấm ba việc nào?",
+     "g": "Phân biệt đối xử, cưỡng bức lao động, dùng nhân công dưới tuổi tối thiểu."
+    },
+    {
+     "c": "Không vi phạm luật đã đủ để gọi là quản trị sự đa dạng chưa?",
+     "g": "Chưa. Đó là mức tối thiểu. Quản trị tốt còn tạo cơ hội và lắng nghe các nhóm khác nhau."
+    },
+    {
+     "c": "Tin tuyển dụng ghi “chỉ tuyển nam, dưới 25 tuổi, không tuyển người tỉnh X”. Em sửa lại thế nào?",
+     "g": "Bỏ giới tính, tuổi, quê quán. Ghi yêu cầu thật của công việc, như bê được thùng 15 kg, làm ca tối."
+    }
+   ]
+  },
+  {
+   "mon": "qtkd",
+   "id": "q4.1",
+   "tuan": 4,
+   "bai": [
+    5
+   ],
+   "ten": "Của cải, đoạn về trách nhiệm của người giàu",
+   "tac_gia": "Andrew Carnegie, 1889",
+   "boi_canh": "Carnegie là ông trùm thép ở Mỹ. Ông viết bài này khi khoảng cách giàu nghèo rất lớn. Ba năm sau, tại nhà máy thép của ông ở Homestead xảy ra cuộc đình công đẫm máu.",
+   "doan": [
+    "Người giàu […] trở thành người đại diện và người được ủy thác cho những anh em nghèo hơn của mình, đem sự khôn ngoan, kinh nghiệm và khả năng quản lý vượt trội của mình phục vụ họ, làm cho họ tốt hơn mức họ sẽ làm hoặc có thể tự làm cho mình."
+   ],
+   "apa": [
+    "(Carnegie, 1889)",
+    "Carnegie, A. (1889). Wealth. *North American Review*, *148*(391), 653–665. https://www.americanyawp.com/reader/16-capital-and-labor/andrew-carnegies-gospel-of-wealth-june-1889/"
+   ],
+   "nguon": "Carnegie, A. (1889). Wealth. North American Review, 148(391), 653–665. https://www.americanyawp.com/reader/16-capital-and-labor/andrew-carnegies-gospel-of-wealth-june-1889/",
+   "url": "https://www.americanyawp.com/reader/16-capital-and-labor/andrew-carnegies-gospel-of-wealth-june-1889/",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Người viết là ai? Điều đó khiến em đọc đoạn này cẩn thận ở điểm nào?",
+     "g": "Là người rất giàu, tự nói về vai trò của người giàu. Cần xem ông đối xử với công nhân ra sao."
+    },
+    {
+     "c": "Carnegie giả định điều gì về người nghèo?",
+     "g": "Rằng người giàu biết việc gì tốt cho họ hơn chính họ. Đây là điểm bị phê phán nhiều."
+    },
+    {
+     "c": "Công ty trả lương thấp nhưng tài trợ thư viện. Đó có phải trách nhiệm xã hội không? Nêu lập luận mạnh nhất của mỗi phía.",
+     "g": "Phía có, cộng đồng được lợi lâu dài. Phía không, trách nhiệm phải bắt đầu từ người làm ra của cải."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q5.1",
+   "tuan": 5,
+   "bai": [
+    6
+   ],
+   "ten": "Quân vương, chương VI",
+   "tac_gia": "Niccolò Machiavelli, viết khoảng năm 1513",
+   "boi_canh": "Machiavelli từng làm quan ở Florence, viết sách này khuyên người mới nắm quyền. Đoạn trích hay được dùng khi bàn về vì sao thay đổi bị kháng cự.",
+   "doan": [
+    "Không có gì khó đảm nhận hơn, nguy hiểm khi tiến hành hơn, hay bấp bênh về thành công hơn việc đứng đầu trong đưa vào một trật tự mới. Bởi vì người đổi mới có kẻ thù là tất cả những ai đã sống tốt trong điều kiện cũ, và chỉ có những người bênh vực hờ hững là những ai có thể sống tốt trong điều kiện mới."
+   ],
+   "apa": [
+    "(Machiavelli, 1532/2006, Chương VI)",
+    "Machiavelli, N. (2006). *The prince* (W. K. Marriott, Trans.). Project Gutenberg. https://www.gutenberg.org/ebooks/1232 (Original work published 1532)"
+   ],
+   "nguon": "Machiavelli, N. (2006). The prince (W. K. Marriott, Trans.). Project Gutenberg. https://www.gutenberg.org/ebooks/1232 (Original work published 1532)",
+   "url": "https://www.gutenberg.org/ebooks/1232",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Tác giả viết về chính trị. Dùng cho doanh nghiệp thì cần lưu ý gì?",
+     "g": "Nhân viên không phải kẻ thù. Chỉ mượn nhận xét về lợi ích được và mất."
+    },
+    {
+     "c": "Vì sao người được lợi từ cái mới lại bênh vực hờ hững?",
+     "g": "Lợi ích còn ở tương lai, chưa chắc chắn. Cái mất thì thấy ngay."
+    },
+    {
+     "c": "Tiệm tạp hóa chuyển sang phần mềm. Ai mất, ai được? Làm sao để người được lợi lên tiếng?",
+     "g": "Người quen cách cũ sợ mất vị trí. Cho làm thử, để người thấy lợi kể lại kết quả thật."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q6.1",
+   "tuan": 6,
+   "bai": [
+    7
+   ],
+   "ten": "Thư gửi Joseph Priestley về cách ra quyết định",
+   "tac_gia": "Benjamin Franklin, 19/9/1772",
+   "boi_canh": "Nhà khoa học Priestley phân vân có nên nhận một công việc mới. Franklin không khuyên chọn gì, chỉ nói cách mình thường làm.",
+   "doan": [
+    "Cách của tôi là lấy một đường kẻ chia nửa tờ giấy thành hai cột, một bên ghi Thuận, một bên ghi Chống. Rồi trong ba bốn ngày cân nhắc, tôi ghi vắn tắt dưới mỗi đầu mục những lý do khác nhau, nảy ra vào những lúc khác nhau, ủng hộ hoặc phản đối việc đó.",
+    "Khi đã có tất cả trong một tầm nhìn, tôi cố ước lượng trọng số của từng lý do. Chỗ nào tôi thấy hai lý do, mỗi bên một, có vẻ ngang nhau thì tôi gạch cả hai."
+   ],
+   "apa": [
+    "(Franklin, 1772)",
+    "Franklin, B. (1772, September 19). *Benjamin Franklin to Joseph Priestley* [Letter]. Founders Online, National Archives. https://founders.archives.gov/documents/Franklin/01-19-02-0200"
+   ],
+   "nguon": "Franklin, B. (1772, September 19). Benjamin Franklin to Joseph Priestley [Letter]. Founders Online, National Archives. https://founders.archives.gov/documents/Franklin/01-19-02-0200",
+   "url": "https://founders.archives.gov/documents/Franklin/01-19-02-0200",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Franklin khuyên chọn gì, hay khuyên cách chọn?",
+     "g": "Khuyên cách chọn. Ông để bạn mình tự quyết."
+    },
+    {
+     "c": "Vì sao phải ghi trong ba bốn ngày, không ghi một lần?",
+     "g": "Mỗi lúc ta chỉ nhớ một phần lý do. Để vài ngày thì đủ hơn và bớt vội."
+    },
+    {
+     "c": "Dùng cách này cho một quyết định thật của em. Lý do nào ngang nhau và gạch được?",
+     "g": "Kẻ hai cột, ghi ít nhất bốn lý do mỗi bên, gạch cặp ngang nhau rồi xem còn lại gì."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q7.1",
+   "tuan": 7,
+   "bai": [
+    8
+   ],
+   "ten": "Cần kiệm liêm chính, đoạn về kế hoạch",
+   "tac_gia": "Hồ Chí Minh, 1949",
+   "boi_canh": "Trích phần Cần trong loạt bài trên báo Cứu quốc. Tác giả giải thích kế hoạch bằng chuyện người thợ mộc đóng tủ.",
+   "doan": [
+    "Công việc bất kỳ to nhỏ, đều có điều nên làm trước, điều nên làm sau. Nếu không có kế hoạch, điều nên làm trước mà để lại sau, điều nên làm sau mà đưa làm trước, như thế thì sẽ hao tổn thì giờ, mất công nhiều mà kết quả ít. […]",
+    "Vì vậy, siêng năng và kế hoạch phải đi đôi với nhau. Kế hoạch lại đi đôi với phân công."
+   ],
+   "apa": [
+    "(Hồ Chí Minh, 1949/2011, tr. 119)",
+    "Hồ Chí Minh. (2011). Cần kiệm liêm chính. Trong *Hồ Chí Minh toàn tập* (Tập 6). Nhà xuất bản Chính trị quốc gia - Sự thật. https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-6-273?categoryId=102001160 (Tác phẩm gốc công bố năm 1949)"
+   ],
+   "nguon": "Hồ Chí Minh. (2011). Cần kiệm liêm chính. Trong Hồ Chí Minh toàn tập (Tập 6). Nhà xuất bản Chính trị quốc gia - Sự thật. https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-6-273?categoryId=102001160 (Tác phẩm gốc công bố năm 1949)",
+   "url": "https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-6-273?categoryId=102001160",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Đoạn trích nêu cái giá nào khi không có kế hoạch?",
+     "g": "Hao tổn thời giờ, mất nhiều công mà kết quả ít."
+    },
+    {
+     "c": "Hai chữ “kế hoạch” và “phân công” ứng với chức năng quản trị nào?",
+     "g": "Hoạch định và tổ chức."
+    },
+    {
+     "c": "Lớp bán hàng gây quỹ một ngày. Việc nào phải làm trước, việc nào làm sau? Ai làm?",
+     "g": "Trước là hỏi nhu cầu, xin phép, mua nguyên liệu. Sau là bày bàn, bán, kiểm tiền. Ghi tên người cho từng việc."
+    }
+   ]
+  },
+  {
+   "mon": "qtkd",
+   "id": "q8.1",
+   "tuan": 8,
+   "bai": [
+    9
+   ],
+   "ten": "Binh pháp Tôn Tử, thiên Mưu công",
+   "tac_gia": "Tôn Tử, Trung Quốc cổ đại",
+   "boi_canh": "Tôn Tử viết về chiến tranh. Người làm kinh doanh hay mượn câu này khi nói về phân tích chiến lược.",
+   "doan": [
+    "Biết người và biết mình thì trăm trận không sợ nguy. Biết mình mà không biết người thì mỗi lần thắng lại có một lần thua."
+   ],
+   "apa": [
+    "(Sun Tzu, 1910/1994, Thiên III)",
+    "Sun Tzu. (1994). *The art of war* (L. Giles, Trans.). Project Gutenberg. https://www.gutenberg.org/ebooks/132 (Original work published 1910)"
+   ],
+   "nguon": "Sun Tzu. (1994). The art of war (L. Giles, Trans.). Project Gutenberg. https://www.gutenberg.org/ebooks/132 (Original work published 1910)",
+   "url": "https://www.gutenberg.org/ebooks/132",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "“Biết mình” và “biết người” ứng với phần nào của phân tích SWOT?",
+     "g": "Biết mình là điểm mạnh, điểm yếu. Biết người là cơ hội, thách thức từ bên ngoài."
+    },
+    {
+     "c": "Kinh doanh khác chiến tranh ở điểm nào?",
+     "g": "Kinh doanh có thể cùng có lợi, có khách hàng ở giữa và phải theo pháp luật. Đối thủ không phải kẻ địch."
+    },
+    {
+     "c": "Quán trà sữa thứ sáu cần biết ba điều gì về năm quán kia trước khi mở?",
+     "g": "Giá, giờ đông khách, điều khách phàn nàn. Tìm bằng cách quan sát, không gian lận."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q9.1",
+   "tuan": 9,
+   "bai": [
+    10,
+    11
+   ],
+   "ten": "Của cải của các dân tộc, chuyện xưởng làm ghim",
+   "tac_gia": "Adam Smith, 1776",
+   "boi_canh": "Ngay chương đầu, Smith kể về một xưởng làm ghim nhỏ mà ông từng thấy, để nói sức mạnh của phân công lao động.",
+   "doan": [
+    "Một người kéo dây thép, người khác nắn thẳng, người thứ ba cắt, người thứ tư vót nhọn, người thứ năm mài đầu để gắn mũ ghim. […]",
+    "Mười người ấy vì vậy có thể cùng nhau làm hơn bốn mươi tám nghìn chiếc ghim một ngày. […] Nhưng nếu tất cả đều làm riêng lẻ và độc lập […] thì chắc chắn mỗi người không thể làm nổi hai mươi chiếc, có khi không được một chiếc một ngày."
+   ],
+   "apa": [
+    "(Smith, 1776/2002, Quyển I, Chương I)",
+    "Smith, A. (2002). *An inquiry into the nature and causes of the wealth of nations*. Project Gutenberg. https://www.gutenberg.org/ebooks/3300 (Original work published 1776)"
+   ],
+   "nguon": "Smith, A. (2002). An inquiry into the nature and causes of the wealth of nations. Project Gutenberg. https://www.gutenberg.org/ebooks/3300 (Original work published 1776)",
+   "url": "https://www.gutenberg.org/ebooks/3300",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Bằng chứng của Smith là gì? Có mạnh không?",
+     "g": "Một xưởng ông tận mắt thấy. Cụ thể nhưng chỉ là một trường hợp."
+    },
+    {
+     "c": "Tính trung bình mỗi người làm được bao nhiêu ghim một ngày khi có phân công?",
+     "g": "48.000 chia 10 bằng 4.800 chiếc."
+    },
+    {
+     "c": "Chia việc quá nhỏ gây hại gì? Tiệm bánh 5 người nên chia đến mức nào?",
+     "g": "Nhàm chán, mất linh hoạt, một người nghỉ là đứng cả dây. Tiệm nhỏ nên để mỗi người biết ít nhất hai việc."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q10.1",
+   "tuan": 10,
+   "bai": [
+    12
+   ],
+   "ten": "Các nguyên lý quản trị khoa học, bốn nhiệm vụ của nhà quản trị",
+   "tac_gia": "Frederick W. Taylor, 1911",
+   "boi_canh": "Trước Taylor, thợ thường tự chọn việc và tự học nghề. Ông cho rằng tuyển chọn và đào tạo là việc của nhà quản trị.",
+   "doan": [
+    "Thứ hai. Họ lựa chọn người lao động một cách khoa học, rồi huấn luyện, dạy dỗ và phát triển người đó, trong khi trước đây anh ta tự chọn lấy công việc và tự rèn luyện mình, giỏi được đến đâu hay đến đó.",
+    "Thứ ba. Họ chân thành hợp tác với những người lao động để bảo đảm mọi công việc được làm đúng theo các nguyên tắc của khoa học đã được xây dựng."
+   ],
+   "apa": [
+    "(Taylor, 1911/2004, Chương II)",
+    "Taylor, F. W. (2004). *The principles of scientific management*. Project Gutenberg. https://www.gutenberg.org/ebooks/6435 (Original work published 1911)"
+   ],
+   "nguon": "Taylor, F. W. (2004). The principles of scientific management. Project Gutenberg. https://www.gutenberg.org/ebooks/6435 (Original work published 1911)",
+   "url": "https://www.gutenberg.org/ebooks/6435",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "“Họ” trong đoạn trích là ai?",
+     "g": "Là ban quản lý, không phải người thợ."
+    },
+    {
+     "c": "Ý nào còn đúng với tuyển dụng ngày nay, ý nào cần bổ sung?",
+     "g": "Còn đúng là chọn có căn cứ và phải đào tạo. Cần bổ sung là nghe ý kiến người lao động và quyền tự quyết."
+    },
+    {
+     "c": "Viết một tiêu chí chọn người có thể kiểm tra được cho vị trí phục vụ quán.",
+     "g": "Ví dụ, nhớ đúng năm món sau khi nghe một lần, chấm bằng thử việc 10 phút, ai cũng thử như nhau."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q11.1",
+   "tuan": 11,
+   "bai": [
+    13,
+    14
+   ],
+   "ten": "Cần kiệm liêm chính, sợi dây chuyền",
+   "tac_gia": "Hồ Chí Minh, 1949",
+   "boi_canh": "Trích phần Cần. Tác giả nói về công việc phối hợp của nhiều người trong kháng chiến.",
+   "doan": [
+    "Tất cả mọi người đó như kết thành một sợi dây chuyền, quan hệ rất chặt chẽ với nhau. Mọi người đều Cần, thì dây chuyền ấy chạy rất thuận lợi và nhanh chóng. […]",
+    "Nếu trong những người đó mà có người lười biếng, thì công việc của những người khác ắt chậm lại, khác nào sợi dây chuyền có một khúc hỏng."
+   ],
+   "apa": [
+    "(Hồ Chí Minh, 1949/2011, tr. 120)",
+    "Hồ Chí Minh. (2011). Cần kiệm liêm chính. Trong *Hồ Chí Minh toàn tập* (Tập 6). Nhà xuất bản Chính trị quốc gia - Sự thật. https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-6-273?categoryId=102001160 (Tác phẩm gốc công bố năm 1949)"
+   ],
+   "nguon": "Hồ Chí Minh. (2011). Cần kiệm liêm chính. Trong Hồ Chí Minh toàn tập (Tập 6). Nhà xuất bản Chính trị quốc gia - Sự thật. https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-6-273?categoryId=102001160 (Tác phẩm gốc công bố năm 1949)",
+   "url": "https://hochiminh.vn/book/tac-pham-cua-ho-chi-minh/ho-chi-minh-toan-tap/ho-chi-minh-toan-tap-tap-6-273?categoryId=102001160",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Hình ảnh dây chuyền nói điều gì về công việc nhóm?",
+     "g": "Các phần phụ thuộc nhau. Một khâu chậm thì cả nhóm chậm."
+    },
+    {
+     "c": "Hiện tượng này trong môn học gọi là gì?",
+     "g": "Lười biếng xã hội, khi một người góp ít hơn vì làm chung."
+    },
+    {
+     "c": "Nhóm em có một “khúc hỏng”. Trước khi trách tính cách, em kiểm tra ba điều gì?",
+     "g": "Việc giao có rõ không, bạn ấy có đủ thời gian và kỹ năng không, phần đóng góp có ai nhìn thấy không."
+    }
+   ]
+  },
+  {
+   "mon": "qtkd",
+   "id": "q12.1",
+   "tuan": 12,
+   "bai": [
+    15,
+    16
+   ],
+   "ten": "Của cải của các dân tộc, đoạn về tiền công hậu",
+   "tac_gia": "Adam Smith, 1776",
+   "boi_canh": "Thời Smith, nhiều người cho rằng trả lương cao thì thợ sẽ lười. Ông lập luận ngược lại.",
+   "doan": [
+    "Tiền công lao động là sự khích lệ đối với tính cần cù, và tính cần cù, cũng như mọi phẩm chất khác của con người, tăng lên tương ứng với sự khích lệ mà nó nhận được. […]",
+    "Theo đó, ở nơi nào tiền công cao, ta sẽ luôn thấy người thợ năng động, siêng năng và nhanh nhẹn hơn so với nơi tiền công thấp."
+   ],
+   "apa": [
+    "(Smith, 1776/2002, Quyển I, Chương VIII)",
+    "Smith, A. (2002). *An inquiry into the nature and causes of the wealth of nations*. Project Gutenberg. https://www.gutenberg.org/ebooks/3300 (Original work published 1776)"
+   ],
+   "nguon": "Smith, A. (2002). An inquiry into the nature and causes of the wealth of nations. Project Gutenberg. https://www.gutenberg.org/ebooks/3300 (Original work published 1776)",
+   "url": "https://www.gutenberg.org/ebooks/3300",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Smith đang phản bác ý kiến nào?",
+     "g": "Ý kiến cho rằng lương cao làm thợ lười đi."
+    },
+    {
+     "c": "Smith viết “luôn thấy”. Thuyết hai nhân tố của Herzberg có đồng ý hoàn toàn không?",
+     "g": "Không. Theo Herzberg, lương thấp gây bất mãn, còn lương cao chưa chắc tạo động lực lâu dài."
+    },
+    {
+     "c": "Quán trả lương bằng mặt bằng chung mà nhân viên vẫn uể oải. Đề xuất một việc không tốn tiền.",
+     "g": "Ghi nhận trước cả nhóm, cho tự chọn ca, giao quyền xử lý khiếu nại nhỏ."
+    }
+   ],
+   "dich": "tiếng Anh"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q13.1",
+   "tuan": 13,
+   "bai": [
+    17
+   ],
+   "ten": "Đạo Đức Kinh, chương 17",
+   "tac_gia": "Lão Tử, Trung Quốc cổ đại",
+   "boi_canh": "Chương này xếp hạng người cai trị theo cách dân nhìn họ. Người dạy quản trị hay dùng khi bàn về phong cách lãnh đạo.",
+   "doan": [
+    "Bậc trên hết, dân không biết là có. Bậc kế đó, dân gần gũi và khen ngợi. Bậc kế nữa, dân sợ. Bậc kế nữa, dân khinh. […]",
+    "Việc thành, công xong, trăm họ đều bảo rằng tự ta được như thế."
+   ],
+   "apa": [
+    "(Lão Tử, k. thế kỷ IV TCN/2005, Chương 17)",
+    "Lão Tử. (2005). *道德經* [Đạo Đức Kinh]. Project Gutenberg. https://www.gutenberg.org/ebooks/7337 (Tác phẩm gốc khoảng thế kỷ IV TCN)"
+   ],
+   "nguon": "Lão Tử. (2005). 道德經 [Đạo Đức Kinh]. Project Gutenberg. https://www.gutenberg.org/ebooks/7337 (Tác phẩm gốc khoảng thế kỷ IV TCN)",
+   "url": "https://www.gutenberg.org/ebooks/7337",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Bốn bậc trong đoạn trích được xếp theo tiêu chí nào?",
+     "g": "Theo cảm nhận của dân đối với người cai trị."
+    },
+    {
+     "c": "Bậc “dân sợ” ứng với nguồn quyền lực nào?",
+     "g": "Quyền lực cưỡng chế."
+    },
+    {
+     "c": "Lãnh đạo “không ai biết là có” có hợp với một nhóm mới thành lập không?",
+     "g": "Thường chưa hợp. Nhóm mới cần chỉ dẫn rõ. Khi nhóm đã giỏi việc thì mới lùi lại."
+    }
+   ],
+   "dich": "tiếng Trung"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q14.1",
+   "tuan": 14,
+   "bai": [
+    18,
+    19
+   ],
+   "ten": "Quản trị công nghiệp và tổng quát, định nghĩa kiểm soát",
+   "tac_gia": "Henri Fayol, 1916",
+   "boi_canh": "Fayol điều hành một công ty mỏ của Pháp trong nhiều năm. Ông viết sách để nói rằng quản trị có thể dạy và học được.",
+   "doan": [
+    "Kiểm soát, nghĩa là theo dõi để mọi việc diễn ra đúng theo các quy tắc đã đặt ra và các mệnh lệnh đã ban hành."
+   ],
+   "apa": [
+    "(Fayol, 1917, Phần 1, Chương I)",
+    "Fayol, H. (1917). *Administration industrielle et générale*. H. Dunod et E. Pinat. https://fr.wikisource.org/wiki/Administration_industrielle_et_g%C3%A9n%C3%A9rale"
+   ],
+   "nguon": "Fayol, H. (1917). Administration industrielle et générale. H. Dunod et E. Pinat. https://fr.wikisource.org/wiki/Administration_industrielle_et_g%C3%A9n%C3%A9rale",
+   "url": "https://fr.wikisource.org/wiki/Administration_industrielle_et_g%C3%A9n%C3%A9rale/Partie_1",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Theo Fayol, kiểm soát so sánh cái gì với cái gì?",
+     "g": "So việc đang diễn ra với quy tắc và mệnh lệnh đã đặt ra."
+    },
+    {
+     "c": "Định nghĩa này thiếu bước nào trong ba bước kiểm soát em đã học?",
+     "g": "Chưa nói rõ bước điều chỉnh, và chưa hỏi quy tắc đặt ra có đúng không."
+    },
+    {
+     "c": "Căng tin quy định khách đợi không quá 5 phút. Đo thế nào, quá thì làm gì?",
+     "g": "Ghi giờ vào và giờ nhận món của 20 khách giờ cao điểm. Quá thì tìm điểm nghẽn, sửa một bước rồi đo lại."
+    }
+   ],
+   "dich": "tiếng Pháp"
+  },
+  {
+   "mon": "qtkd",
+   "id": "q15.1",
+   "tuan": 15,
+   "bai": null,
+   "ten": "Quản trị công nghiệp và tổng quát, năm việc của quản trị",
+   "tac_gia": "Henri Fayol, 1916",
+   "boi_canh": "Câu này là nguồn gốc của các chức năng quản trị mà em đã học cả học kỳ. Giáo trình ngày nay thường gộp thành bốn.",
+   "doan": [
+    "Quản trị là dự đoán, tổ chức, chỉ huy, phối hợp và kiểm soát.",
+    "Dự đoán, nghĩa là xem xét tương lai và lập chương trình hành động. Tổ chức, nghĩa là xây dựng bộ máy kép của doanh nghiệp, gồm vật chất và xã hội. Chỉ huy, nghĩa là làm cho nhân sự vận hành. Phối hợp, nghĩa là nối kết, hợp nhất, làm hài hòa mọi hành động và mọi nỗ lực."
+   ],
+   "apa": [
+    "(Fayol, 1917, Phần 1, Chương I)",
+    "Fayol, H. (1917). *Administration industrielle et générale*. H. Dunod et E. Pinat. https://fr.wikisource.org/wiki/Administration_industrielle_et_g%C3%A9n%C3%A9rale"
+   ],
+   "nguon": "Fayol, H. (1917). Administration industrielle et générale. H. Dunod et E. Pinat. https://fr.wikisource.org/wiki/Administration_industrielle_et_g%C3%A9n%C3%A9rale",
+   "url": "https://fr.wikisource.org/wiki/Administration_industrielle_et_g%C3%A9n%C3%A9rale/Partie_1",
+   "tu_kho": [],
+   "hoi": [
+    {
+     "c": "Năm việc của Fayol ứng với bốn chức năng em đã học thế nào?",
+     "g": "Dự đoán là hoạch định, tổ chức giữ nguyên, chỉ huy và phối hợp gần với lãnh đạo, kiểm soát giữ nguyên."
+    },
+    {
+     "c": "Chữ nào nghe đã cũ? Em thay bằng chữ gì và vì sao?",
+     "g": "Ví dụ, “chỉ huy” đổi thành “lãnh đạo”, vì ngày nay chú trọng thuyết phục và tạo động lực."
+    },
+    {
+     "c": "Quán cà phê đông khách mà vẫn lỗ. Thiếu việc nào trong năm việc này nhiều khả năng nhất?",
+     "g": "Có thể thiếu kiểm soát chi phí hoặc dự đoán giá bán. Phải xem sổ sách mới kết luận được."
+    }
+   ],
+   "dich": "tiếng Pháp"
   }
  ]
 }
