@@ -1,0 +1,348 @@
+{
+ "mo": "Học ít mà nhớ lâu nhờ làm đúng việc, đúng lúc. Trang này chỉ em cách học từng phần có sẵn trong app, theo một kế hoạch bảy bước cho mỗi tuần.",
+ "vi_sao": [
+  [
+   "Tự kiểm tra giúp nhớ lâu hơn đọc lại",
+   "Trong một thí nghiệm, sau một tuần, nhóm đọc một lần rồi tự nhớ lại ba lần còn nhớ 61% đoạn văn. Nhóm đọc bốn lần chỉ nhớ 40%.",
+   "Roediger và Karpicke (2006)"
+  ],
+  [
+   "Chia nhỏ ra nhiều ngày tốt hơn học dồn",
+   "Tổng quan về mười cách học xếp tự kiểm tra và học rải ra nhiều ngày vào mức hữu ích cao nhất. Tô màu và đọc lại bị xếp mức thấp.",
+   "Dunlosky và cộng sự (2013)"
+  ],
+  [
+   "Muốn nhớ càng lâu thì khoảng cách ôn càng dài",
+   "Để nhớ sau một tuần, nên ôn lại sau khoảng một đến ba ngày. Để nhớ cả năm, khoảng cách tính bằng vài tuần.",
+   "Cepeda và cộng sự (2008)"
+  ],
+  [
+   "Xem video phải có việc để làm",
+   "Video dài dễ làm người xem bỏ dở. Chia thành đoạn ngắn và có câu hỏi đi kèm thì học được nhiều hơn.",
+   "Brame (2016)"
+  ]
+ ],
+ "ke_hoach": [
+  {
+   "khi": "Trước ngày học",
+   "phut": "10 phút",
+   "ten": "Xem trước",
+   "lam": "Đọc tên các mục và câu hỏi ôn. Viết ra giấy một điều em chưa hiểu.",
+   "mo": "hoc"
+  },
+  {
+   "khi": "Trước ngày học",
+   "phut": "15 đến 20 phút",
+   "ten": "Nghe podcast",
+   "lam": "Nghe một lượt để nắm mạch chung. Nghe xong nói lại một câu bài này nói về điều gì.",
+   "khong": "Bài này chưa có podcast. Em đọc các ý chính thành tiếng, rồi thu âm một phút kể lại bằng lời của mình.",
+   "mo": "hoc"
+  },
+  {
+   "khi": "Ngày học",
+   "phut": "Trong giờ",
+   "ten": "Học và ghi ngắn",
+   "lam": "Ghi bằng lời của em, mỗi mục không quá ba dòng. Đánh dấu hỏi vào chỗ chưa rõ và hỏi ngay trong giờ.",
+   "mo": "hoc"
+  },
+  {
+   "khi": "Tối ngày học",
+   "phut": "15 phút",
+   "ten": "Gấp sách, nhớ lại",
+   "lam": "Không nhìn vở, viết ra ba ý chính. Sau đó mới mở vở để sửa. Lật thẻ ghi nhớ của bài.",
+   "mo": "the"
+  },
+  {
+   "khi": "Sau 2 ngày",
+   "phut": "45 đến 60 phút",
+   "ten": "Đọc kỹ và làm bài tập",
+   "lam": "Đọc đúng mục trong giáo trình, rồi làm bài tập hoặc bài thực hành của tuần. Kẹt ở đâu thì đọc lại đúng đoạn đó.",
+   "mo": "hoc"
+  },
+  {
+   "khi": "Sau 4 ngày",
+   "phut": "20 phút",
+   "ten": "Làm bài ôn tập",
+   "lam": "Làm câu hỏi khi không mở tài liệu. Đọc giải thích của từng câu, rồi bấm làm lại những câu sai.",
+   "mo": "ontap"
+  },
+  {
+   "khi": "Sau 7 ngày",
+   "phut": "10 phút",
+   "ten": "Quay lại bài cũ",
+   "lam": "Trước khi học bài mới, làm lại bài ôn của tuần trước và lật các thẻ chưa thuộc.",
+   "mo": "truoc"
+  }
+ ],
+ "kenh": [
+  {
+   "ma": "noi_dung",
+   "ten": "Đọc nội dung và giáo trình",
+   "cau": "Đọc để trả lời câu hỏi, không đọc để cho hết trang.",
+   "lam": [
+    "Đổi tên mục thành một câu hỏi trước khi đọc.",
+    "Đọc một đoạn, dừng lại, nói thành lời đoạn đó trả lời điều gì.",
+    "Khái niệm mới thì viết định nghĩa của giáo trình, rồi viết thêm một câu bằng lời của em.",
+    "Cuối mục, tự hỏi vì sao lại như vậy và tìm một ví dụ ngoài sách.",
+    "Chỗ nào khác với điều em vẫn nghĩ thì ghi lại để hỏi thầy."
+   ],
+   "mau": "Câu hỏi của mục này là ……\nGiáo trình trả lời rằng …… (trang ……)\nNói theo lời em thì ……\nVí dụ của em là ……\nEm còn thắc mắc ……",
+   "vd": "Mục Lượng giá trị của hàng hóa đổi thành câu hỏi vì sao làm lâu hơn mà không bán được đắt hơn. Giáo trình trả lời rằng giá trị đo bằng thời gian lao động xã hội cần thiết. Nói theo lời em thì thị trường tính theo mức chung, không tính theo sự chậm của riêng ai.",
+   "loi": "Tô màu cả trang rồi thấy yên tâm. Tô màu không thay được việc tự trả lời."
+  },
+  {
+   "ma": "nghe",
+   "ten": "Nghe podcast",
+   "cau": "Nghe để lấy mạch chung, sau đó phải nói lại được.",
+   "lam": [
+    "Trước khi nghe, đọc tên tập và đoán ba ý sẽ có.",
+    "Nghe lượt đầu lúc đi xe buýt, đi bộ hoặc làm việc nhà. Không nghe khi đang tự lái xe.",
+    "Cứ khoảng năm phút thì dừng, nói lại một câu.",
+    "Nghe xong, viết ba ý và một câu hỏi. Đối chiếu với ý chính trong app.",
+    "Hai người dẫn có thể nói gọn hơn sách. Khi ý trong podcast khác giáo trình thì theo giáo trình."
+   ],
+   "mau": "Tập …… nói về ……\nBa ý em nhớ là ……, ……, ……\nVí dụ em thích nhất là ……\nĐiều em muốn hỏi là ……",
+   "vd": "Tập 2.1 nói về bản chất hàng hóa và tiền tệ. Ba ý em nhớ là hàng hóa có hai thuộc tính, giá trị do lao động tạo ra, tiền là kết quả của trao đổi lâu dài. Điều em muốn hỏi là phần mềm có phải hàng hóa không.",
+   "loi": "Mở podcast làm nhạc nền rồi đánh dấu đã học."
+  },
+  {
+   "ma": "video",
+   "ten": "Xem video",
+   "cau": "Xem từng đoạn ngắn, mỗi đoạn trả lời một câu.",
+   "lam": [
+    "Viết hai câu hỏi trước khi bấm xem.",
+    "Xem từng đoạn 6 đến 9 phút rồi dừng.",
+    "Tắt video, viết câu trả lời cho đoạn vừa xem.",
+    "Đoạn nào khó thì xem lại đúng đoạn đó, đừng xem lại từ đầu.",
+    "Xem xong làm ngay năm câu ôn tập của bài."
+   ],
+   "mau": "Trước khi xem em muốn biết …… và ……\nĐoạn 1 trả lời rằng ……\nĐoạn 2 trả lời rằng ……\nEm sẽ xem lại phút thứ …… vì ……",
+   "vd": "Trước khi xem em muốn biết vì sao chủ nghĩa Mác ra đời giữa thế kỷ XIX. Đoạn 1 trả lời rằng công nghiệp lớn làm mâu thuẫn xã hội gay gắt. Em sẽ xem lại phút thứ 7 vì chưa rõ ba phát minh khoa học.",
+   "loi": "Xem một mạch, vừa xem vừa nhắn tin."
+  },
+  {
+   "ma": "bai_tap",
+   "ten": "Làm bài tập",
+   "cau": "Bài tập là chỗ đem kiến thức vào việc của mình.",
+   "lam": [
+    "Đọc đề, gạch chân động từ như nêu, tính, giải thích, so sánh, đề xuất.",
+    "Ghi ra kiến thức của bài sẽ dùng, trước khi viết câu trả lời.",
+    "Tự làm trước, sau đó mới mở phần Hướng dẫn từng bước để so.",
+    "Phép tính viết đủ công thức, thay số, kết quả có đơn vị.",
+    "Trước khi nộp, dò lại bằng phần Tự kiểm tra."
+   ],
+   "mau": "Đề yêu cầu em ……\nKiến thức em dùng là ……\nEm trả lời rằng ……, vì ……\nMột điểm yếu trong câu trả lời của em là ……",
+   "vd": "Đề yêu cầu em nêu ba điều kiện khách quan để công ty ra đời. Kiến thức em dùng là điều kiện khách quan và nhân tố chủ quan. Một điểm yếu là em mới dựa vào quan sát, chưa có số liệu khách hàng.",
+   "loi": "Chép ví dụ mẫu rồi đổi tên công ty."
+  },
+  {
+   "ma": "thuc_hanh",
+   "ten": "Thực hành ngoài đời",
+   "cau": "Mỗi tuần đem một khái niệm ra ngoài lớp học.",
+   "lam": [
+    "Chọn một khái niệm vừa học.",
+    "Chọn một nơi quan sát được, như quán ăn, chợ, chỗ làm thêm, gia đình, mạng xã hội.",
+    "Quan sát 15 phút, ghi điều thấy được, tách riêng với điều em đoán.",
+    "Dùng khái niệm để giải thích, rồi tìm một điều khái niệm chưa giải thích được.",
+    "Muốn hỏi chuyện hay chụp ảnh ai thì xin phép. Không ghi tên, số điện thoại của họ vào bài."
+   ],
+   "mau": "Nơi quan sát là ……, lúc ……\nEm thấy ……\nEm đoán rằng ……\nKhái niệm …… giải thích được ……\nĐiều chưa giải thích được là ……",
+   "vd": "Nơi quan sát là quán cơm gần trường, lúc 11 giờ. Em thấy hai người dọn bàn không kịp. Em đoán chủ quán chưa thuê thêm vì buổi chiều vắng. Khái niệm năng suất lao động giúp em nhìn ra cách xếp lại lối đi.",
+   "loi": "Viết điều mình đoán như thể đã tận mắt thấy."
+  },
+  {
+   "ma": "test",
+   "ten": "Làm bài test",
+   "cau": "Test để biết mình còn thiếu gì, không chỉ để lấy điểm.",
+   "lam": [
+    "Cất tài liệu, làm hết một lượt trong app.",
+    "Câu nào đoán thì đánh dấu, dù đoán đúng.",
+    "Đọc giải thích cả câu đúng lẫn câu sai.",
+    "Ghi câu sai vào một trang riêng, viết vì sao mình sai.",
+    "Hôm sau làm lại câu sai. Cuối tháng làm một đề trộn 20 câu của cả môn."
+   ],
+   "mau": "Câu em sai là ……\nEm đã nghĩ rằng ……\nĐúng ra là ……, vì ……\nEm sẽ làm lại vào ngày ……",
+   "vd": "Em sai câu về lượng giá trị vì nghĩ làm càng lâu thì hàng càng có giá trị. Đúng ra phải tính theo thời gian lao động xã hội cần thiết. Em sẽ làm lại vào thứ năm.",
+   "loi": "Làm đi làm lại đến khi thuộc vị trí đáp án. Hãy đọc giải thích và để cách một ngày."
+  }
+ ],
+ "mon": {
+  "gdct": {
+   "ban_chat": "Môn này giúp em hiểu những vấn đề cơ bản về chính trị, đất nước và trách nhiệm của người lao động. Cách học tốt nhất là đi từ khái niệm đến bối cảnh, rồi đến việc của mình.",
+   "ba_cau": [
+    "Khái niệm này nghĩa là gì theo giáo trình?",
+    "Nó ra đời hoặc được đề ra trong hoàn cảnh nào?",
+    "Nó liên quan gì đến nghề và công ty giả lập của em?"
+   ],
+   "viec": [
+    [
+     "Nội dung",
+     "Lập đường thời gian cho Bài 1 và Bài 3. Với các danh sách dài như tám đặc trưng, tám phương hướng, chia thành hai nhóm bốn rồi tự nhớ lại."
+    ],
+    [
+     "Bài tập",
+     "Chuỗi 13 bài Công ty của em. Bài sau dùng kết quả bài trước nên giữ lại toàn bộ bài giấy."
+    ],
+    [
+     "Thực hành",
+     "Mỗi tuần tìm một tin từ báo chính thống hoặc trang gov.vn khớp với bài, ghi tên bài, ngày đăng và một câu giải thích."
+    ],
+    [
+     "Test",
+     "Mỗi buổi có bài trắc nghiệm hệ số 1. Làm bài ôn trong app trước buổi học ít nhất một ngày."
+    ]
+   ],
+   "vd": "Học tuần 7 về đổi mới, em kể mốc Đại hội VI năm 1986, nêu hoàn cảnh khi đó, rồi viết một điều công ty của em phải dám nhìn thẳng và sửa.",
+   "loi": "Học thuộc lòng câu chữ mà không kể được hoàn cảnh ra đời."
+  },
+  "ktct": {
+   "ban_chat": "Môn này là một chuỗi lập luận, khái niệm sau xây trên khái niệm trước. Hổng phần hàng hóa thì sẽ khó hiểu giá trị thặng dư.",
+   "ba_cau": [
+    "Khái niệm này dựa trên khái niệm nào đã học?",
+    "Nó cho thấy quan hệ nào giữa người với người trong sản xuất và trao đổi?",
+    "Nếu một con số thay đổi thì kết quả thay đổi ra sao?"
+   ],
+   "viec": [
+    [
+     "Nội dung",
+     "Vẽ sơ đồ nối các khái niệm hàng hóa, giá trị, tiền, sức lao động, giá trị thặng dư, lợi nhuận. Mỗi tuần nối thêm vài ô."
+    ],
+    [
+     "Bài tập",
+     "Chuỗi 8 bài Sổ sách công ty của em. Giữ nguyên bộ số từ Bài tập 3 để tính tiếp."
+    ],
+    [
+     "Thực hành",
+     "Hỏi giá một món hàng ở ba nơi, giải thích chênh lệch bằng hao phí lao động và cung cầu."
+    ],
+    [
+     "Test",
+     "Tự viết lại công thức m, m’, G, p’ ra giấy trắng trước khi làm bài ôn."
+    ]
+   ],
+   "vd": "Học giá trị thặng dư, em đổi v từ 20 lên 25 và giữ nguyên giá trị mới là 40. Em tính lại được m = 15 và m’ = 60%, rồi giải thích vì sao m’ giảm.",
+   "loi": "Thuộc công thức nhưng lẫn m’ chia cho v với p’ chia cho c + v."
+  },
+  "qtkd": {
+   "ban_chat": "Môn này học cách ra quyết định trong tổ chức. Mỗi chương là một bộ công cụ, dùng rồi mới hiểu.",
+   "ba_cau": [
+    "Công cụ này giúp nhà quản trị quyết định việc gì?",
+    "Cần thông tin gì để dùng nó?",
+    "Khi nào thì nó không còn phù hợp?"
+   ],
+   "viec": [
+    [
+     "Nội dung",
+     "Mỗi chương chỉ cần một trang gồm hình vẽ mô hình, ba từ khóa và một điều kiện áp dụng."
+    ],
+    [
+     "Bài tập",
+     "Làm tình huống vận dụng của tuần. Nêu nguyên nhân, dữ liệu còn thiếu, hai phương án và lựa chọn."
+    ],
+    [
+     "Thực hành",
+     "Chọn một cơ sở kinh doanh gần nhà và theo dõi suốt môn. Mỗi tuần nhìn cơ sở đó bằng công cụ mới."
+    ],
+    [
+     "Test",
+     "Trộn câu hỏi của hai, ba chương để tập nhận ra tình huống nào cần công cụ nào."
+    ]
+   ],
+   "vd": "Học về động lực, em quan sát một quán trà sữa. Em ghi điều nhân viên than phiền, dùng thang nhu cầu Maslow để giải thích, rồi chỉ ra một điều Maslow chưa giải thích được.",
+   "loi": "Kể tên mô hình mà không dùng nó vào tình huống nào."
+  },
+  "ktud": {
+   "ban_chat": "Môn này học cách nghĩ về lựa chọn, giá cả và hành vi trong đời sống. Học bằng quyết định của chính mình là nhanh nhất.",
+   "ba_cau": [
+    "Ai đang lựa chọn và phải bỏ qua điều gì?",
+    "Khi một yếu tố thay đổi, người ta sẽ phản ứng ra sao?",
+    "Điều này là dữ kiện hay là ý kiến về điều nên làm?"
+   ],
+   "viec": [
+    [
+     "Nội dung",
+     "Học theo bài, không theo tuần. Mỗi bài trả lời câu hỏi dẫn nhập trước khi đọc, rồi trả lời lại sau khi học và so hai câu."
+    ],
+    [
+     "Bài tập",
+     "Mỗi bài có một bài cá nhân và một bài nhóm. Đồ thị thì tự vẽ tay, ghi tên hai trục trước."
+    ],
+    [
+     "Thực hành",
+     "Ghi nhật ký chi tiêu bảy ngày, chọn hai khoản và viết chi phí cơ hội của chúng."
+    ],
+    [
+     "Đọc nguồn",
+     "Bài nguồn bằng tiếng Anh. Đọc đoạn mở đầu và kết luận trước, chép năm thuật ngữ kèm nghĩa tiếng Việt."
+    ]
+   ],
+   "vd": "Học cung cầu, em vẽ đồ thị giá vé xe trước Tết. Cầu dịch sang phải, giá có xu hướng tăng. Em ghi thêm số chuyến xe tăng cường làm cung dịch chuyển theo.",
+   "loi": "Lẫn di chuyển dọc theo đường cầu với dịch chuyển cả đường cầu."
+  },
+  "triet": {
+   "ban_chat": "Môn này luyện cách đặt câu hỏi và lập luận. Đọc chậm, viết ngắn và tranh luận có căn cứ quan trọng hơn đọc nhiều.",
+   "ba_cau": [
+    "Luận điểm chính là gì?",
+    "Căn cứ nào dẫn đến luận điểm đó?",
+    "Nếu có người phản đối, họ sẽ nói gì và em trả lời sao?"
+   ],
+   "viec": [
+    [
+     "Nội dung",
+     "Mỗi phạm trù ghi ba dòng gồm định nghĩa của giáo trình, lời của em, một ví dụ. Đọc các cặp phạm trù theo đôi để so sánh."
+    ],
+    [
+     "Bài tập",
+     "Viết nửa trang theo thứ tự luận điểm, căn cứ, ví dụ, phản biện. Viết xong đọc thành tiếng để nghe chỗ gượng."
+    ],
+    [
+     "Thực hành",
+     "Mỗi tuần chọn một chuyện em đã gặp, xét nó bằng một nguyên lý hoặc quy luật vừa học."
+    ],
+    [
+     "Thảo luận",
+     "Tập nói hộ ý kiến ngược với mình trong hai phút, sau đó mới phản biện."
+    ]
+   ],
+   "vd": "Học quy luật lượng và chất, em xét việc học tiếng Anh. Lượng là số giờ nghe mỗi ngày, chất mới là nghe hiểu được đoạn hội thoại quen thuộc. Em chỉ ra dấu hiệu nào cho biết mình đã đến điểm nút.",
+   "loi": "Dùng ví dụ thay cho lập luận. Ví dụ chỉ minh họa, không chứng minh."
+  }
+ },
+ "it_gio": [
+  [
+   "Có 10 phút",
+   "Lật thẻ ghi nhớ của bài tuần trước."
+  ],
+  [
+   "Có 20 phút",
+   "Làm bài ôn tập một bài, đọc giải thích các câu sai."
+  ],
+  [
+   "Có 45 phút",
+   "Đọc một mục giáo trình, gấp sách viết ba ý, làm một việc trong bài tập."
+  ],
+  [
+   "Sát ngày kiểm tra",
+   "Làm đề trộn trước để biết hổng chỗ nào, chỉ học lại chỗ hổng, rồi ngủ đủ."
+  ]
+ ],
+ "nguon": [
+  [
+   "Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning. Psychological Science, 17(3), 249–255.",
+   "https://doi.org/10.1111/j.1467-9280.2006.01693.x"
+  ],
+  [
+   "Cepeda, N. J., và cộng sự (2008). Spacing effects in learning. Psychological Science, 19(11), 1095–1102.",
+   "https://doi.org/10.1111/j.1467-9280.2008.02209.x"
+  ],
+  [
+   "Dunlosky, J., và cộng sự (2013). Improving students’ learning with effective learning techniques. Psychological Science in the Public Interest, 14(1), 4–58.",
+   "https://doi.org/10.1177/1529100612453266"
+  ],
+  [
+   "Brame, C. J. (2016). Effective educational videos. CBE Life Sciences Education, 15(4), es6.",
+   "https://doi.org/10.1187/cbe.16-03-0125"
+  ]
+ ],
+ "nguon_ghi": "Bốn nghiên cứu trên là căn cứ cho cách học chung. Số phút, lịch bảy bước, mẫu câu và ví dụ từng môn là phần biên soạn thêm, em điều chỉnh cho hợp với mình."
+}

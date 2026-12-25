@@ -159,7 +159,7 @@
   .case { background:var(--right-bg); padding:16px; } .case h3 { margin:0 0 8px; } .case p:last-child { margin:0; font-weight:500; }
   .src { padding-left:20px; font-size:.9rem; line-height:1.5; margin:0; } .src li { margin:0 0 6px; } .src a { color:var(--ink); }
   .tt { background:var(--paper); padding:14px 16px; margin:0 0 12px; } .step .tt h4, .step .bt h4 { font-size:.9rem; margin:0 0 6px; color:var(--right); }
-  .hd { margin:8px 0 12px; font-family:var(--sans); font-size:.95rem; } .hd summary { cursor:pointer; font-weight:600; color:var(--right); padding:8px 0; min-height:40px; } .hd ol, .hd ul { font-family:var(--sans); margin:0 0 8px; padding-left:22px; } .bt .hd ol li, .hd ul li { margin:0 0 6px; } .hd p { margin:0 0 8px; white-space:pre-line; } .sodo figure { margin:0 0 14px; } .sodo img { display:block; width:100%; max-width:480px; height:auto; border:1px solid var(--line, #D9DCD6); } .sodo figcaption { font-size:.88rem; color:var(--ink-soft); margin-top:6px; } .ttb .hd { background:var(--card); padding:4px 16px; margin:0 0 6px; } .ttb .hd ol li { margin:0 0 7px; line-height:1.5; } .cc { color:var(--ink-soft); font-size:.88rem; line-height:1.45; } .sodo .hn { font-weight:700; margin:12px 0 6px; } .hd .hn { font-weight:700; margin-top:12px; } .hd .mau { border:1px dashed currentColor; border-radius:8px; padding:10px 12px; line-height:1.8; } .kt { display:flex; gap:10px; align-items:flex-start; padding:8px 0; min-height:40px; } .kt input { width:20px; height:20px; flex:none; margin-top:2px; }
+  .hd { margin:8px 0 12px; font-family:var(--sans); font-size:.95rem; } .hd summary { cursor:pointer; font-weight:600; color:var(--right); padding:8px 0; min-height:40px; } .hd ol, .hd ul { font-family:var(--sans); margin:0 0 8px; padding-left:22px; } .bt .hd ol li, .hd ul li { margin:0 0 6px; } .hd p { margin:0 0 8px; white-space:pre-line; } .sodo figure { margin:0 0 14px; } .sodo img { display:block; width:100%; max-width:480px; height:auto; border:1px solid var(--line, #D9DCD6); } .sodo figcaption { font-size:.88rem; color:var(--ink-soft); margin-top:6px; } .khb .bk { padding:12px 0; border-top:1px solid var(--line, #D9DCD6); } .khb .bk:first-child { border-top:0; } .khb .bk p { margin:4px 0 8px 34px; } .khb .tools { margin-left:34px; flex-wrap:wrap; } .khb small { display:block; color:var(--ink-soft); font-weight:400; } .les .hn { font-weight:700; margin:12px 0 6px; } .ttb .hd { background:var(--card); padding:4px 16px; margin:0 0 6px; } .ttb .hd ol li { margin:0 0 7px; line-height:1.5; } .cc { color:var(--ink-soft); font-size:.88rem; line-height:1.45; } .sodo .hn { font-weight:700; margin:12px 0 6px; } .hd .hn { font-weight:700; margin-top:12px; } .hd .mau { border:1px dashed currentColor; border-radius:8px; padding:10px 12px; line-height:1.8; } .kt { display:flex; gap:10px; align-items:flex-start; padding:8px 0; min-height:40px; } .kt input { width:20px; height:20px; flex:none; margin-top:2px; }
   .tim { width:100%; box-sizing:border-box; font:inherit; font-size:16px; padding:14px; border:2px solid var(--ink); border-radius:0; background:#fff; color:inherit; margin:0 0 12px; } .cs { text-align:left; margin:18px 0; } .cs summary { cursor:pointer; font-weight:600; padding:10px 0; min-height:40px; } .cs .cau { background:#fff; padding:14px 16px; margin:0 0 10px; border-left:5px solid var(--accent); } .cs p { margin:6px 0 0; } .cs .dung { color:var(--right); font-weight:600; }
   .tt details { margin-top:10px; } .tt summary { cursor:pointer; font-weight:600; font-size:.92rem; padding:8px 0; min-height:40px; } .tt dt { font-weight:600; margin-top:8px; } .tt dd { margin:2px 0 0; font-family:var(--serif); line-height:1.55; } .tt dl { margin:10px 0 0; }
   .step .bt h4 { margin-top:14px; } .step .bt h4:first-child { margin-top:0; } .bt ol { margin:0; padding-left:22px; font-family:var(--serif); line-height:1.55; } .bt ol li { margin:0 0 8px; } .step .bt .ten { font-family:var(--sans); font-weight:700; font-size:1.05rem; margin:0 0 10px; }
@@ -273,6 +273,7 @@ async function viewHoc() {
       <button class="btn ghost" id="motim" style="width:100%;margin:0 0 14px;text-align:left">Tìm bài, khái niệm, bài tập</button>
       <div id="inst" class="install"><button class="btn ghost" id="instbtn">Cài lên màn hình chính</button></div>
       ${chips}
+      <button class="row" style="--c:var(--accent)" data-n="cach-hoc">Cách học môn này<small>Kế hoạch bảy bước mỗi tuần, cách nghe, xem, làm bài tập, thực hành và làm test</small></button>
       ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi${soTiet(currentCourse) || ' học'}</small></button>` : ''}
       ${(DATA.tuan[currentCourse] || {}).chuoi_bt ? `<button class="row" style="--c:var(--accent)" data-n="cong-ty">${(xs => `${esc(DATA.tuan[currentCourse].chuoi_bt.ten)}, chuỗi ${xs.length} bài tập<small>Bài tập cá nhân hệ số 2, từ tuần ${xs[0].so} đến tuần ${xs.at(-1).so}</small>`)(ws.filter(w => w.bt))}</button>` : ''}
  ${ws.some(w => w.thuyet_trinh) ? `<button class="row" style="--c:var(--accent)" data-n="thuyet-trinh">Soạn bài thuyết trình nhóm<small>Tám bước, khung slide mẫu, bảng kiểm và lịch của từng nhóm</small></button>` : ''}
@@ -283,7 +284,7 @@ async function viewHoc() {
         const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
         return `${dauPhan(currentCourse, l.code)}<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${ss.length ? `${ss.map(s => esc(s.code)).join(' · ')}. Đã học ${d} trên ${ss.length} mục` : 'Nội dung đang được cập nhật'}</small>${ss.length ? `<div class="meter"><i style="width:${(d / ss.length) * 100}%"></i></div>` : ''}</button>`; }).join('') || '<p class="lead">Môn này chưa có bài.</p>'}`;
     bindChips(render);
-    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.n ? (b.dataset.n === 'cong-ty' || b.dataset.n === 'thuyet-trinh' ? `#/${b.dataset.n}/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
+    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.n ? (b.dataset.n === 'cong-ty' || b.dataset.n === 'thuyet-trinh' || b.dataset.n === 'cach-hoc' ? `#/${b.dataset.n}/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
     document.querySelectorAll('.seg button').forEach(b => b.onclick = () => { kieuXem = b.dataset.k; try { localStorage.setItem('kieuxem', kieuXem); } catch {} render(); });
     document.getElementById('motim').onclick = () => { location.hash = '#/tim'; };
     if (deferredInstall) showInstall();
@@ -322,6 +323,44 @@ async function viewChuoi(ma) {
     <h1>Thang điểm mỗi bài</h1><ol class="rules">${x.cham.map(([a, b]) => `<li><b>${esc(a)}</b><span class="pt">${esc(b)}</span></li>`).join('')}</ol>`;
   window.scrollTo(0, 0);
   $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
+}
+
+// HỌC: cách học từng môn, kế hoạch bảy bước nối thẳng vào học liệu của tuần hoặc bài
+let CHOC = null, vtHoc = {};
+const layCH = async () => { if (!CHOC) { const r = await fetch('cach-hoc.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('Không tải được hướng dẫn cách học'); CHOC = await r.json(); } return CHOC; };
+async function viewCachHoc(ma) {
+  tab('hoc'); progress(0, null); header('Cách học', { label: 'Học', to: '#/' });
+  let d; try { await data(); d = await layCH(); } catch (e) { return showError(e); }
+  if (d.mon[ma]) { currentCourse = ma; try { localStorage.setItem('mon', ma); } catch {} }
+  const li = xs => xs.map(x => `<li>${esc(x)}</li>`).join(''), ngan = l => esc(l.title.split('.')[0]);
+  const render = () => {
+    const chips = courseChips(), mon = currentCourse, m = d.mon[mon], c = DATA.courses.find(x => x.id === mon) || {}, p = P(), now = today(), ws = weeksOf(mon);
+    const bai = id => DATA.lessons.find(l => l.id === id);
+    const dv = ws.length ? ws.map(w => ({ ma: maTuan(mon, w.so), ten: `Tuần ${w.so}. ${w.tieu_de}`, go: `#/tuan/${maTuan(mon, w.so)}`, nut: `Mở tuần ${w.so}`, ls: (w.lesson_ids || []).map(bai).filter(Boolean), pod: !!w.podcast || DATA.sections.some(x => (w.lesson_ids || []).includes(x.lesson_id) && (w.muc || []).includes(x.code) && coPod(x)), nay: w.tu && now >= w.tu && now <= w.den, xong: (p.tuan || {})[maTuan(mon, w.so)] }))
+      : lessonsOf(mon).map(l => ({ ma: `b${l.id}`, ten: l.title, go: `#/bai/${l.id}`, nut: `Mở ${ngan(l)}`, ls: [l], pod: secsOf(l.id).some(coPod), xong: secsOf(l.id).length && secsOf(l.id).every(x => p.sec[x.id]) }));
+    if (vtHoc[mon] == null) vtHoc[mon] = Math.max(0, [dv.findIndex(x => x.nay), dv.findIndex(x => !x.xong)].find(i => i >= 0) ?? 0);
+    const i = vtHoc[mon], u = dv[i], tr = dv[i - 1], tick = (p.hoc || {})[u ? u.ma : ''] || {};
+    const nut = (go, t) => `<button class="btn ghost small" data-go="${go}">${t}</button>`;
+    const nuts = k => !u ? '' : k.mo === 'the' ? u.ls.filter(l => cardsOf(l.id).length).map(l => nut(`#/the/${l.id}`, `Thẻ ${ngan(l)}`)).join('') : k.mo === 'ontap' ? u.ls.map(l => nut(`#/on-tap/${l.id}`, `Ôn tập ${ngan(l)}`)).join('') : k.mo === 'truoc' ? (tr ? tr.ls.map(l => nut(`#/on-tap/${l.id}`, `Ôn lại ${ngan(l)}`)).join('') : '') : nut(u.go, u.nut);
+    const xong = d.ke_hoach.filter((_, n) => tick[n]).length;
+    $view.innerHTML = `<h1>Cách học ${esc(c.title)}</h1><p class="lead">${esc(d.mo)}</p>${chips}
+      ${m ? `<div class="les"><h2 class="ph">Môn này học thế nào</h2><p>${esc(m.ban_chat)}</p><p class="hn">Ba câu phải trả lời được sau mỗi bài</p><ol>${li(m.ba_cau)}</ol></div>
+      <ol class="rules">${m.viec.map(([a, b]) => `<li><b>${esc(a)}</b><small>${esc(b)}</small></li>`).join('')}</ol>
+      <div class="les"><p class="hn">Ví dụ</p><p>${esc(m.vd)}</p><p class="hn">Lỗi hay gặp</p><p>${esc(m.loi)}</p></div>` : ''}
+      ${u ? `<h1>Kế hoạch bảy bước</h1><p class="lead">${esc(u.ten)}. Đã làm <b id="dem">${xong}</b> trên ${d.ke_hoach.length} bước.</p>
+      <div class="les khb">${d.ke_hoach.map((k, n) => `<div class="bk"><label class="kt"><input type="checkbox" data-n="${n}"${tick[n] ? ' checked' : ''}> <span><b>${esc(k.ten)}</b><small>${esc(k.khi)}, ${esc(k.phut[0].toLowerCase() + k.phut.slice(1))}</small></span></label><p>${esc(k.khong && !u.pod ? k.khong : k.lam)}</p>${(x => x ? `<div class="tools">${x}</div>` : '')(nuts(k))}</div>`).join('')}</div>
+      <div class="pager">${i > 0 ? `<button class="btn ghost small" data-vt="${i - 1}">‹ ${ws.length ? 'Tuần' : 'Bài'} trước</button>` : '<span></span>'}${i < dv.length - 1 ? `<button class="btn ghost small" data-vt="${i + 1}">${ws.length ? 'Tuần' : 'Bài'} sau ›</button>` : ''}</div>` : ''}
+      <h1>Cách học từng phần</h1><p class="lead">Chạm vào từng mục để xem cách làm, mẫu ghi và ví dụ.</p>
+      <div class="ttb">${d.kenh.map(k => `<details class="hd"><summary>${esc(k.ten)}</summary><p>${esc(k.cau)}</p><ol>${li(k.lam)}</ol><p class="hn">Chép mẫu này rồi điền</p><p class="mau">${esc(k.mau)}</p><p class="hn">Ví dụ</p><p>${esc(k.vd)}</p><p class="hn">Tránh</p><p>${esc(k.loi)}</p></details>`).join('')}</div>
+      <h1>Khi có ít thời gian</h1><ol class="rules">${d.it_gio.map(([a, b]) => `<li><b>${esc(a)}</b><small>${esc(b)}</small></li>`).join('')}</ol>
+      <h1>Vì sao học theo cách này</h1><ol class="rules">${d.vi_sao.map(([a, b, k]) => `<li><b>${esc(a)}</b><small>${esc(b)}</small><small>${esc(k)}</small></li>`).join('')}</ol>
+      <h1>Nguồn tham khảo</h1><div class="les"><ul>${d.nguon.map(([a, b]) => `<li>${esc(a)} <a href="${esc(b)}" target="_blank" rel="noopener" style="overflow-wrap:anywhere">${esc(b)}</a></li>`).join('')}</ul><p class="cc">${esc(d.nguon_ghi)}</p></div>`;
+    bindChips(render);
+    $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
+    $view.querySelectorAll('[data-vt]').forEach(b => b.onclick = () => { vtHoc[mon] = +b.dataset.vt; const y = window.scrollY; render(); window.scrollTo(0, y); });
+    $view.querySelectorAll('.khb input').forEach(o => o.onchange = () => { store.mod(v => { v.hoc ??= {}; const t = v.hoc[u.ma] ??= {}; if (o.checked) t[o.dataset.n] = 1; else delete t[o.dataset.n]; }); document.getElementById('dem').textContent = $view.querySelectorAll('.khb input:checked').length; });
+  };
+  render(); window.scrollTo(0, 0);
 }
 
 // HỌC: hướng dẫn soạn bài thuyết trình nhóm, dùng chung cho các môn có lịch thuyết trình
@@ -609,12 +648,13 @@ function khoTim() {
   DATA.cards.forEach(c => bai[c.lesson_id] && them('Thuật ngữ', c.term, c.definition, `#/bai/${c.lesson_id}`, bai[c.lesson_id].course_id));
   Object.values(DATA.tuan).forEach(t => (t.tuan || []).forEach(w => them(w.bt ? `Tuần ${w.so}, Bài tập ${w.bt.so}` : `Tuần ${w.so}`, w.bt ? `${w.tieu_de}. ${w.bt.ten}` : w.tieu_de, '', `#/tuan/${maTuan(t.course_id, w.so)}`, t.course_id, [...(w.bai_moi || []), w.van_dung, w.thuyet_trinh, ...(w.bt ? w.bt.viec : [])].join(' '))));
   if (TTRINH) TTRINH.buoc.forEach((b, i) => them('Soạn bài thuyết trình', `Bước ${i + 1}. ${b.ten}`, '', '#/thuyet-trinh', '', b.lam.join(' ')));
+  if (CHOC) CHOC.kenh.forEach(k => them('Cách học', k.ten, k.cau, '#/cach-hoc', '', k.lam.join(' ')));
   cds(() => true).forEach(x => them('Chuyên đề nâng cao', x.ten, x.hoi, `#/cd/${x.id}`, x.mon));
   return KHO = xs;
 }
 async function viewTim() {
   tab('hoc'); header('Tìm kiếm', { label: 'Học', to: '#/' }); progress(0, null);
-  try { await data(); await layTT().catch(() => null); } catch (e) { return showError(e); }
+  try { await data(); await Promise.all([layTT().catch(() => null), layCH().catch(() => null)]); } catch (e) { return showError(e); }
   $view.innerHTML = `<h1>Tìm trong tất cả các môn</h1><p class="lead">Gõ tên bài, khái niệm hoặc bài tập. Không cần gõ dấu.</p><input class="tim" id="tim" type="search" placeholder="Ví dụ, giá trị thặng dư" aria-label="Từ khóa cần tìm" autocomplete="off" enterkeyhint="search"><div id="kq" aria-live="polite"></div>`;
   const o = document.getElementById('tim'), kq = document.getElementById('kq'); o.value = tuKhoa;
   const ve = () => {
@@ -704,6 +744,7 @@ function route() {
   if (h.startsWith('#/tien-do')) return viewTienDo();
   if ((m = h.match(/^#\/noi-quy\/([a-z]+)/))) return viewNoiQuy(m[1]);
   if (h.startsWith('#/thuyet-trinh')) return viewThuyetTrinh((h.match(/^#\/thuyet-trinh\/(\w+)/) || [])[1]);
+  if (h.startsWith('#/cach-hoc')) return viewCachHoc((h.match(/^#\/cach-hoc\/(\w+)/) || [])[1]);
   if (h.startsWith('#/cong-ty')) return viewChuoi((h.match(/^#\/cong-ty\/(\w+)/) || [])[1]);
   return viewHoc();
 }
