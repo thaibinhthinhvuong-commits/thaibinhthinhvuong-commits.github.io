@@ -790,9 +790,10 @@ async function viewDiem(maLink) {
   const ve = (bao = '') => {
     const co = d.lop.filter(l => urls[l.ma]);
     $view.innerHTML = `<h1>Điểm tích lũy</h1><p class="lead">Bảng điểm của lớp nằm trên Google Drive, giảng viên cập nhật sau mỗi buổi. Em chỉ xem, không sửa được.</p>
+      ${d.lop.length ? '' : '<div class="les"><h3>Chưa có lớp</h3><p>Khi lớp bắt đầu học, giảng viên sẽ gửi đường dẫn bảng điểm riêng cho từng lớp. Em mở đường dẫn đó là xem được điểm tại đây.</p></div>'}
       ${co.map(l => `<section class="stat" style="--c:var(--right)"><h2>${esc(l.ten)}</h2><p>${esc(l.mon)}. ${esc(l.hk)}</p><div class="actions"><a class="btn" style="text-decoration:none;display:inline-block" href="${esc(urls[l.ma])}" target="_blank" rel="noopener noreferrer">Mở bảng điểm</a></div></section>`).join('')}
-      <form id="fm"><label for="ml" style="font-weight:600;display:block;margin:18px 0 6px">${co.length ? 'Xem lớp khác' : 'Nhập mã lớp'}</label><input class="tim" id="ml" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Mã giảng viên gửi trong nhóm lớp">
-      <p id="bao" role="status" style="color:var(--wrong);margin:0 0 8px">${esc(bao)}</p><button class="btn" id="mo">Xem điểm</button></form>
+      ${d.lop.some(l => l.khoa) ? `<form id="fm"><label for="ml" style="font-weight:600;display:block;margin:18px 0 6px">${co.length ? 'Xem lớp khác' : 'Nhập mã lớp'}</label><input class="tim" id="ml" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Mã giảng viên gửi trong nhóm lớp">
+      <p id="bao" role="status" style="color:var(--wrong);margin:0 0 8px">${esc(bao)}</p><button class="btn" id="mo">Xem điểm</button></form>` : ''}
       ${d.lop.filter(l => l.dong).map(l => `<p class="note">${esc(l.ten)}. ${esc(l.dong)}.</p>`).join('')}
       <h1 style="margin-top:28px">Cách đọc bảng điểm</h1><ol class="rules">
         <li><b>Tìm tên mình</b><small>Dò theo mã sinh viên hoặc họ tên, rồi kéo ngang để xem hết các cột.</small></li>
@@ -800,12 +801,12 @@ async function viewDiem(maLink) {
         <li><b>Trang ĐIỂM DANH</b><small>V là vắng, P là phép, T là trễ.</small></li>
         <li><b>Thấy điểm chưa đúng</b><small>Nhắn giảng viên, ghi rõ họ tên, mã sinh viên, lớp và buổi cần xem lại.</small></li></ol>`;
     const f = document.getElementById('fm'), i = document.getElementById('ml'), n = document.getElementById('mo');
-    f.onsubmit = async e => { e.preventDefault(); if (!i.value.trim()) return; n.disabled = true; n.textContent = 'Đang mở…'; ve(await mo(i.value) ? '' : 'Mã lớp chưa đúng. Em xem lại mã giảng viên gửi trong nhóm lớp.'); };
+    if (f) f.onsubmit = async e => { e.preventDefault(); if (!i.value.trim()) return; n.disabled = true; n.textContent = 'Đang mở…'; ve(await mo(i.value) ? '' : 'Mã lớp chưa đúng. Em xem lại mã giảng viên gửi trong nhóm lớp.'); };
   };
   for (const ma of Object.values(luu())) if (ma !== maLink) await mo(ma);
-  let bao = ''; if (maLink) { if (!await mo(maLink)) bao = 'Đường dẫn này không còn dùng được. Em nhập mã lớp mới.'; history.replaceState(null, '', '#/diem'); }
+  let bao = ''; if (maLink) { if (!await mo(maLink)) bao = 'Đường dẫn này không còn dùng được. Em hỏi giảng viên đường dẫn mới.'; history.replaceState(null, '', '#/diem'); }
   if (!location.hash.startsWith('#/diem')) return;
-  ve(bao); window.scrollTo(0, 0);
+  ve(d.lop.some(l => l.khoa) ? bao : ''); window.scrollTo(0, 0);
 }
 
 function route() {
