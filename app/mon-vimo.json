@@ -1,0 +1,132 @@
+{
+ "course_id": "vimo",
+ "theo_bai": true,
+ "phan": [
+  {
+   "ten": "Phần 1. Dẫn nhập",
+   "tu": 1,
+   "den": 3
+  },
+  {
+   "ten": "Phần 2. Thị trường vận hành thế nào",
+   "tu": 4,
+   "den": 6
+  },
+  {
+   "ten": "Phần 3. Thị trường và phúc lợi",
+   "tu": 7,
+   "den": 9
+  },
+  {
+   "ten": "Phần 4. Kinh tế học khu vực công",
+   "tu": 10,
+   "den": 12
+  },
+  {
+   "ten": "Phần 5. Doanh nghiệp và tổ chức ngành",
+   "tu": 13,
+   "den": 17
+  },
+  {
+   "ten": "Phần 6. Thị trường lao động",
+   "tu": 18,
+   "den": 20
+  },
+  {
+   "ten": "Phần 7. Chủ đề mở rộng",
+   "tu": 21,
+   "den": 22
+  }
+ ],
+ "bai": {
+  "101": {
+   "hoi": "Bốn năm đại học miễn học phí thì có thật là miễn phí không?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 1, trang 3 đến 17."
+  },
+  "102": {
+   "hoi": "Vì sao hai nhà kinh tế giỏi có thể cho hai lời khuyên trái ngược nhau?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 2, trang 21 đến 46."
+  },
+  "103": {
+   "hoi": "Người giỏi hơn ở mọi việc có còn cần trao đổi với người khác không?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 3, trang 49 đến 59."
+  },
+  "104": {
+   "hoi": "Vì sao cùng một quả dưa hấu, có tháng nông dân bán lãi, có tháng phải chờ giải cứu?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 4, trang 65 đến 84."
+  },
+  "105": {
+   "hoi": "Được mùa rồi vì sao nông dân lại nghèo đi?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 5, trang 89 đến 106."
+  },
+  "106": {
+   "hoi": "Đánh thuế người bán thì có phải chỉ người bán chịu thuế?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 6, trang 111 đến 128."
+  },
+  "107": {
+   "hoi": "Mua được món đồ rẻ hơn mức mình sẵn lòng trả, em lời bao nhiêu và ai trả phần lời đó?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 7, trang 135 đến 150."
+  },
+  "108": {
+   "hoi": "Chính phủ thu 100 đồng thuế thì xã hội mất bao nhiêu đồng?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 8, trang 155 đến 166."
+  },
+  "109": {
+   "hoi": "Hàng nhập rẻ hơn làm người mua vui và nhà máy trong nước lo, vậy cả nước được hay mất?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 9, trang 171 đến 187."
+  },
+  "110": {
+   "hoi": "Hàng xóm hát karaoke đến khuya, thị trường có tự giải quyết được không?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 10, trang 195 đến 212."
+  },
+  "111": {
+   "hoi": "Vì sao cá ngoài biển cạn dần còn bò trong trại thì không?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 11, trang 217 đến 229."
+  },
+  "112": {
+   "hoi": "Một loại thuế tốt là thuế thu được nhiều hay thuế gây ít thiệt hại?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 12, trang 233 đến 252."
+  },
+  "113": {
+   "hoi": "Quán trà sữa có lãi trên sổ sách, sao chủ quán vẫn nên đóng cửa?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 13, trang 259 đến 274."
+  },
+  "114": {
+   "hoi": "Quán vắng khách buổi trưa vẫn mở cửa, chủ quán có tính sai không?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 14, trang 279 đến 295."
+  },
+  "115": {
+   "hoi": "Vì sao rạp phim bán vé sinh viên rẻ hơn, có phải vì thương sinh viên?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 15, trang 299 đến 323."
+  },
+  "116": {
+   "hoi": "Cùng một con phố có mười quán trà sữa, sao giá mỗi quán lại khác nhau?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 16, trang 329 đến 344."
+  },
+  "117": {
+   "hoi": "Hai cây xăng đối diện nhau, vì sao khó giữ lời hứa cùng bán giá cao?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 17, trang 349 đến 366."
+  },
+  "118": {
+   "hoi": "Tiền lương của em do ai quyết định, chủ doanh nghiệp hay năng suất của em?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 18, trang 375 đến 393."
+  },
+  "119": {
+   "hoi": "Hai người cùng tốt nghiệp một ngành, vì sao lương chênh nhau gấp ba?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 19, trang 397 đến 411."
+  },
+  "120": {
+   "hoi": "Nếu chưa biết mình sẽ sinh ra trong gia đình giàu hay nghèo, em chọn xã hội như thế nào?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 20, trang 415 đến 432."
+  },
+  "121": {
+   "hoi": "Được tăng lương theo giờ, em sẽ làm nhiều hơn hay nghỉ nhiều hơn?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 21, trang 439 đến 461."
+  },
+  "122": {
+   "hoi": "Vì sao xe mới chạy một tuần đem bán lại mất giá nhiều đến vậy?",
+   "sach": "Mankiw, N. G. (2012). Principles of microeconomics (6th ed.). South-Western, Cengage Learning. Chương 22, trang 467 đến 485."
+  }
+ },
+ "tuan": []
+}

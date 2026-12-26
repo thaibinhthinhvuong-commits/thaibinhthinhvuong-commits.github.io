@@ -306,6 +306,34 @@
    ],
    "vd": "Học quy luật lượng và chất, em xét việc học tiếng Anh. Lượng là số giờ nghe mỗi ngày, chất mới là nghe hiểu được đoạn hội thoại quen thuộc. Em chỉ ra dấu hiệu nào cho biết mình đã đến điểm nút.",
    "loi": "Dùng ví dụ thay cho lập luận. Ví dụ chỉ minh họa, không chứng minh."
+  },
+  "vimo": {
+   "ban_chat": "Môn này dùng mô hình và đồ thị để dự đoán con người và doanh nghiệp phản ứng ra sao. Học được khi em tự vẽ và tự tính, không phải khi đọc lời giải.",
+   "ba_cau": [
+    "Ai ra quyết định, và họ so lợi ích cận biên với chi phí cận biên thế nào?",
+    "Đường nào dịch chuyển, giá và lượng cân bằng đổi ra sao?",
+    "Ai được, ai mất, và có tổn thất vô ích không?"
+   ],
+   "viec": [
+    [
+     "Nội dung",
+     "Học theo bài, mỗi bài ứng với một chương sách Mankiw. Trả lời câu hỏi dẫn nhập trước khi đọc, học xong trả lời lại rồi so hai câu."
+    ],
+    [
+     "Đồ thị",
+     "Mỗi bài vẽ tay ít nhất một đồ thị. Ghi tên hai trục trước, đánh dấu điểm cân bằng cũ và mới."
+    ],
+    [
+     "Tính toán",
+     "Làm câu có số liệu ra giấy trước khi chọn đáp án. Ghi công thức, thay số, rồi mới bấm máy."
+    ],
+    [
+     "Đọc sách",
+     "Đọc phần tóm tắt cuối chương trước, chép năm thuật ngữ tiếng Anh kèm nghĩa, rồi đọc các mục có số trang trong app."
+    ]
+   ],
+   "vd": "Học về thuế, em vẽ cung cầu trước thuế, thêm khoảng chênh bằng mức thuế, tô vùng số thu và vùng tổn thất vô ích. Sau đó đổi cầu thành ít co giãn hơn và xem vùng nào thay đổi.",
+   "loi": "Dùng chi phí bình quân hoặc chi phí chìm để ra quyết định, thay vì so phần tăng thêm."
   }
  },
  "it_gio": [
