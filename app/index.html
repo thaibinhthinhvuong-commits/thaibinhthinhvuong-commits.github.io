@@ -285,6 +285,7 @@ async function viewHoc() {
       <div id="inst" class="install"><button class="btn ghost" id="instbtn">Cài lên màn hình chính</button></div>
       ${chips}
       <button class="row" style="--c:var(--accent)" data-n="cach-hoc">Cách học môn này<small>Kế hoạch bảy bước mỗi tuần, cách nghe, xem, làm bài tập, thực hành và làm test</small></button>
+      <button class="row" style="--c:var(--right)" data-d="1">Điểm tích lũy<small>Xem điểm của lớp mình qua từng buổi, chỉ xem</small></button>
       ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi${soTiet(currentCourse) || ' học'}</small></button>` : ''}
       ${(DATA.tuan[currentCourse] || {}).chuoi_bt ? `<button class="row" style="--c:var(--accent)" data-n="cong-ty">${(xs => `${esc(DATA.tuan[currentCourse].chuoi_bt.ten)}, chuỗi ${xs.length} bài tập<small>Bài tập cá nhân hệ số 2, từ tuần ${xs[0].so} đến tuần ${xs.at(-1).so}</small>`)(ws.filter(w => w.bt))}</button>` : ''}
  ${ws.some(w => w.thuyet_trinh) ? `<button class="row" style="--c:var(--accent)" data-n="thuyet-trinh">Soạn bài thuyết trình nhóm<small>Tám bước, khung slide mẫu, bảng kiểm và lịch của từng nhóm</small></button>` : ''}
@@ -296,7 +297,7 @@ async function viewHoc() {
         const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
         return `${dauPhan(currentCourse, l.code)}<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${ss.length ? `${ss.map(s => esc(s.code)).join(' · ')}. Đã học ${d} trên ${ss.length} mục` : 'Nội dung đang được cập nhật'}</small>${ss.length ? `<div class="meter"><i style="width:${(d / ss.length) * 100}%"></i></div>` : ''}</button>`; }).join('') || '<p class="lead">Môn này chưa có bài.</p>'}`;
     bindChips(render);
-    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.n ? (b.dataset.n === 'cong-ty' || b.dataset.n === 'thuyet-trinh' || b.dataset.n === 'cach-hoc' ? `#/${b.dataset.n}/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
+    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.d ? '#/diem' : b.dataset.n ? (b.dataset.n === 'cong-ty' || b.dataset.n === 'thuyet-trinh' || b.dataset.n === 'cach-hoc' ? `#/${b.dataset.n}/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
     document.querySelectorAll('.seg.lich button').forEach(b => b.onclick = () => { chonLich(DATA.lich[currentCourse][+b.dataset.i]); render(); });
     document.querySelectorAll('.seg:not(.lich) button').forEach(b => b.onclick = () => { kieuXem = b.dataset.k; try { localStorage.setItem('kieuxem', kieuXem); } catch {} render(); });
     document.getElementById('motim').onclick = () => { location.hash = '#/tim'; };
@@ -754,6 +755,7 @@ async function viewTienDo() {
   try { await data(); } catch (e) { return showError(e); }
   const p = P();
   $view.innerHTML = `<h1>Tiến độ của bạn</h1><p class="lead">Tiến độ được lưu trên máy này. Đổi điện thoại hoặc xóa dữ liệu trình duyệt thì tiến độ sẽ bắt đầu lại.</p>
+    <button class="row" style="--c:var(--right)" id="xemdiem">Điểm tích lũy<small>Điểm giảng viên chấm qua từng buổi, chỉ xem</small></button>
     ${DATA.courses.map(c => { const ls = lessonsOf(c.id), ss = ls.flatMap(l => secsOf(l.id)), cs = ls.flatMap(l => cardsOf(l.id));
       const done = ss.filter(s => p.sec[s.id]).length, kn = cs.filter(x => p.known[x.id]).length, quiz = ls.filter(l => p.best[l.id]);
       return `<section class="stat" style="--c:${esc(c.color)}"><h2>${esc(c.title)}</h2><dl>
@@ -764,7 +766,46 @@ async function viewTienDo() {
         ${(p.tron || {})[c.id] ? `<dt>Đề trộn, điểm cao nhất</dt><dd>${p.tron[c.id].score}/${p.tron[c.id].total}</dd>` : ''}
         <dt>Thẻ đã thuộc</dt><dd>${kn}/${cs.length}</dd></dl></section>`; }).join('')}
     <div class="actions"><button class="btn ghost" id="reset">Xóa tiến độ trên máy này</button></div>`;
+  document.getElementById('xemdiem').onclick = () => { location.hash = '#/diem'; };
   document.getElementById('reset').onclick = () => { if (confirm('Xóa toàn bộ tiến độ đã lưu trên máy này?')) { store.set({}); viewTienDo(); } };
+}
+
+// ĐIỂM TÍCH LŨY. Đường dẫn bảng điểm được mã hóa trong diem.json, chỉ mở được bằng mã lớp, vì trang này ai cũng vào được
+const b64 = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+async function moKhoa(k, ma) {
+  const g = await crypto.subtle.importKey('raw', new TextEncoder().encode(ma), 'PBKDF2', false, ['deriveKey']);
+  const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: b64(k.s), iterations: 600000 }, g, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+  return new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(k.i) }, key, b64(k.c)));
+}
+async function viewDiem(maLink) {
+  tab('tiendo'); header('Điểm tích lũy', { label: 'Học', to: '#/' }); progress(0, null);
+  let d; try { d = await fetch('diem.json', { cache: 'no-cache' }).then(ok); } catch (e) { return showError(e); }
+  const luu = () => P().lop || {}, urls = {};
+  const mo = async raw => { // trả về lớp mở được, hoặc null khi mã sai
+    const t = raw.toUpperCase().replace(/[^A-Z0-9]/g, ''), l = d.lop.find(x => x.khoa && t.startsWith(x.ma) && t.length === x.ma.length + 8); if (!l) return null;
+    const ma = `${l.ma}-${t.slice(l.ma.length)}`;
+    try { urls[l.ma] = await moKhoa(l.khoa, ma); } catch { return null; }
+    store.mod(v => { v.lop ??= {}; v.lop[l.ma] = ma; }); return l;
+  };
+  const ve = (bao = '') => {
+    const co = d.lop.filter(l => urls[l.ma]);
+    $view.innerHTML = `<h1>Điểm tích lũy</h1><p class="lead">Bảng điểm của lớp nằm trên Google Drive, giảng viên cập nhật sau mỗi buổi. Em chỉ xem, không sửa được.</p>
+      ${co.map(l => `<section class="stat" style="--c:var(--right)"><h2>${esc(l.ten)}</h2><p>${esc(l.mon)}. ${esc(l.hk)}</p><div class="actions"><a class="btn" style="text-decoration:none;display:inline-block" href="${esc(urls[l.ma])}" target="_blank" rel="noopener noreferrer">Mở bảng điểm</a></div></section>`).join('')}
+      <form id="fm"><label for="ml" style="font-weight:600;display:block;margin:18px 0 6px">${co.length ? 'Xem lớp khác' : 'Nhập mã lớp'}</label><input class="tim" id="ml" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Mã giảng viên gửi trong nhóm lớp">
+      <p id="bao" role="status" style="color:var(--wrong);margin:0 0 8px">${esc(bao)}</p><button class="btn" id="mo">Xem điểm</button></form>
+      ${d.lop.filter(l => l.dong).map(l => `<p class="note">${esc(l.ten)}. ${esc(l.dong)}.</p>`).join('')}
+      <h1 style="margin-top:28px">Cách đọc bảng điểm</h1><ol class="rules">
+        <li><b>Tìm tên mình</b><small>Dò theo mã sinh viên hoặc họ tên, rồi kéo ngang để xem hết các cột.</small></li>
+        <li><b>Trang ĐIỂM QUÁ TRÌNH</b><small>Mỗi cột Hệ số 1 là điểm trắc nghiệm của một buổi, T7 là tuần 7. Sau đó là điểm danh, điểm cộng, điểm hệ số 1, điểm nhóm và điểm hệ số 2.</small></li>
+        <li><b>Trang ĐIỂM DANH</b><small>V là vắng, P là phép, T là trễ.</small></li>
+        <li><b>Thấy điểm chưa đúng</b><small>Nhắn giảng viên, ghi rõ họ tên, mã sinh viên, lớp và buổi cần xem lại.</small></li></ol>`;
+    const f = document.getElementById('fm'), i = document.getElementById('ml'), n = document.getElementById('mo');
+    f.onsubmit = async e => { e.preventDefault(); if (!i.value.trim()) return; n.disabled = true; n.textContent = 'Đang mở…'; ve(await mo(i.value) ? '' : 'Mã lớp chưa đúng. Em xem lại mã giảng viên gửi trong nhóm lớp.'); };
+  };
+  for (const ma of Object.values(luu())) if (ma !== maLink) await mo(ma);
+  let bao = ''; if (maLink) { if (!await mo(maLink)) bao = 'Đường dẫn này không còn dùng được. Em nhập mã lớp mới.'; history.replaceState(null, '', '#/diem'); }
+  if (!location.hash.startsWith('#/diem')) return;
+  ve(bao); window.scrollTo(0, 0);
 }
 
 function route() {
@@ -781,6 +822,7 @@ function route() {
   if (h.startsWith('#/on-tap')) return viewOnTapList();
   if ((m = h.match(/^#\/the\/(\d+)/))) return viewThe(m[1]);
   if (h.startsWith('#/the')) return viewTheList();
+  if ((m = h.match(/^#\/diem(?:\/([\w-]+))?/))) return viewDiem(m[1]);
   if (h.startsWith('#/tien-do')) return viewTienDo();
   if ((m = h.match(/^#\/noi-quy\/([a-z]+)/))) return viewNoiQuy(m[1]);
   if (h.startsWith('#/thuyet-trinh')) return viewThuyetTrinh((h.match(/^#\/thuyet-trinh\/(\w+)/) || [])[1]);
