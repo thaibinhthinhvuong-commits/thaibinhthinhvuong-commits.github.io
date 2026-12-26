@@ -207,7 +207,7 @@ const P = () => { const v = store.get(); v.sec ??= {}; v.best ??= {}; v.known ??
 let DATA = null;
 async function data() {
   if (DATA) return DATA;
-  const tuan = Promise.all(['tuan.json', 'tuan-ktct.json', 'tuan-qtkd.json', 'tuan-qtkd-15.json', 'mon-ktud.json', 'mon-triet.json', 'mon-vimo.json'].map(f => fetch(f, { cache: 'no-cache' }).then(ok).catch(() => null))).then(xs => xs.filter(Boolean));
+  const tuan = Promise.all(['tuan.json', 'tuan-ktct.json', 'tuan-qtkd.json', 'tuan-qtkd-15.json', 'mon-ktud.json', 'mon-triet.json', 'mon-vimo.json', 'mon-vima.json'].map(f => fetch(f, { cache: 'no-cache' }).then(ok).catch(() => null))).then(xs => xs.filter(Boolean));
   const goc = fetch('tai-lieu-goc.json', { cache: 'no-cache' }).then(ok).catch(() => null);
   const nc = Promise.all(['nang-cao.json', 'nang-cao-ktct.json', 'nang-cao-qtkd.json'].map(f => fetch(f, { cache: 'no-cache' }).then(ok).catch(() => null)))
     .then(xs => xs.filter(Boolean)).then(xs => xs.length ? { nguon: Object.assign({}, ...xs.map(x => Object.fromEntries(Object.entries(x.nguon).map(([k, v]) => [`${x.chuyen_de[0].mon || 'gdct'}/${k}`, v])))), chuyen_de: xs.flatMap(x => x.chuyen_de.map(c => ({ mon: 'gdct', ...c }))) } : null);

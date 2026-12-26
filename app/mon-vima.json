@@ -1,0 +1,95 @@
+{
+ "course_id": "vima",
+ "theo_bai": true,
+ "phan": [
+  {
+   "ten": "Phần 1. Đo lường nền kinh tế",
+   "tu": 1,
+   "den": 2
+  },
+  {
+   "ten": "Phần 2. Nền kinh tế thực trong dài hạn",
+   "tu": 3,
+   "den": 6
+  },
+  {
+   "ten": "Phần 3. Tiền và giá cả trong dài hạn",
+   "tu": 7,
+   "den": 8
+  },
+  {
+   "ten": "Phần 4. Nền kinh tế mở",
+   "tu": 9,
+   "den": 10
+  },
+  {
+   "ten": "Phần 5. Biến động kinh tế ngắn hạn",
+   "tu": 11,
+   "den": 13
+  },
+  {
+   "ten": "Phần 6. Tranh luận chính sách",
+   "tu": 14,
+   "den": 14
+  }
+ ],
+ "bai": {
+  "131": {
+   "hoi": "Mẹ nấu cơm ở nhà không được tính vào GDP, mẹ nấu cho quán cơm thì được. Vì sao?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 24, trang 491 đến 507."
+  },
+  "132": {
+   "hoi": "Ông bà kể ngày xưa tô phở có vài trăm đồng. Ngày xưa sống rẻ hơn thật không?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 25, trang 511 đến 524."
+  },
+  "133": {
+   "hoi": "Vì sao có nước giàu lên trong một thế hệ, có nước đứng yên cả thế kỷ?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 26, trang 529 đến 548."
+  },
+  "134": {
+   "hoi": "Tiền em gửi ngân hàng đang nằm ở đâu, trong két hay trong nhà máy của ai đó?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 27, trang 553 đến 572."
+  },
+  "135": {
+   "hoi": "Trúng thưởng 100 triệu hôm nay hay 150 triệu sau năm năm, em chọn cái nào?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 28, trang 575 đến 588."
+  },
+  "136": {
+   "hoi": "Bạn em ngừng tìm việc vì nản. Bạn ấy có được tính là thất nghiệp không?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 29, trang 591 đến 610."
+  },
+  "137": {
+   "hoi": "Ngân hàng cho vay tiền em gửi, vậy tiền có được nhân lên không?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 30, trang 615 đến 634."
+  },
+  "138": {
+   "hoi": "Nếu in tiền chia đều cho mỗi người một tỷ, ai cũng thành tỷ phú không?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 31, trang 639 đến 660."
+  },
+  "139": {
+   "hoi": "Một nước bán nhiều hơn mua thì tiền dư ra đi đâu?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 32, trang 665 đến 684."
+  },
+  "140": {
+   "hoi": "Ngân sách thâm hụt thì liên quan gì đến giá trị đồng tiền?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 33, trang 687 đến 706."
+  },
+  "141": {
+   "hoi": "Vì sao cả nền kinh tế cùng lúc ít khách, dù nhà máy và công nhân vẫn còn nguyên?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 34, trang 709 đến 743."
+  },
+  "142": {
+   "hoi": "Nhà nước chi thêm 1 đồng thì nền kinh tế có thêm bao nhiêu đồng?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 35, trang 747 đến 768."
+  },
+  "143": {
+   "hoi": "Muốn giá ngừng tăng thì có bắt buộc phải có người mất việc không?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 36, trang 771 đến 793."
+  },
+  "144": {
+   "hoi": "Nhà nước đi vay hôm nay, con cháu có phải trả nợ thay không?",
+   "sach": "Mankiw, N. G. (2024). Principles of economics (10th ed.). Cengage Learning. Chương 37, trang 797 đến 815."
+  }
+ },
+ "tuan": []
+}

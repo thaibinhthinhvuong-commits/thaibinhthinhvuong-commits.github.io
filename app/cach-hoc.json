@@ -334,6 +334,34 @@
    ],
    "vd": "Học về thuế, em vẽ cung cầu trước thuế, thêm khoảng chênh bằng mức thuế, tô vùng số thu và vùng tổn thất vô ích. Sau đó đổi cầu thành ít co giãn hơn và xem vùng nào thay đổi.",
    "loi": "Dùng chi phí bình quân hoặc chi phí chìm để ra quyết định, thay vì so phần tăng thêm."
+  },
+  "vima": {
+   "ban_chat": "Môn này xem cả nền kinh tế như một hệ thống. Học được khi em nối được các biến thành chuỗi nhân quả và nói rõ đang xét ngắn hạn hay dài hạn.",
+   "ba_cau": [
+    "Đây là biến thực hay biến danh nghĩa?",
+    "Đang xét ngắn hạn hay dài hạn, kỳ vọng đã điều chỉnh chưa?",
+    "Cú sốc bắt đầu ở thị trường nào và truyền sang đâu?"
+   ],
+   "viec": [
+    [
+     "Nội dung",
+     "Học theo bài, mỗi bài ứng với một chương Mankiw. Bài 1 đến 6 là nền, cần chắc trước khi sang tiền tệ và chính sách."
+    ],
+    [
+     "Chuỗi tác động",
+     "Sau mỗi bài, viết một chuỗi mũi tên, ví dụ thâm hụt tăng, tiết kiệm giảm, lãi suất tăng, đầu tư giảm. Giải thích từng mũi tên bằng một câu."
+    ],
+    [
+     "Tính toán",
+     "Làm câu có số liệu ra giấy. Ghi đơn vị, phân biệt phần trăm với điểm phần trăm."
+    ],
+    [
+     "Số liệu thật",
+     "Mỗi tuần tra một chỉ số vĩ mô của Việt Nam từ cơ quan thống kê hoặc ngân hàng trung ương, ghi nguồn và ngày công bố."
+    ]
+   ],
+   "vd": "Học về lạm phát, em tra lạm phát và tăng cung tiền năm năm, thử phương trình số lượng, rồi tìm lý do số dự đoán lệch số thực tế.",
+   "loi": "Suy luận cả nền kinh tế từ kinh nghiệm một gia đình, hoặc dùng kết luận dài hạn để giải thích chuyện ngắn hạn."
   }
  },
  "it_gio": [
