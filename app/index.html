@@ -170,6 +170,13 @@
   .rules li { background:var(--card); padding:13px 16px; margin:0 0 6px; display:grid; grid-template-columns:1fr auto; gap:3px 14px; align-items:baseline; line-height:1.4; }
   .rules b { font-weight:600; } .rules .pt { font-weight:700; white-space:nowrap; } .rules .pt.tru { color:var(--wrong); } .rules .pt.cong { color:var(--right); }
   .rules small { grid-column:1 / -1; color:var(--ink-soft); font-size:.88rem; }
+  .cv { display:grid; grid-template-columns:26px 1fr; gap:12px; align-items:start; width:100%; text-align:left; background:var(--card); border:0; padding:12px 14px; margin:0 0 6px; min-height:44px; cursor:pointer; line-height:1.4; font-weight:500; }
+  .cv small { display:block; color:var(--ink-soft); font-weight:400; margin-top:2px; } .cv.x small { color:var(--right); }
+  .cv input { appearance:none; -webkit-appearance:none; margin:0; } .cv input, .cv .o { width:24px; height:24px; border:2px solid var(--ink); background:var(--card); display:grid; place-items:center; color:#fff; font-size:.95rem; font-weight:700; line-height:1; cursor:pointer; }
+  .cv .o { border-style:dashed; } .cv.x input, .cv.x .o { background:var(--right); border:2px solid var(--right); } .cv.x input::before { content:"✓"; }
+  .cvs h4 { margin:14px 0 8px; font-size:.9rem; color:var(--ink-soft); font-weight:600; }
+  .cvt { margin:0 0 10px; background:var(--paper); border-left:5px solid var(--c); } .cvt > summary { cursor:pointer; background:var(--card); padding:14px 16px; font-weight:600; line-height:1.4; list-style:none; display:grid; grid-template-columns:1fr auto; gap:4px 12px; } .cvt > summary::-webkit-details-marker { display:none; }
+  .cvt > summary small { grid-column:1 / -1; font-weight:400; color:var(--ink-soft); } .cvt > summary .so { color:var(--ink-soft); white-space:nowrap; } .cvt.x { --c:var(--right) !important; } .cvt.x > summary .so { color:var(--right); } .cvt .cvs { padding:8px 0 4px; } .cvt .cvs h4 { padding:0 14px; }
   .pager { display:flex; justify-content:space-between; gap:10px; margin:14px 0 0; }
 </style>
 </head>
@@ -275,6 +282,63 @@ const cacBai = cid => { const ls = lessonsOf(cid), mau = (DATA.courses.find(c =>
 const secsOf = lid => DATA.sections.filter(s => s.lesson_id === lid);
 const cardsOf = lid => DATA.cards.filter(c => c.lesson_id === lid);
 
+// VIỆC CẦN LÀM của một tuần hoặc một bài. Việc app tự biết (tu) lấy từ tiến độ, việc còn lại sinh viên tự đánh dấu
+const viecCua = (mon, w, l) => {
+  const p = P(), key = l ? `b${l.id}` : maTuan(mon, w.so), xs = [], ls = l ? [l] : w.lesson_ids.map(id => DATA.lessons.find(k => k.id === id)).filter(Boolean);
+  const ss = ls.flatMap(k => secsOf(k.id)).filter(s => l || w.muc.includes(s.code));
+  const tu = (id, ten, ds, da, go, don, tc) => { if (!ds.length) return; const n = ds.filter(da).length, con = ds.find(k => !da(k)) || ds[0]; xs.push({ id, ten, tc, tu: true, xong: n === ds.length, phu: `${n === ds.length ? 'Đã xong' : `Đã xong ${n} trên`} ${ds.length} ${don}`, go: go(con) }); };
+  const tay = (id, ten, phu, tc) => { const cu = (p.viec || {})[`${key}:${id}`], v = cu === undefined ? (p.tuan || {})[key] : cu; xs.push({ id: `${key}:${id}`, ten, tc, xong: !!v, phu: v ? (typeof v === 'string' ? `Xong ngày ${dm(v)}` : 'Đã xong') : phu }); };
+  if (!l) tu('goc', 'Đọc tài liệu gốc trước khi đến lớp', gocs(mon, x => tuanGoc(x) === w.so), x => (p.goc || {})[x.id], x => `#/goc/${x.id}`, 'đoạn');
+  if (!l && w.so > 1) tay('cauhoi', 'Chuẩn bị câu trả lời ôn tập đầu giờ', `${w.on_tap.length} câu`);
+  tu('muc', `Học mục ${ss.map(s => s.code).join(', ')}`, ss, s => p.sec[s.id], s => `#/bai/${s.lesson_id}`, 'mục');
+  if ((!l && w.podcast) || ss.some(coPod)) tay('pod', 'Nghe podcast của ' + (l ? 'bài' : 'tuần'), 'Đánh dấu sau khi nghe xong');
+  if (l) { for (const [k, ten] of [['ca_nhan', 'Làm bài tập cá nhân'], ['nhom', 'Làm bài tập nhóm']]) if ((DATA.assignments || []).some(a => a.lesson_id === l.id && a.kind === k)) tay(k, ten, 'Đánh dấu sau khi làm xong'); }
+  else tay('bt', w.bt ? `Làm và nộp Bài tập ${w.bt.so}. ${w.bt.ten}` : 'Làm bài tập vận dụng', w.bt || DATA.tuan[mon].bt_he_so ? 'Bài tập cá nhân, điểm hệ số 2' : 'Bài tập cá nhân');
+  tu('on', 'Ôn tập trắc nghiệm trong app', ls, k => p.best[k.id], k => `#/on-tap/${k.id}`, 'bài');
+  if (!l) { tay('test', `Làm bài test ${w.test.ma}`, 'Trắc nghiệm trên lớp, điểm hệ số 1'); tay('nhom', 'Làm bài tập nhóm', 'Đánh dấu khi nhóm đã làm xong');
+    if (w.thuyet_trinh) tay('tt', `Thuyết trình, nếu em thuộc Nhóm ${w.nhom}`, w.thuyet_trinh, true);
+    tu('cd', 'Học nâng cao', cds(x => x.mon === mon && (w.cd ? w.cd.includes(x.id) : x.tuan === w.so)), x => (p.cd || {})[x.id], x => `#/cd/${x.id}`, 'chuyên đề', true); }
+  tu('the', 'Thuộc thẻ ghi nhớ', ls.flatMap(k => cardsOf(k.id)), x => p.known[x.id], x => `#/the/${x.lesson_id}`, 'thẻ', true);
+  const chinh = xs.filter(x => !x.tc);
+  return { key, xs, n: chinh.filter(x => x.xong).length, tong: chinh.length, xong: chinh.every(x => x.xong) };
+};
+const donVi = cid => weeksOf(cid).length ? weeksOf(cid).map(w => ({ ten: `Tuần ${w.so}`, phu: w.tieu_de, go: `#/tuan/${maTuan(cid, w.so)}`, now: w.tu && today() >= w.tu && today() <= w.den, ...viecCua(cid, w) }))
+  : lessonsOf(cid).map(l => ({ ten: `Bài ${l.code}`, phu: l.title.replace(/^[^.]*\.\s*/, ''), go: `#/bai/${l.id}`, ...viecCua(cid, null, l) }));
+const demViec = ds => [ds.reduce((a, x) => a + x.n, 0), ds.reduce((a, x) => a + x.tong, 0)];
+const viecHTML = (xs, chi) => { const ve = x => x.tu ? `<button class="cv ${x.xong ? 'x' : ''}" data-go="${esc(x.go)}"><span class="o" aria-hidden="true">${x.xong ? '✓' : ''}</span><span>${esc(x.ten)}<small>${esc(x.phu)}. App tự ghi</small></span></button>`
+    : `<label class="cv ${x.xong ? 'x' : ''}"><input type="checkbox" data-v="${esc(x.id)}" ${x.xong ? 'checked' : ''}><span>${esc(x.ten)}<small>${esc(x.phu)}</small></span></label>`;
+  const a = xs.filter(x => !x.tc && (!chi || x.xong)), b = xs.filter(x => x.tc && (!chi || x.xong));
+  return `<div class="cvs">${a.map(ve).join('')}${b.length ? `<h4>Việc thêm, không tính vào tổng</h4>${b.map(ve).join('')}` : ''}</div>`; };
+const bindViec = (goc, ve) => { goc.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
+  goc.querySelectorAll('input[data-v]').forEach(i => i.onchange = () => { const id = i.dataset.v; store.mod(v => { (v.viec ??= {})[id] = i.checked ? today() : 0; }); ve(); const m = goc.querySelector(`input[data-v="${id}"]`); if (m) m.focus({ preventScroll: true }); }); };
+// Khối việc đặt cuối trang tuần và trang bài
+const khoiViec = (goc, lay, ten) => { const ve = () => { const v = lay(); goc.innerHTML = `<h2 class="ph">Việc ${ten}</h2><p class="sub" role="status">${v.xong ? `Em đã hoàn thành cả ${v.tong} việc` : `Đã hoàn thành ${v.n} trên ${v.tong} việc`}</p>${viecHTML(v.xs)}<div class="tools"><button class="btn ghost small" data-go="#/viec">Xem công việc hoàn thành của cả môn</button></div>`; bindViec(goc, ve); }; ve(); };
+
+// CÔNG VIỆC HOÀN THÀNH: việc đã xong và còn lại theo từng tuần của môn
+let locViec = 'het';
+async function viewViec(mon) {
+  tab('tiendo'); header('Công việc hoàn thành', { label: 'Học', to: '#/' }); progress(0, null);
+  try { await data(); } catch (e) { return showError(e); }
+  if (mon && DATA.courses.some(c => c.id === mon)) { currentCourse = mon; try { localStorage.setItem('mon', mon); } catch {} }
+  let mo = null;
+  const render = () => {
+    const chips = courseChips(), ds = donVi(currentCourse), [n, tong] = demViec(ds), chi = locViec === 'xong', dv = weeksOf(currentCourse).length ? 'tuần' : 'bài', mau = (DATA.courses.find(c => c.id === currentCourse) || {}).color;
+    if (!mo) mo = new Set([(ds.find(x => x.now) || ds.find(x => !x.xong) || {}).key]);
+    const hien = chi ? ds.filter(x => x.xs.some(k => k.xong)) : ds;
+    $view.innerHTML = `<h1>Công việc hoàn thành</h1><p class="lead">Mở từng ${dv} để xem em đã làm xong việc nào và còn việc nào.</p>${chips}
+      <section class="stat" style="--c:${esc(mau)}"><h2 role="status">Đã xong ${n} trên ${tong} việc</h2><div class="meter" style="margin:0 0 10px"><i style="width:${tong ? n / tong * 100 : 0}%"></i></div><dl><dt>Số ${dv} đã xong hết việc</dt><dd>${ds.filter(x => x.xong).length}/${ds.length}</dd></dl></section>
+      ${(DATA.lich[currentCourse] || []).length > 1 ? `<div class="seg lich" role="group" aria-label="Chọn lịch học của lớp">${DATA.lich[currentCourse].map((t, i) => `<button data-i="${i}" aria-pressed="${t === DATA.tuan[currentCourse]}">${esc(t.ten_lich || `${t.tuan.length} tuần`)}</button>`).join('')}</div>` : ''}
+      <div class="seg loc" role="group" aria-label="Lọc việc"><button data-l="het" aria-pressed="${!chi}">Tất cả việc</button><button data-l="xong" aria-pressed="${chi}">Việc đã xong</button></div>
+      ${hien.map(x => `<details class="cvt ${x.xong ? 'x' : ''}" style="--c:${esc(mau)}" data-k="${esc(x.key)}" ${mo.has(x.key) ? 'open' : ''}><summary><span>${esc(x.ten)}${x.now ? ', tuần này' : ''}</span><span class="so">${x.n}/${x.tong}</span><small>${esc(x.phu)}</small></summary>${viecHTML(x.xs, chi)}<div class="tools" style="padding:4px 14px 12px"><button class="btn ghost small" data-go="${esc(x.go)}">Mở ${esc(x.ten.toLowerCase())}</button></div></details>`).join('') || `<p class="lead">Em chưa đánh dấu việc nào của môn này.</p>`}
+      <p class="note">Ô viền nét đứt do app tự ghi khi em học mục, đọc tài liệu và ôn tập trong app. Ô viền liền em tự đánh dấu. Danh sách lưu trên máy này để em tự theo dõi, không gửi cho giảng viên và không thay cho điểm.</p>`;
+    bindChips(() => { mo = null; render(); }); bindViec($view, render);
+    $view.querySelectorAll('.cvt').forEach(d => d.ontoggle = () => { if (d.open) mo.add(d.dataset.k); else mo.delete(d.dataset.k); });
+    $view.querySelectorAll('.seg.lich button').forEach(b => b.onclick = () => { chonLich(DATA.lich[currentCourse][+b.dataset.i]); mo = null; render(); });
+    $view.querySelectorAll('.seg.loc button').forEach(b => b.onclick = () => { locViec = b.dataset.l; if (locViec === 'xong') mo = new Set(ds.filter(x => x.xs.some(k => k.xong)).map(x => x.key)); else mo = null; render(); });
+  };
+  render(); window.scrollTo(0, 0);
+}
+
 // HỌC: danh sách bài theo môn
 async function viewHoc() {
   tab('hoc'); header('Học'); progress(0, null);
@@ -286,19 +350,20 @@ async function viewHoc() {
       <div id="inst" class="install"><button class="btn ghost" id="instbtn">Cài lên màn hình chính</button></div>
       ${chips}
       <button class="row" style="--c:var(--accent)" data-n="cach-hoc">Cách học môn này<small>Kế hoạch bảy bước mỗi tuần, cách nghe, xem, làm bài tập, thực hành và làm test</small></button>
+      <button class="row" style="--c:var(--right)" data-v="1">Công việc hoàn thành<small>${(([n, m]) => `Đã xong ${n} trên ${m} việc của môn này. Xem theo từng ${ws.length ? 'tuần' : 'bài'}`)(demViec(donVi(currentCourse)))}</small></button>
       <button class="row" style="--c:var(--right)" data-d="1">Điểm tích lũy<small>Xem điểm của lớp mình qua từng buổi, chỉ xem</small></button>
       ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi${soTiet(currentCourse) || ' học'}</small></button>` : ''}
       ${(DATA.tuan[currentCourse] || {}).chuoi_bt ? `<button class="row" style="--c:var(--accent)" data-n="cong-ty">${(xs => `${esc(DATA.tuan[currentCourse].chuoi_bt.ten)}, chuỗi ${xs.length} bài tập<small>Bài tập cá nhân hệ số 2, từ tuần ${xs[0].so} đến tuần ${xs.at(-1).so}</small>`)(ws.filter(w => w.bt))}</button>` : ''}
  ${ws.some(w => w.thuyet_trinh) ? `<button class="row" style="--c:var(--accent)" data-n="thuyet-trinh">Soạn bài thuyết trình nhóm<small>Tám bước, khung slide mẫu, bảng kiểm và lịch của từng nhóm</small></button>` : ''}
       ${ws.length ? `<div class="seg" role="group" aria-label="Cách xem"><button data-k="tuan" aria-pressed="${!!theoTuan}">Theo tuần</button><button data-k="bai" aria-pressed="${!theoTuan}">Theo ${currentCourse === 'qtkd' ? 'chương' : 'bài'}</button></div>` : ''}
       ${theoTuan && (DATA.lich[currentCourse] || []).length > 1 ? `<div class="seg lich" role="group" aria-label="Chọn lịch học của lớp">${DATA.lich[currentCourse].map((t, i) => `<button data-i="${i}" aria-pressed="${t === DATA.tuan[currentCourse]}">${esc(t.ten_lich || `${t.tuan.length} tuần`)}</button>`).join('')}</div>` : ''}
-      ${theoTuan ? ws.map(w => { const cur = w.tu && now >= w.tu && now <= w.den, d = (p.tuan || {})[maTuan(currentCourse, w.so)];
-        return `<button class="row ${cur ? 'now' : ''}" style="--c:${d ? 'var(--right)' : esc((DATA.courses.find(x => x.id === currentCourse) || {}).color || '#1E7C74')}" data-w="${maTuan(currentCourse, w.so)}"><span class="wk"><span>Tuần ${w.so}${cur ? ', tuần này' : ''}</span>${w.tu ? `<span>${dm(w.tu)} – ${dm(w.den)}</span>` : ''}</span>${esc(w.tieu_de)}<small>${esc(w.bai)}${w.nhom ? `. Nhóm ${w.nhom} thuyết trình` : ''}${d ? '. Đã xong' : ''}</small></button>`; }).join('') : cacBai(currentCourse).map(l => { if (l.nc) { const d = l.nc.filter(x => (p.cd || {})[x.id]).length;
+      ${theoTuan ? ws.map(w => { const cur = w.tu && now >= w.tu && now <= w.den, v = viecCua(currentCourse, w), d = v.xong;
+        return `<button class="row ${cur ? 'now' : ''}" style="--c:${d ? 'var(--right)' : esc((DATA.courses.find(x => x.id === currentCourse) || {}).color || '#1E7C74')}" data-w="${maTuan(currentCourse, w.so)}"><span class="wk"><span>Tuần ${w.so}${cur ? ', tuần này' : ''}</span>${w.tu ? `<span>${dm(w.tu)} – ${dm(w.den)}</span>` : ''}</span>${esc(w.tieu_de)}<small>${esc(w.bai)}${w.nhom ? `. Nhóm ${w.nhom} thuyết trình` : ''}${d ? '. Đã xong hết việc' : v.n ? `. Đã xong ${v.n} trên ${v.tong} việc` : ''}</small></button>`; }).join('') : cacBai(currentCourse).map(l => { if (l.nc) { const d = l.nc.filter(x => (p.cd || {})[x.id]).length;
         return `<button class="row" style="--c:${esc(l.mau)}" data-b="${esc(currentCourse)}/${l.so}">${esc(l.title)}<small>${l.nc.length} chuyên đề. Đã học ${d} trên ${l.nc.length}</small><div class="meter"><i style="width:${(d / l.nc.length) * 100}%"></i></div></button>`; }
         const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
         return `${dauPhan(currentCourse, l.code)}<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${ss.length ? `${ss.map(s => esc(s.code)).join(' · ')}. Đã học ${d} trên ${ss.length} mục` : 'Nội dung đang được cập nhật'}</small>${ss.length ? `<div class="meter"><i style="width:${(d / ss.length) * 100}%"></i></div>` : ''}</button>`; }).join('') || '<p class="lead">Môn này chưa có bài.</p>'}`;
     bindChips(render);
-    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.d ? '#/diem' : b.dataset.n ? (b.dataset.n === 'cong-ty' || b.dataset.n === 'thuyet-trinh' || b.dataset.n === 'cach-hoc' ? `#/${b.dataset.n}/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
+    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.d ? '#/diem' : b.dataset.v ? `#/viec/${currentCourse}` : b.dataset.n ? (b.dataset.n === 'cong-ty' || b.dataset.n === 'thuyet-trinh' || b.dataset.n === 'cach-hoc' ? `#/${b.dataset.n}/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
     document.querySelectorAll('.seg.lich button').forEach(b => b.onclick = () => { chonLich(DATA.lich[currentCourse][+b.dataset.i]); render(); });
     document.querySelectorAll('.seg:not(.lich) button').forEach(b => b.onclick = () => { kieuXem = b.dataset.k; try { localStorage.setItem('kieuxem', kieuXem); } catch {} render(); });
     document.getElementById('motim').onclick = () => { location.hash = '#/tim'; };
@@ -435,7 +500,6 @@ async function viewTuan(ma) {
     post.push([w.so === ws.length ? 'Hệ thống hóa kiến thức, phần 2' : 'Giới thiệu nội dung, phần 2', li(w.bai_moi.slice(nua))]);
     post.push(['Làm bài trắc nghiệm, điểm hệ số 1', TEST]);
   }
-  const key = maTuan(mon, w.so), done = () => !!(P().tuan || {})[key];
   $view.innerHTML = `<h1>${esc(w.tieu_de)}</h1><p class="lead">${esc(w.bai)}. Tuần ${w.so}${w.tu ? `, dự kiến ${dm(w.tu)} – ${dm(w.den)}` : ` trong ${ws.length} tuần`}.</p>
     ${moi && w.so === 1 ? `<button class="row" style="--c:var(--ink)" data-go="#/noi-quy/${mon}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học</small></button>` : ''}
     <section class="period" style="--c:${esc(c)}" aria-label="${tenTiet(T, 'dau')}"><h2 class="ph">${tenTiet(T, 'dau')}</h2><p class="sub">${moi ? 'Ôn bài cũ, học bài mới và bài tập cá nhân' : 'Ôn tập, học bài mới, vận dụng và kiểm tra'}</p><ol class="steps">
@@ -448,7 +512,7 @@ async function viewTuan(ma) {
     <section class="period" style="--c:${esc(c)}" aria-label="${tenTiet(T, 'sau')}"><h2 class="ph">${tenTiet(T, 'sau')}</h2><p class="sub">${w.thuyet_trinh ? (moi ? 'Thuyết trình nhóm, học tiếp và trắc nghiệm. Có điểm danh' : 'Thuyết trình, bài tập nhóm và điểm danh') : 'Chưa có thuyết trình. Nhóm 1 bắt đầu từ tuần 3'}</p><ol class="steps">
       ${post.map(([t, b], k) => step(k + 1, t, b)).join('')}
     </ol></section>
-    <div class="actions"><button class="btn done-btn" id="xong" aria-pressed="${done()}">${done() ? 'Đã xong tuần này' : 'Đánh dấu đã xong'}</button></div>
+    <section class="period" id="viec" aria-label="Việc tuần này"></section>
     <div class="pager">${w.so > 1 ? `<button class="btn ghost small" data-go="#/tuan/${maTuan(mon, w.so - 1)}">‹ Tuần ${w.so - 1}</button>` : '<span></span>'}${w.so < ws.length ? `<button class="btn ghost small" data-go="#/tuan/${maTuan(mon, w.so + 1)}">Tuần ${w.so + 1} ›</button>` : ''}</div>`;
   window.scrollTo(0, 0);
   $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
@@ -458,8 +522,7 @@ async function viewTuan(ma) {
     box.dataset.s = b.dataset.s;
     phat(box, s);
   });
-  const x = document.getElementById('xong');
-  x.onclick = () => { const on = !done(); store.mod(v => { v.tuan ??= {}; if (on) v.tuan[key] = 1; else delete v.tuan[key]; }); x.setAttribute('aria-pressed', on); x.textContent = on ? 'Đã xong tuần này' : 'Đánh dấu đã xong'; };
+  khoiViec(document.getElementById('viec'), () => viecCua(mon, w), 'tuần này');
 }
 
 // HỌC: trang một bài, theo từng mục
@@ -513,12 +576,14 @@ async function viewBai(id) {
     ${gocRows(gocs(l.course_id, x => [].concat(x.bai).some(b => b == l.code)))}
     ${cds(x => x.mon === l.course_id && x.bai == l.code).length ? `<div class="cdlist"><h4>Học nâng cao</h4>${cdRows(cds(x => x.mon === l.course_id && x.bai == l.code))}</div>` : ''}
     ${tb ? `<div class="pager">${vt > 0 ? `<button class="btn ghost small" data-go="#/bai/${anh[vt - 1].id}">‹ Bài ${esc(anh[vt - 1].code)}</button>` : '<span></span>'}${vt < anh.length - 1 ? `<button class="btn ghost small" data-go="#/bai/${anh[vt + 1].id}">Bài ${esc(anh[vt + 1].code)} ›</button>` : ''}</div>` : ''}
+    ${tb && !weeksOf(l.course_id).length ? '<section class="period" id="viec" aria-label="Việc của bài này"></section>' : ''}
     ${mb.sach ? `<p class="note">Sách. ${esc(mb.sach)} Tình huống và số liệu trong bài tập là giả định để luyện tập.</p>` : ''}
     ${mb.nguon ? `<p class="note">Nguồn đọc thêm. <a href="${esc(DATA.tuan[l.course_id].nguon_url)}" target="_blank" rel="noopener">${esc(mb.nguon)}</a> (tiếng Anh). Số liệu trong câu hỏi là giả định để luyện tập.</p>` : ''}
     ${tb && DATA.tuan[l.course_id].ghi_chu ? `<p class="note">${esc(DATA.tuan[l.course_id].ghi_chu)}</p>` : ''}
     <p class="note">Ý chính chỉ để định hướng. Người học cần đọc trực tiếp ${tb ? esc(DATA.tuan[l.course_id].can_doc || 'các bài nguồn và tài liệu chuyên ngành') : 'giáo trình và tác phẩm gốc'}.</p>`;
   if (tb) window.scrollTo(0, 0);
   $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
+  const kv = document.getElementById('viec'), veViec = () => kv && khoiViec(kv, () => viecCua(l.course_id, null, l), 'của bài này'); veViec();
   document.querySelectorAll('.play').forEach(b => b.onclick = () => {
     const s = ss.find(x => x.id == b.dataset.s), box = document.getElementById(`pl-${s.id}`);
     if (box.innerHTML) { box.innerHTML = ''; return; }
@@ -527,7 +592,7 @@ async function viewBai(id) {
   document.querySelectorAll('.done-btn').forEach(b => b.onclick = () => {
     const on = b.getAttribute('aria-pressed') !== 'true';
     store.mod(v => { if (on) v.sec[b.dataset.s] = 1; else delete v.sec[b.dataset.s]; });
-    b.setAttribute('aria-pressed', on); b.textContent = on ? 'Đã học' : 'Đánh dấu đã học';
+    b.setAttribute('aria-pressed', on); b.textContent = on ? 'Đã học' : 'Đánh dấu đã học'; veViec();
   });
 }
 
@@ -759,17 +824,20 @@ async function viewTienDo() {
   try { await data(); } catch (e) { return showError(e); }
   const p = P();
   $view.innerHTML = `<h1>Tiến độ của bạn</h1><p class="lead">Tiến độ được lưu trên máy này. Đổi điện thoại hoặc xóa dữ liệu trình duyệt thì tiến độ sẽ bắt đầu lại.</p>
+    <button class="row" style="--c:var(--right)" id="xemviec">Công việc hoàn thành<small>Việc đã xong và còn lại theo từng tuần học</small></button>
     <button class="row" style="--c:var(--right)" id="xemdiem">Điểm tích lũy<small>Điểm giảng viên chấm qua từng buổi, chỉ xem</small></button>
     ${DATA.courses.map(c => { const ls = lessonsOf(c.id), ss = ls.flatMap(l => secsOf(l.id)), cs = ls.flatMap(l => cardsOf(l.id));
       const done = ss.filter(s => p.sec[s.id]).length, kn = cs.filter(x => p.known[x.id]).length, quiz = ls.filter(l => p.best[l.id]);
       return `<section class="stat" style="--c:${esc(c.color)}"><h2>${esc(c.title)}</h2><dl>
-        ${weeksOf(c.id).length ? `<dt>Tuần đã xong</dt><dd>${weeksOf(c.id).filter(w => (p.tuan || {})[maTuan(c.id, w.so)]).length}/${weeksOf(c.id).length}</dd>` : ''}
+        ${weeksOf(c.id).length ? `<dt>Tuần đã xong</dt><dd>${weeksOf(c.id).filter(w => viecCua(c.id, w).xong).length}/${weeksOf(c.id).length}</dd>` : ''}
+        <dt>Việc đã hoàn thành</dt><dd>${demViec(donVi(c.id)).join('/')}</dd>
         <dt>Mục đã học</dt><dd>${done}/${ss.length}</dd>
         <dt>Bài đã ôn tập</dt><dd>${quiz.length}/${ls.length}</dd>
         ${quiz.map(l => `<dt>${esc(l.title.split('.')[0])}, điểm cao nhất</dt><dd>${p.best[l.id].score}/${p.best[l.id].total}</dd>`).join('')}
         ${(p.tron || {})[c.id] ? `<dt>Đề trộn, điểm cao nhất</dt><dd>${p.tron[c.id].score}/${p.tron[c.id].total}</dd>` : ''}
         <dt>Thẻ đã thuộc</dt><dd>${kn}/${cs.length}</dd></dl></section>`; }).join('')}
     <div class="actions"><button class="btn ghost" id="reset">Xóa tiến độ trên máy này</button></div>`;
+  document.getElementById('xemviec').onclick = () => { location.hash = '#/viec'; };
   document.getElementById('xemdiem').onclick = () => { location.hash = '#/diem'; };
   document.getElementById('reset').onclick = () => { if (confirm('Xóa toàn bộ tiến độ đã lưu trên máy này?')) { store.set({}); viewTienDo(); } };
 }
@@ -828,6 +896,7 @@ function route() {
   if ((m = h.match(/^#\/the\/(\d+)/))) return viewThe(m[1]);
   if (h.startsWith('#/the')) return viewTheList();
   if ((m = h.match(/^#\/diem(?:\/([\w-]+))?/))) return viewDiem(m[1]);
+  if ((m = h.match(/^#\/viec(?:\/([a-z]+))?/))) return viewViec(m[1]);
   if (h.startsWith('#/tien-do')) return viewTienDo();
   if ((m = h.match(/^#\/noi-quy\/([a-z]+)/))) return viewNoiQuy(m[1]);
   if (h.startsWith('#/thuyet-trinh')) return viewThuyetTrinh((h.match(/^#\/thuyet-trinh\/(\w+)/) || [])[1]);
