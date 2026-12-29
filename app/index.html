@@ -239,7 +239,6 @@ const cdRows = xs => { const d = P().cd || {}; return xs.map(x => `<button class
 // TIỀN TRONG ĐỜI SỐNG: chuyên đề dùng chung, gắn vào các bài và tuần có nội dung tiền tệ (tien-te.json)
 const TIEN = () => (DATA.nc || {}).tien;
 const tienHTML = k => { const v = TIEN() && TIEN().lien[k]; return v ? `<div class="cdlist"><h4>Tiền trong đời sống</h4><p class="meta">${esc(v[0])}</p>${cdRows(cds(x => v[1].includes(x.id)))}<button class="row" style="--c:var(--ink)" data-go="#/tien/bai-tap">Bài tập hệ số 2. ${esc(TIEN().bt.ten)}<small>Tính tiết kiệm, hụi và trả góp bằng số liệu riêng theo MSSV</small></button></div>` : ''; };
-const monTien = cid => !!TIEN() && Object.keys(TIEN().lien).some(k => k[0] === 't' ? k.slice(1).startsWith(cid) : lessonsOf(cid).some(l => `b${l.id}` === k));
 // TÀI LIỆU GỐC: đoạn trích ngắn đọc trước giờ học, mỗi đoạn có ba câu hỏi
 const tuanGoc = x => x.tuan10 && !DATA.tuan[x.mon]?.ma ? x.tuan10 : x.tuan; // tuần của đoạn theo lịch lớp đang chọn, lịch 10 tuần không có mã
 const gocs = (mon, f) => DATA.goc ? DATA.goc.bai.filter(x => x.mon === mon && f(x)) : [];
@@ -358,7 +357,7 @@ async function viewHoc() {
       <button class="row" style="--c:var(--right)" data-d="1">Điểm tích lũy<small>Xem điểm của lớp mình qua từng buổi, chỉ xem</small></button>
       ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi${soTiet(currentCourse) || ' học'}</small></button>` : ''}
       ${(DATA.tuan[currentCourse] || {}).chuoi_bt ? `<button class="row" style="--c:var(--accent)" data-n="cong-ty">${(xs => `${esc(DATA.tuan[currentCourse].chuoi_bt.ten)}, chuỗi ${xs.length} bài tập<small>Bài tập cá nhân hệ số 2, từ tuần ${xs[0].so} đến tuần ${xs.at(-1).so}</small>`)(ws.filter(w => w.bt))}</button>` : ''}
-      ${monTien(currentCourse) ? `<button class="row" style="--c:var(--accent)" data-n="tien">Tiền trong đời sống<small>Phân biệt tiền và tiền điện tử, quy tắc 72, hụi, trả góp, và một bài tập hệ số 2 có tính toán</small></button>` : ''}
+      ${TIEN() ? `<button class="row" style="--c:var(--accent)" data-n="tien">Tiền trong đời sống<small>Phân biệt tiền và tiền điện tử, quy tắc 72, hụi, trả góp, và một bài tập hệ số 2 có tính toán</small></button>` : ''}
  ${ws.some(w => w.thuyet_trinh) ? `<button class="row" style="--c:var(--accent)" data-n="thuyet-trinh">Soạn bài thuyết trình nhóm<small>Tám bước, khung slide mẫu, bảng kiểm và lịch của từng nhóm</small></button>` : ''}
       ${ws.length ? `<div class="seg" role="group" aria-label="Cách xem"><button data-k="tuan" aria-pressed="${!!theoTuan}">Theo tuần</button><button data-k="bai" aria-pressed="${!theoTuan}">Theo ${currentCourse === 'qtkd' ? 'chương' : 'bài'}</button></div>` : ''}
       ${theoTuan && (DATA.lich[currentCourse] || []).length > 1 ? `<div class="seg lich" role="group" aria-label="Chọn lịch học của lớp">${DATA.lich[currentCourse].map((t, i) => `<button data-i="${i}" aria-pressed="${t === DATA.tuan[currentCourse]}">${esc(t.ten_lich || `${t.tuan.length} tuần`)}</button>`).join('')}</div>` : ''}
