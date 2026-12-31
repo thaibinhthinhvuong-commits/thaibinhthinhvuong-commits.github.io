@@ -362,6 +362,34 @@
    ],
    "vd": "Học về lạm phát, em tra lạm phát và tăng cung tiền năm năm, thử phương trình số lượng, rồi tìm lý do số dự đoán lệch số thực tế.",
    "loi": "Suy luận cả nền kinh tế từ kinh nghiệm một gia đình, hoặc dùng kết luận dài hạn để giải thích chuyện ngắn hạn."
+  },
+  "mkt": {
+   "ban_chat": "Môn này học cách nhìn doanh nghiệp từ phía khách hàng. Học được khi em trả lời gọn hai câu, phục vụ ai và đem lại giá trị gì, rồi chỉ ra 4P khớp với câu trả lời đó.",
+   "ba_cau": [
+    "Khách hàng là ai và họ thật sự cần gì?",
+    "Vì sao họ chọn mình mà không chọn người khác?",
+    "Bằng chứng nào cho thấy điều đó, hay chỉ là mình đoán?"
+   ],
+   "viec": [
+    [
+     "Nội dung",
+     "Học theo bài, mỗi bài ứng với một chương của Kotler và Armstrong. Bài 1, 2 và 7 là xương sống, cần chắc trước khi học 4P."
+    ],
+    [
+     "Quan sát thật",
+     "Mỗi bài chọn một quán, một cửa hàng hoặc một quảng cáo quanh em. Gọi tên khái niệm vừa học trên ví dụ đó."
+    ],
+    [
+     "Tính toán",
+     "Làm ra giấy các câu về hòa vốn, tỷ lệ chuyển đổi, lợi nhuận trên đầu tư. Ghi đơn vị và nói con số nghĩa là gì."
+    ],
+    [
+     "Dự án công ty giả lập",
+     "Dùng một công ty cho cả môn. Mỗi bài thêm một mảnh, cuối môn em có một kế hoạch marketing hoàn chỉnh."
+    ]
+   ],
+   "vd": "Học về định vị, em vẽ hai trục giá và độ yên tĩnh, đặt năm quán cà phê gần trường lên đó, hỏi 10 bạn để kiểm tra, rồi viết câu định vị cho quán của mình.",
+   "loi": "Coi marketing là quảng cáo, hoặc lấy sở thích của mình làm sở thích của khách hàng."
   }
  },
  "it_gio": [

@@ -1,0 +1,109 @@
+{
+ "course_id": "mkt",
+ "theo_bai": true,
+ "phan": [
+  {
+   "ten": "Phần 1. Marketing và quá trình marketing",
+   "tu": 1,
+   "den": 2
+  },
+  {
+   "ten": "Phần 2. Hiểu thị trường và khách hàng",
+   "tu": 3,
+   "den": 6
+  },
+  {
+   "ten": "Phần 3. Thiết kế chiến lược và phối thức marketing",
+   "tu": 7,
+   "den": 17
+  },
+  {
+   "ten": "Phần 4. Mở rộng marketing",
+   "tu": 18,
+   "den": 20
+  }
+ ],
+ "bai": {
+  "151": {
+   "hoi": "Quán trà sữa đông khách nhờ trà ngon, nhờ quảng cáo, hay nhờ một điều gì khác?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 1, trang 26 đến 55."
+  },
+  "152": {
+   "hoi": "Có 100 triệu, nên bán thêm món đang có, mở chi nhánh mới, hay làm món hoàn toàn mới?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 2, trang 62 đến 84."
+  },
+  "153": {
+   "hoi": "Vì sao có quán ăn ngon mà vẫn phải đóng cửa chỉ vì một thay đổi ở bên ngoài?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 3, trang 90 đến 116."
+  },
+  "154": {
+   "hoi": "Khảo sát 200 người nói sẽ mua, mở bán chỉ có 20 người mua. Sai ở đâu?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 4, trang 122 đến 149."
+  },
+  "155": {
+   "hoi": "Vì sao mua laptop em tìm hiểu cả tháng, còn mua kẹo thì chỉ ba giây?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 5, trang 156 đến 180."
+  },
+  "156": {
+   "hoi": "Bán 1 hộp bút cho sinh viên và bán 10.000 hộp cho một ngân hàng khác nhau ở điểm nào?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 6, trang 186 đến 203."
+  },
+  "157": {
+   "hoi": "Quán \"bán cho mọi người\" và quán \"chỉ bán cho dân chạy bộ\", quán nào dễ sống hơn?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 7, trang 210 đến 236."
+  },
+  "158": {
+   "hoi": "Hai ly cà phê giống hệt nhau, một ly in logo nổi tiếng bán đắt gấp đôi. Khách trả tiền cho cái gì?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 8, trang 242 đến 272."
+  },
+  "159": {
+   "hoi": "Vì sao phần lớn món \"hot trend\" biến mất sau vài tháng, còn bánh mì thì vẫn còn đó?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 9, trang 278 đến 299."
+  },
+  "160": {
+   "hoi": "Tô phở vốn 25 nghìn, nên bán 35 nghìn, 50 nghìn hay 90 nghìn?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 10, trang 306 đến 324."
+  },
+  "161": {
+   "hoi": "Vì sao vé xem phim thứ Ba rẻ hơn, còn máy in rẻ mà mực in lại đắt?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 11, trang 330 đến 350."
+  },
+  "162": {
+   "hoi": "Bỏ hết trung gian thì hàng có rẻ hơn không?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 12, trang 356 đến 383."
+  },
+  "163": {
+   "hoi": "Chợ, cửa hàng tiện lợi và livestream cùng bán gói mì, vì sao cả ba vẫn có khách?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 13, trang 390 đến 416."
+  },
+  "164": {
+   "hoi": "Một thương hiệu nói \"sang trọng\" trên ti vi mà nhắn tin giảm giá mỗi ngày. Khách sẽ tin bên nào?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 14, trang 422 đến 444."
+  },
+  "165": {
+   "hoi": "Quảng cáo ai cũng khen hay mà không ai nhớ bán gì, vậy có thành công không?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 15, trang 450 đến 472."
+  },
+  "166": {
+   "hoi": "Người bán giỏi là người nói hay, hay là người biết nghe?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 16, trang 478 đến 503."
+  },
+  "167": {
+   "hoi": "Video một triệu lượt xem mà chỉ bán được 10 đơn, vậy là thành công hay thất bại?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 17, trang 510 đến 534."
+  },
+  "168": {
+   "hoi": "Quán nhỏ cạnh chuỗi lớn, nên đánh trực diện hay né sang bên?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 18, trang 540 đến 559."
+  },
+  "169": {
+   "hoi": "Phở ra nước ngoài nên giữ đúng vị hay đổi cho hợp khẩu vị người bản địa?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 19, trang 566 đến 591."
+  },
+  "170": {
+   "hoi": "Quảng cáo làm người ta muốn thứ họ không cần. Đó là lỗi của marketing hay là lựa chọn của mỗi người?",
+   "sach": "Kotler, P., & Armstrong, G. (2018). Principles of marketing (17th ed., Global ed.). Pearson. Chương 20, trang 596 đến 620."
+  }
+ },
+ "tuan": []
+}
