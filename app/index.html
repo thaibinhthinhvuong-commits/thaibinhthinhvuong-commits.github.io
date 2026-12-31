@@ -163,7 +163,7 @@
   .src { padding-left:20px; font-size:.9rem; line-height:1.5; margin:0; } .src li { margin:0 0 6px; } .src a { color:var(--ink); }
   .tt { background:var(--paper); padding:14px 16px; margin:0 0 12px; } .step .tt h4, .step .bt h4 { font-size:.9rem; margin:0 0 6px; color:var(--right); }
   .hd { margin:8px 0 12px; font-family:var(--sans); font-size:.95rem; } .hd summary { cursor:pointer; font-weight:600; color:var(--right); padding:8px 0; min-height:40px; } .hd ol, .hd ul { font-family:var(--sans); margin:0 0 8px; padding-left:22px; } .bt .hd ol li, .hd ul li { margin:0 0 6px; } .hd p { margin:0 0 8px; white-space:pre-line; } .sodo figure { margin:0 0 14px; } .sodo img { display:block; width:100%; max-width:480px; height:auto; border:1px solid var(--line, #D9DCD6); } .sodo figcaption { font-size:.88rem; color:var(--ink-soft); margin-top:6px; } .khb .bk { padding:12px 0; border-top:1px solid var(--line, #D9DCD6); } .khb .bk:first-child { border-top:0; } .khb .bk p { margin:4px 0 8px 34px; } .khb .tools { margin-left:34px; flex-wrap:wrap; } .khb small { display:block; color:var(--ink-soft); font-weight:400; } .les .hn { font-weight:700; margin:12px 0 6px; } .ttb .hd { background:var(--card); padding:4px 16px; margin:0 0 6px; } .ttb .hd ol li { margin:0 0 7px; line-height:1.5; } .cc { color:var(--ink-soft); font-size:.88rem; line-height:1.45; } .sodo .hn { font-weight:700; margin:12px 0 6px; } .hd .hn { font-weight:700; margin-top:12px; } .hd .mau { border:1px dashed currentColor; border-radius:8px; padding:10px 12px; line-height:1.8; } .kt { display:flex; gap:10px; align-items:flex-start; padding:8px 0; min-height:40px; } .kt input { width:20px; height:20px; flex:none; margin-top:2px; }
-  .tim { width:100%; box-sizing:border-box; font:inherit; font-size:16px; padding:14px; border:2px solid var(--ink); border-radius:0; background:#fff; color:inherit; margin:0 0 12px; } .cs { text-align:left; margin:18px 0; } .cs summary { cursor:pointer; font-weight:600; padding:10px 0; min-height:40px; } .cs .cau { background:#fff; padding:14px 16px; margin:0 0 10px; border-left:5px solid var(--accent); } .cs p { margin:6px 0 0; } .cs .dung { color:var(--right); font-weight:600; }
+  .tim { width:100%; box-sizing:border-box; font:inherit; font-size:16px; padding:14px; border:2px solid var(--ink); border-radius:0; background:#fff; color:inherit; margin:0 0 12px; } .kn .dn { font-family:var(--serif); font-size:1.06rem; line-height:1.55; border-left:4px solid var(--accent); padding-left:12px; } .tr { font-family:var(--sans); font-size:.85rem; color:var(--ink-soft); } .apa { padding-left:1.8em; text-indent:-1.8em; line-height:1.5; margin:0 0 10px; overflow-wrap:anywhere; } .flash .face.back { overflow:auto; justify-content:safe center; } .flash .card.k { min-height:440px; } .mkn { margin:auto 0; text-align:left; font-size:.94rem; } .mkn p { margin:0 0 9px; } .mkn b { font-family:var(--sans); } .cs { text-align:left; margin:18px 0; } .cs summary { cursor:pointer; font-weight:600; padding:10px 0; min-height:40px; } .cs .cau { background:#fff; padding:14px 16px; margin:0 0 10px; border-left:5px solid var(--accent); } .cs p { margin:6px 0 0; } .cs .dung { color:var(--right); font-weight:600; }
   .tt details { margin-top:10px; } .tt summary { cursor:pointer; font-weight:600; font-size:.92rem; padding:8px 0; min-height:40px; } .tt dt { font-weight:600; margin-top:8px; } .tt dd { margin:2px 0 0; font-family:var(--serif); line-height:1.55; } .tt dl { margin:10px 0 0; }
   .step .bt h4 { margin-top:14px; } .step .bt h4:first-child { margin-top:0; } .bt ol { margin:0; padding-left:22px; font-family:var(--serif); line-height:1.55; } .bt ol li { margin:0 0 8px; } .step .bt .ten { font-family:var(--sans); font-weight:700; font-size:1.05rem; margin:0 0 10px; }
   .rules { list-style:none; margin:0; padding:0; }
@@ -217,6 +217,7 @@ async function data() {
   if (DATA) return DATA;
   const tuan = Promise.all(['tuan.json', 'tuan-ktct.json', 'tuan-qtkd.json', 'tuan-qtkd-15.json', 'mon-ktud.json', 'mon-triet.json', 'mon-vimo.json', 'mon-vima.json'].map(f => fetch(f, { cache: 'no-cache' }).then(ok).catch(() => null))).then(xs => xs.filter(Boolean));
   const goc = fetch('tai-lieu-goc.json', { cache: 'no-cache' }).then(ok).catch(() => null);
+  const kn = fetch('khai-niem.json', { cache: 'no-cache' }).then(ok).catch(() => null);
   const nc = Promise.all(['nang-cao.json', 'nang-cao-ktct.json', 'nang-cao-qtkd.json', 'tien-te.json'].map(f => fetch(f, { cache: 'no-cache' }).then(ok).catch(() => null)))
     .then(xs => xs.filter(Boolean)).then(xs => xs.length ? { tien: xs.find(x => x.bt) || null, nguon: Object.assign({}, ...xs.map(x => Object.fromEntries(Object.entries(x.nguon).map(([k, v]) => [`${x.chuyen_de[0].mon || 'gdct'}/${k}`, v])))), chuyen_de: xs.flatMap(x => x.chuyen_de.map(c => ({ mon: 'gdct', ...c }))) } : null);
   try {
@@ -231,7 +232,7 @@ async function data() {
     DATA = await fetch('du-lieu.json').then(ok).catch(() => { throw e; });
   }
   DATA.lich = {}; (await tuan).forEach(x => (DATA.lich[x.course_id] ??= []).push(x)); // một môn có thể có nhiều lịch, ví dụ lớp 10 tuần và lớp 15 tuần
-  DATA.tuan = Object.fromEntries(Object.entries(DATA.lich).map(([k, v]) => { let i = 0; try { i = +localStorage.getItem(`lich-${k}`) || 0; } catch {} return [k, v[i] || v[0]]; })); DATA.nc = await nc; DATA.goc = await goc;
+  DATA.tuan = Object.fromEntries(Object.entries(DATA.lich).map(([k, v]) => { let i = 0; try { i = +localStorage.getItem(`lich-${k}`) || 0; } catch {} return [k, v[i] || v[0]]; })); DATA.nc = await nc; DATA.goc = await goc; DATA.kn = await kn;
   return DATA;
 }
 const cds = f => DATA.nc ? DATA.nc.chuyen_de.filter(f) : [];
@@ -283,7 +284,20 @@ const cacBai = cid => { const ls = lessonsOf(cid), mau = (DATA.courses.find(c =>
   const them = Object.entries(TEN_BAI[cid] || {}).filter(([n]) => !ls.some(l => l.code == n)).map(([n, title]) => ({ so: +n, title, mau, nc: cds(x => x.mon === cid && x.bai == n) })).filter(x => x.nc.length);
   return [...them, ...ls.map(l => ({ ...l, so: parseFloat(l.code) || l.sort || 0 }))].sort((a, b) => a.so - b.so); };
 const secsOf = lid => DATA.sections.filter(s => s.lesson_id === lid);
-const cardsOf = lid => DATA.cards.filter(c => c.lesson_id === lid);
+// HỆ THỐNG KHÁI NIỆM (khai-niem.json): định nghĩa theo giáo trình, cách hiểu, ví dụ. Dùng cho trang bài, thẻ ghi nhớ và phần kiểm tra
+const knOf = lid => ((DATA.kn || {}).bai || {})[lid] || [];
+const tenKN = t => t.replace(/\s*\(.*$/, '').trim();
+const dnKN = x => x.y ? `${esc(x.dn)}.` : `“${esc(x.dn)}”`;
+const THE = {};
+const cardsOf = lid => THE[lid] ??= (() => {
+  const cu = DATA.cards.filter(c => c.lesson_id === lid), ks = knOf(lid), dung = new Set();
+  const moi = ks.map((x, i) => { const c = cu.find(c => !dung.has(c.id) && bo(tenKN(c.term)) === bo(tenKN(x.t))); if (c) dung.add(c.id); return { id: c ? c.id : `kn${lid}-${i}`, lesson_id: lid, term: x.t, definition: x.dn, kn: x }; });
+  return [...moi, ...cu.filter(c => !dung.has(c.id))];
+})();
+const knHTML = (xs, mo) => xs.map(x => `<details class="hd kn"${mo ? ' open' : ''}><summary>${esc(x.t)}</summary><p class="dn">${dnKN(x)} <span class="tr">${esc(x.n)}</span></p><p class="hn">Hiểu đơn giản</p><p>${esc(x.g)}</p><p class="hn">Ví dụ</p><p>${esc(x.v)}</p>${x.x ? `<p class="hn">Dễ nhầm với</p><p>${esc(x.x)}</p>` : ''}</details>`).join('');
+const knGhiChu = xs => `${xs.some(x => !x.y) ? 'Câu trong ngoặc kép là nguyên văn trong sách. ' : ''}${xs.some(x => x.y) ? 'Câu không có ngoặc kép là diễn đạt lại bằng tiếng Việt theo tài liệu được ghi. ' : ''}Phần hiểu đơn giản và ví dụ do người soạn thêm để dễ học, số liệu trong ví dụ là giả định.`;
+const knNut = lid => `<div class="tools"><button class="btn small" data-go="#/kiem-tra-kn/${lid}">Kiểm tra khái niệm</button><button class="btn ghost small" data-go="#/the/${lid}">Lật thẻ</button></div>`;
+const knMuc = lid => { const xs = knOf(lid); return xs.length ? `<section class="period" id="kn" aria-label="Hệ thống khái niệm"><h2 class="ph">Hệ thống khái niệm</h2><p class="sub">${xs.length} khái niệm, phạm trù của bài. Chạm vào từng khái niệm để xem định nghĩa và ví dụ.</p>${knHTML(xs)}${knNut(lid)}<p class="note">${knGhiChu(xs)} <a href="#/khai-niem">Xem tài liệu tham khảo</a></p></section>` : ''; };
 
 // VIỆC CẦN LÀM của một tuần hoặc một bài. Việc app tự biết (tu) lấy từ tiến độ, việc còn lại sinh viên tự đánh dấu
 const viecCua = (mon, w, l) => {
@@ -357,6 +371,7 @@ async function viewHoc() {
       <button class="row" style="--c:var(--right)" data-d="1">Điểm tích lũy<small>Xem điểm của lớp mình qua từng buổi, chỉ xem</small></button>
       ${(DATA.tuan[currentCourse] || {}).noi_quy ? `<button class="row" style="--c:var(--ink)" data-n="${esc(currentCourse)}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học. Điểm cộng, điểm trừ và trình tự một buổi${soTiet(currentCourse) || ' học'}</small></button>` : ''}
       ${(DATA.tuan[currentCourse] || {}).chuoi_bt ? `<button class="row" style="--c:var(--accent)" data-n="cong-ty">${(xs => `${esc(DATA.tuan[currentCourse].chuoi_bt.ten)}, chuỗi ${xs.length} bài tập<small>Bài tập cá nhân hệ số 2, từ tuần ${xs[0].so} đến tuần ${xs.at(-1).so}</small>`)(ws.filter(w => w.bt))}</button>` : ''}
+      ${lessonsOf(currentCourse).some(l => knOf(l.id).length) ? `<button class="row" style="--c:var(--accent)" data-n="khai-niem">Hệ thống khái niệm<small>Định nghĩa đúng theo giáo trình, cách hiểu đơn giản, ví dụ và phần kiểm tra</small></button>` : ''}
       ${TIEN() ? `<button class="row" style="--c:var(--accent)" data-n="tien">Tiền trong đời sống<small>Phân biệt tiền và tiền điện tử, quy tắc 72, hụi, trả góp, và một bài tập hệ số 2 có tính toán</small></button>` : ''}
  ${ws.some(w => w.thuyet_trinh) ? `<button class="row" style="--c:var(--accent)" data-n="thuyet-trinh">Soạn bài thuyết trình nhóm<small>Tám bước, khung slide mẫu, bảng kiểm và lịch của từng nhóm</small></button>` : ''}
       ${ws.length ? `<div class="seg" role="group" aria-label="Cách xem"><button data-k="tuan" aria-pressed="${!!theoTuan}">Theo tuần</button><button data-k="bai" aria-pressed="${!theoTuan}">Theo ${currentCourse === 'qtkd' ? 'chương' : 'bài'}</button></div>` : ''}
@@ -367,7 +382,7 @@ async function viewHoc() {
         const ss = secsOf(l.id), d = ss.filter(s => p.sec[s.id]).length;
         return `${dauPhan(currentCourse, l.code)}<button class="row" style="--c:${esc(color(l))}" data-l="${l.id}">${esc(l.title)}<small>${ss.length ? `${ss.map(s => esc(s.code)).join(' · ')}. Đã học ${d} trên ${ss.length} mục` : 'Nội dung đang được cập nhật'}</small>${ss.length ? `<div class="meter"><i style="width:${(d / ss.length) * 100}%"></i></div>` : ''}</button>`; }).join('') || '<p class="lead">Môn này chưa có bài.</p>'}`;
     bindChips(render);
-    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.d ? '#/diem' : b.dataset.v ? `#/viec/${currentCourse}` : b.dataset.n === 'tien' ? '#/tien' : b.dataset.n ? (b.dataset.n === 'cong-ty' || b.dataset.n === 'thuyet-trinh' || b.dataset.n === 'cach-hoc' ? `#/${b.dataset.n}/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
+    document.querySelectorAll('.row').forEach(b => b.onclick = () => { location.hash = b.dataset.d ? '#/diem' : b.dataset.v ? `#/viec/${currentCourse}` : b.dataset.n === 'tien' ? '#/tien' : b.dataset.n === 'khai-niem' ? '#/khai-niem' : b.dataset.n ? (b.dataset.n === 'cong-ty' || b.dataset.n === 'thuyet-trinh' || b.dataset.n === 'cach-hoc' ? `#/${b.dataset.n}/${currentCourse}` : `#/noi-quy/${b.dataset.n}`) : b.dataset.b ? `#/nang-cao/${b.dataset.b}` : b.dataset.w ? `#/tuan/${b.dataset.w}` : `#/bai/${b.dataset.l}`; });
     document.querySelectorAll('.seg.lich button').forEach(b => b.onclick = () => { chonLich(DATA.lich[currentCourse][+b.dataset.i]); render(); });
     document.querySelectorAll('.seg:not(.lich) button').forEach(b => b.onclick = () => { kieuXem = b.dataset.k; try { localStorage.setItem('kieuxem', kieuXem); } catch {} render(); });
     document.getElementById('motim').onclick = () => { location.hash = '#/tim'; };
@@ -508,7 +523,7 @@ async function viewTuan(ma) {
     ${moi && w.so === 1 ? `<button class="row" style="--c:var(--ink)" data-go="#/noi-quy/${mon}">Nội quy lớp học và cách tính điểm<small>Đọc trước khi vào học</small></button>` : ''}
     <section class="period" style="--c:${esc(c)}" aria-label="${tenTiet(T, 'dau')}"><h2 class="ph">${tenTiet(T, 'dau')}</h2><p class="sub">${moi ? 'Ôn bài cũ, học bài mới và bài tập cá nhân' : 'Ôn tập, học bài mới, vận dụng và kiểm tra'}</p><ol class="steps">
       ${step(1, w.so === 1 ? 'Làm quen và trả lời câu hỏi của giáo viên' : 'Ôn tập và trả lời câu hỏi của giáo viên', li(w.on_tap))}
-      ${step(2, w.so === ws.length ? 'Hệ thống hóa kiến thức' : moi ? 'Giới thiệu nội dung bài mới' : 'Học bài mới', `${tomTat}${li(moi ? w.bai_moi.slice(0, nua) : w.bai_moi)}<div class="tools">${ls.map(l => `<button class="btn ghost small" data-go="#/bai/${l.id}">Xem ${soBai(l)}</button>`).join('')}${pods.map(s => `<button class="btn ghost small play" data-s="${s.id}">Nghe ${esc(s.podcast_title)}</button>`).join('')}${pods.length || !DATA.tuan[mon].podcast ? '' : `<a class="btn ghost small" style="text-decoration:none" href="${esc(DATA.tuan[mon].podcast)}" target="_blank" rel="noopener">Podcast môn học</a>`}</div><div class="player" id="pl"></div>${goc}${cd.length ? `<div class="cdlist"><h4>Học nâng cao, ${cd.length} chuyên đề</h4>${cdRows(cd)}</div>` : ''}${tienHTML(`t${mon}${w.so}`)}`)}
+      ${step(2, w.so === ws.length ? 'Hệ thống hóa kiến thức' : moi ? 'Giới thiệu nội dung bài mới' : 'Học bài mới', `${tomTat}${li(moi ? w.bai_moi.slice(0, nua) : w.bai_moi)}<div class="tools">${ls.map(l => `<button class="btn ghost small" data-go="#/bai/${l.id}">Xem ${soBai(l)}</button>${knOf(l.id).length ? `<button class="btn ghost small" data-go="#/khai-niem/${l.id}">Khái niệm ${soBai(l)}</button>` : ''}`).join('')}${pods.map(s => `<button class="btn ghost small play" data-s="${s.id}">Nghe ${esc(s.podcast_title)}</button>`).join('')}${pods.length || !DATA.tuan[mon].podcast ? '' : `<a class="btn ghost small" style="text-decoration:none" href="${esc(DATA.tuan[mon].podcast)}" target="_blank" rel="noopener">Podcast môn học</a>`}</div><div class="player" id="pl"></div>${goc}${cd.length ? `<div class="cdlist"><h4>Học nâng cao, ${cd.length} chuyên đề</h4>${cdRows(cd)}</div>` : ''}${tienHTML(`t${mon}${w.so}`)}`)}
       ${step(3, w.bt || DATA.tuan[mon].bt_he_so ? 'Làm bài tập cá nhân vận dụng, điểm hệ số 2' : moi ? 'Làm bài tập cá nhân vận dụng' : 'Làm bài tập vận dụng', `${baiTap || `<p>${esc(w.van_dung)}</p>`}${w.chuan_bi ? `<p style="margin-top:10px">${esc(w.chuan_bi)}</p>` : ''}${ls.length ? `<div class="tools">${ls.map(l => `<button class="btn ghost small" data-go="#/on-tap/${l.id}">Ôn tập ${soBai(l)}</button>`).join('')}</div>` : ''}`)}
       ${moi ? '' : step(4, 'Làm bài test tích lũy điểm hệ số 1', TEST)}
     </ol></section>
@@ -574,6 +589,7 @@ async function viewBai(id) {
   const T = TIET(l.course_id), PERIODS = [['1-3', `Tiết ${T.dau}`], ['4-5', `Tiết ${T.sau}`]];
   $view.innerHTML = `<h1>${esc(l.title)}</h1><p class="lead">${esc(courseOf(l).title)}</p>
     ${mb.hoi ? `<p class="ask">${esc(mb.hoi)}</p>` : ''}
+    ${knMuc(l.id)}
     ${tb && ss.length ? `${ss.map(secHTML).join('')}${hwHTML('1-3')}` : ss.length ? PERIODS.map(([per, name]) => { const xs = ss.filter(s => (s.period || '1-3') === per);
       return `<section class="period" aria-label="${name}"><h2 class="ph">${name}</h2><p class="sub">${xs.length ? `Mục ${xs.map(s => esc(s.code)).join(', ')}` : 'Chưa có mục'}</p>${xs.map(secHTML).join('')}${hwHTML(per)}</section>`; }).join('') : '<p class="lead">Nội dung bài này đang được cập nhật.</p>'}
     <div class="actions"><button class="btn" onclick="location.hash='#/on-tap/${l.id}'">Ôn tập bài này</button>${cardsOf(l.id).length ? `<button class="btn ghost" onclick="location.hash='#/the/${l.id}'">Thẻ ghi nhớ</button>` : ''}</div>
@@ -748,7 +764,7 @@ function lamBai(o) {
   };
   const pick = async k => {
     const q = qs[i], btns = [...$view.querySelectorAll('.choice')], fb = document.getElementById('fb'); btns.forEach(b => b.disabled = true);
-    let r; try { r = await api.rpc('check_answer', { p_question: q.id, p_choice: k }); }
+    let r; try { r = q.dap ? { correct: k === q.dap.i, answer: q.dap.i, explanation: q.dap.g } : await api.rpc('check_answer', { p_question: q.id, p_choice: k }); }
     catch (e) { btns.forEach(b => b.disabled = false); fb.innerHTML = `<div class="err">Không kiểm tra được đáp án, ${esc(e.message)}. Kiểm tra mạng rồi chọn lại.</div>`; return; }
     if (location.hash !== o.hash) return;
     answers.push({ q: q.id, c: k }); if (r.correct) dung++; else sai.push({ q, k, r });
@@ -764,20 +780,64 @@ function lamBai(o) {
     let luu = true;
     if (o.bai && !o.lai) { try { Object.assign(sc, await api.rpc('submit_attempt', { p_lesson: o.bai, p_name: '', p_answers: answers })); } catch { luu = false; } }
     if (location.hash !== o.hash) return;
-    if (!o.lai) store.mod(v => { const g = o.bai ? v.best : (v.tron ??= {}), khoa = o.bai || o.mon, b = g[khoa]; if (!b || sc.score > b.score) g[khoa] = { score: sc.score, total: sc.total }; });
+    if (!o.lai) store.mod(v => { const g = o.kn ? (v.kn ??= {}) : o.bai ? v.best : (v.tron ??= {}), khoa = o.kn || o.bai || o.mon, b = g[khoa]; if (!b || sc.score > b.score) g[khoa] = { score: sc.score, total: sc.total }; });
     const { score } = sc;
     $view.innerHTML = `<div class="result"><p>${o.lai ? 'Kết quả làm lại câu sai' : 'Kết quả của bạn'}</p><div class="big">${score}/${sc.total}</div>
       <p>${score === sc.total ? (o.lai ? 'Bạn đã sửa được hết các câu sai.' : 'Rất tốt. Bạn đã nắm chắc phần này.') : score >= sc.total * .7 ? 'Khá vững. Xem lại các câu sai rồi làm lại nhé.' : pods.length ? 'Nên nghe lại podcast của bài rồi làm lại.' : 'Nên đọc lại bài rồi làm lại.'}</p>
       ${luu ? '' : '<p class="note">Kết quả đã lưu trên máy này, chưa gửi được lên máy chủ.</p>'}
-      <div class="actions">${sai.length ? `<button class="btn" id="lamsai">Làm lại ${sai.length} câu sai</button>` : ''}<button class="btn ${sai.length ? 'ghost' : ''}" id="again">${o.mon ? 'Đề trộn khác' : 'Làm lại cả bài'}</button>${o.bai ? `<button class="btn ghost" onclick="location.hash='#/bai/${o.bai}'">Xem lại bài</button>` : ''}</div>
+      <div class="actions">${sai.length ? `<button class="btn" id="lamsai">Làm lại ${sai.length} câu sai</button>` : ''}<button class="btn ${sai.length ? 'ghost' : ''}" id="again">${o.mon ? 'Đề trộn khác' : o.kn ? 'Lượt câu hỏi khác' : 'Làm lại cả bài'}</button>${o.kn ? `<button class="btn ghost" onclick="location.hash='#/khai-niem/${o.kn}'">Xem lại khái niệm</button>` : ''}${o.bai ? `<button class="btn ghost" onclick="location.hash='#/bai/${o.bai}'">Xem lại bài</button>` : ''}</div>
       ${sai.length ? `<details class="cs"><summary>Xem lại ${sai.length} câu sai</summary>${sai.map(({ q, k, r }) => `<div class="cau"><b>${esc(q.prompt)}</b><p>Bạn chọn. ${esc(q.choices[k].text)}</p><p class="dung">Đáp án đúng. ${esc(q.choices[r.answer].text)}</p><p>${esc(r.explanation)}</p></div>`).join('')}</details>` : ''}
       ${o.lai ? '' : podList(pods)}
       <p class="note">Đây là phần ôn tập, không thay cho việc đọc giáo trình và tác phẩm gốc.</p></div>`;
     bindPods(pods); window.scrollTo(0, 0);
-    document.getElementById('again').onclick = () => o.mon ? viewTron(o.mon) : viewQuiz(o.bai);
+    document.getElementById('again').onclick = () => o.kn ? viewKiemTraKN(o.kn) : o.mon ? viewTron(o.mon) : viewQuiz(o.bai);
     const ls = document.getElementById('lamsai'); if (ls) ls.onclick = () => lamBai({ ...o, qs: sai.map(x => x.q), lai: true });
   };
   render();
+}
+
+// KIỂM TRA KHÁI NIỆM: mỗi khái niệm hỏi theo định nghĩa hoặc theo ví dụ, sinh từ khai-niem.json, chấm ngay trên máy
+function cauKN(lid) {
+  const l = DATA.lessons.find(x => x.id == lid), xs = knOf(lid), khac = lessonsOf(l.course_id).filter(k => k !== l).flatMap(k => knOf(k.id));
+  const che = (t, ten) => { const g = tenKN(ten).replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ - /g, ' ?- ?').replace(/hóa/g, '(?:hóa|hoá)'); return t.replace(new RegExp(`(?<!\\p{L})${g}(?!\\p{L})`, 'giu'), '……'); };
+  return tron(xs.flatMap((x, i) => {
+    const cung = xs.filter(y => y !== x), nhieu = tron(cung).slice(0, 3);
+    for (const y of tron(khac)) { if (nhieu.length >= 3) break; if (![x, ...nhieu].some(z => bo(tenKN(z.t)) === bo(tenKN(y.t)) || z.dn === y.dn)) nhieu.push(y); }
+    const ds = tron([x, ...nhieu]), dap = { i: ds.indexOf(x), g: `${x.t}. ${x.y ? x.dn + '.' : `“${x.dn}”`} ${x.n}. Hiểu đơn giản. ${x.g}${x.x ? ` Dễ nhầm với. ${x.x}` : ''}` };
+    const dn = { id: `d${i}`, tu: 'Từ định nghĩa', prompt: `Định nghĩa sau nói về khái niệm nào? ${che(x.dn, x.t)}.`, choices: ds.map(z => ({ text: z.t })), dap };
+    const vd = { id: `v${i}`, tu: 'Từ ví dụ', prompt: `Ví dụ sau minh họa khái niệm nào rõ nhất? ${che(x.v, x.t)}`, choices: ds.map(z => ({ text: z.t })), dap };
+    return xs.length <= 5 ? [dn, vd] : [Math.random() < .5 ? dn : vd];
+  })).slice(0, 12);
+}
+async function viewKiemTraKN(id) {
+  tab('ontap'); progress(0, null);
+  try { await data(); } catch (e) { return showError(e); }
+  const l = DATA.lessons.find(x => x.id == id); if (!l || !knOf(id).length) { location.hash = '#/khai-niem'; return; }
+  header('Kiểm tra khái niệm', { label: 'Khái niệm', to: `#/khai-niem/${id}` });
+  lamBai({ qs: cauKN(id), pods: [], kn: String(id), hash: location.hash });
+}
+async function viewKhaiNiem(id) {
+  tab('hoc'); progress(0, null);
+  try { await data(); } catch (e) { return showError(e); }
+  const l = id && DATA.lessons.find(x => x.id == id);
+  if (l) {
+    const xs = knOf(l.id); if (!xs.length) { location.hash = '#/khai-niem'; return; }
+    header('Hệ thống khái niệm', { label: 'Khái niệm', to: '#/khai-niem' });
+    const kq = (P().kn || {})[l.id], mo = matchMedia('(min-width:800px)').matches;
+    $view.innerHTML = `<h1>${esc(l.title)}</h1><p class="lead">${xs.length} khái niệm, phạm trù. Đọc định nghĩa trong sách trước, rồi đọc cách hiểu và ví dụ, sau đó tự nghĩ một ví dụ của mình.${kq ? ` Kết quả kiểm tra cao nhất ${kq.score}/${kq.total}.` : ''}</p>
+      <div class="tools" style="margin-bottom:14px"><button class="btn ghost small" id="mo">${mo ? 'Đóng tất cả' : 'Mở tất cả'}</button><button class="btn ghost small" data-go="#/bai/${l.id}">Vào bài học</button></div>${knHTML(xs, mo)}${knNut(l.id)}<p class="note">${knGhiChu(xs)}</p>`;
+    const nut = document.getElementById('mo'); nut.onclick = () => { const o = nut.textContent === 'Mở tất cả'; $view.querySelectorAll('.kn').forEach(d => d.open = o); nut.textContent = o ? 'Đóng tất cả' : 'Mở tất cả'; };
+  } else {
+    header('Hệ thống khái niệm', { label: 'Học', to: '#/' });
+    const ve = () => { const p = P().kn || {}, tl = ((DATA.kn || {}).tl || {})[currentCourse] || [];
+      $view.innerHTML = `<h1>Hệ thống khái niệm</h1><p class="lead">Định nghĩa theo giáo trình đang dùng, có ghi nguồn. Mỗi khái niệm kèm cách hiểu đơn giản và một ví dụ.</p>${courseChips()}
+        ${lessonsOf(currentCourse).filter(k => knOf(k.id).length).map(k => `<button class="row" style="--c:${esc(p[k.id] ? 'var(--right)' : color(k))}" data-go="#/khai-niem/${k.id}">${esc(k.title)}<small>${knOf(k.id).length} khái niệm${p[k.id] ? `, kiểm tra cao nhất ${p[k.id].score}/${p[k.id].total}` : ''}</small></button>`).join('')}
+        <section class="period"><h2 class="ph">Tài liệu tham khảo</h2><p class="sub">Theo chuẩn APA 7</p>${tl.map(t => `<p class="apa">${nghieng(t)}</p>`).join('')}</section>`;
+      bindChips(ve); go(); };
+    const go = () => $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
+    return ve();
+  }
+  $view.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; }); window.scrollTo(0, 0);
 }
 
 // TÌM KIẾM trong bài học, thuật ngữ, tuần học, chuyên đề. Gõ không dấu vẫn tìm được
@@ -789,7 +849,8 @@ function khoTim() {
   DATA.lessons.forEach(l => them('Bài học', l.title, '', `#/bai/${l.id}`, l.course_id));
   const bai = Object.fromEntries(DATA.lessons.map(l => [l.id, l]));
   DATA.sections.forEach(s => bai[s.lesson_id] && them('Mục', `${s.code}. ${s.title}`, '', `#/bai/${s.lesson_id}`, bai[s.lesson_id].course_id, (s.key_points || []).join(' ')));
-  DATA.cards.forEach(c => bai[c.lesson_id] && them('Thuật ngữ', c.term, c.definition, `#/bai/${c.lesson_id}`, bai[c.lesson_id].course_id));
+  DATA.cards.forEach(c => bai[c.lesson_id] && cardsOf(c.lesson_id).some(k => k.id === c.id && !k.kn) && them('Thuật ngữ', c.term, c.definition, `#/bai/${c.lesson_id}`, bai[c.lesson_id].course_id));
+  DATA.lessons.forEach(l => knOf(l.id).forEach(x => them('Khái niệm', x.t, x.dn, `#/khai-niem/${l.id}`, l.course_id, `${x.g} ${x.v}`)));
   Object.values(DATA.tuan).forEach(t => (t.tuan || []).forEach(w => them(w.bt ? `Tuần ${w.so}, Bài tập ${w.bt.so}` : `Tuần ${w.so}`, w.bt ? `${w.tieu_de}. ${w.bt.ten}` : w.tieu_de, '', `#/tuan/${maTuan(t.course_id, w.so)}`, t.course_id, [...(w.bai_moi || []), w.van_dung, w.thuyet_trinh, ...(w.bt ? w.bt.viec : [])].join(' '))));
   if (TTRINH) TTRINH.buoc.forEach((b, i) => them('Soạn bài thuyết trình', `Bước ${i + 1}. ${b.ten}`, '', '#/thuyet-trinh', '', b.lam.join(' ')));
   if (CHOC) CHOC.kenh.forEach(k => them('Cách học', k.ten, k.cau, '#/cach-hoc', '', k.lam.join(' ')));
@@ -836,16 +897,16 @@ async function viewThe(id) {
       progress(1, 1);
       const cs = cardsOf(l.id), k = cs.filter(c => P().known[c.id]).length;
       $view.innerHTML = `<div class="result"><p>Hết lượt</p><div class="big">${k}/${cs.length}</div><p>thẻ đã thuộc</p>
-        <div class="actions"><button class="btn" id="again">Học tiếp thẻ chưa thuộc</button><button class="btn ghost" onclick="location.hash='#/on-tap/${l.id}'">Ôn tập bài này</button></div></div>`;
+        <div class="actions"><button class="btn" id="again">Học tiếp thẻ chưa thuộc</button>${knOf(l.id).length ? `<button class="btn ghost" onclick="location.hash='#/kiem-tra-kn/${l.id}'">Kiểm tra khái niệm</button>` : ''}<button class="btn ghost" onclick="location.hash='#/on-tap/${l.id}'">Ôn tập bài này</button></div></div>`;
       document.getElementById('again').onclick = () => viewThe(id);
       return;
     }
     progress(i, deck.length);
     const c = deck[i];
     $view.innerHTML = `<p class="lead" style="margin:20px 0 0">Thẻ ${i + 1} trên ${deck.length}</p>
-      <div class="flash"><button class="card" id="card" aria-label="Lật thẻ">
+      <div class="flash"><button class="card${c.kn ? ' k' : ''}" id="card" aria-label="Lật thẻ">
         <div class="face" style="--c:${esc(color(l))}"><div class="term">${esc(c.term)}</div><div class="hint">Chạm để xem nghĩa</div></div>
-        <div class="face back" style="--c:${esc(color(l))}">${esc(c.definition)}</div></button></div>
+        <div class="face back" style="--c:${esc(color(l))}">${c.kn ? `<div class="mkn"><p>${dnKN(c.kn)} <span class="tr">${esc(c.kn.n)}</span></p><p><b>Hiểu đơn giản.</b> ${esc(c.kn.g)}</p><p><b>Ví dụ.</b> ${esc(c.kn.v)}</p></div>` : esc(c.definition)}</div></button></div>
       <div class="actions"><button class="btn ghost" id="again">Ôn lại</button><button class="btn" id="known">Đã thuộc</button></div>`;
     const card = document.getElementById('card'); card.onclick = () => card.classList.toggle('flipped');
     document.getElementById('known').onclick = () => { store.mod(v => v.known[c.id] = 1); i++; render(); };
@@ -929,6 +990,8 @@ function route() {
   if ((m = h.match(/^#\/de-tron\/([a-z]+)/))) return viewTron(m[1]);
   if (h.startsWith('#/tien/bai-tap')) return viewTienBT();
   if (h === '#/tien') return viewTien();
+  if ((m = h.match(/^#\/kiem-tra-kn\/(\d+)/))) return viewKiemTraKN(m[1]);
+  if ((m = h.match(/^#\/khai-niem(?:\/(\d+))?/))) return viewKhaiNiem(m[1]);
   if (h.startsWith('#/tim')) return viewTim();
   if (h.startsWith('#/on-tap')) return viewOnTapList();
   if ((m = h.match(/^#\/the\/(\d+)/))) return viewThe(m[1]);
